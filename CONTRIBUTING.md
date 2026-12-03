@@ -18,30 +18,43 @@
 git clone https://github.com/GreenTea-hub/geodata-keyword-completion.git
 cd geodata-keyword-completion
 
-# 关键一步：开审查钩子（不做这步，本地永远不会拦）
+# 关键一步：开钩子（不做这步，本地永远不会拦，数据也不会自动补）
 git config core.hooksPath .githooks
-chmod +x .githooks/pre-commit
+chmod +x .githooks/pre-commit .githooks/post-checkout
 
 # 装依赖
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-# 建派生库（需要课程数据包，路径自己改）
-python db/snapshot.py --src /path/to/工程实训数据包-v1.0
+# 解压数据包（8.6MB zip -> 43MB db，约 1 秒，自带 SHA256 校验）
+python scripts/fetch_data.py
+
+# 建派生库
+python db/snapshot.py
 ```
 
-验证三件事都对：
+数据包以 zip 形式随仓库分发（`data/_archive/`），不直接提交 43MB 的 db——
+解压后 43MB 的文件进 Git 历史，每个 clone 都要拖一遍，没必要。
+
+开了 `post-checkout` 钩子之后，每次切分支或 pull 发现数据缺失会自动补上，
+正常情况下你只需要在上面跑那一次。
+
+验证四件事都对：
 
 ```bash
-# 1. 钩子是否生效（应该打印拦截信息并让 commit 失败）
+# 1. 数据包是否解压 + 校验通过
+python scripts/fetch_data.py --check
+# 期望 [ok] 数据已就绪 ... 43.2MB
+
+# 2. 钩子是否生效（应该打印拦截信息并让 commit 失败）
 echo x >> README.md && git commit -am "test" ; git checkout -- README.md
 
-# 2. 快照是否建对
+# 3. 快照是否建对
 python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute('select count(*) from records').fetchone())"
 # 期望 (20000,)
 
-# 3. 待标注队列是否就绪
+# 4. 待标注队列是否就绪
 python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute('select count(*) from v_pending').fetchone())"
 # 期望 (300,)
 ```
@@ -154,6 +167,8 @@ squash 之后 `main` 上一个任务一条记录，回溯起来干净。
 | 症状 | 原因 | 解决 |
 |---|---|---|
 | `git commit` 报「未开启审查记录」 | 没走审查 | 先 `open` → `verdict`，再 commit |
+| `db/snapshot.py` 说找不到 `geodata-teaching.db` | 数据包没解压 | `python scripts/fetch_data.py` |
+| `fetch_data.py` 报「仓库内 zip 校验失败」 | clone 不完整，或 zip 被改过 | `git checkout -- data/_archive` 后重试；仍失败就重新 clone |
 | 钩子没反应，提交直接成功 | 没设 `core.hooksPath`，或钩子被转成 CRLF | `git config core.hooksPath .githooks`；确认 `.gitattributes` 里有 `.githooks/* text eol=lf` |
 | 报「代码在审查之后又被改动过」 | 审查后 agent 又改了文件 | 重新 `open` → `verdict`。**这是特性，不是 bug** |
 | PR 显示 *Waiting for code owner* 但没人能批 | 三人没有 write 权限 | Settings → Collaborators，确认三人都已接受邀请且角色是 **Write** |

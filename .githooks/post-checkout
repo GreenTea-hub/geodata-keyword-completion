@@ -1,0 +1,22 @@
+#!/bin/sh
+# post-checkout：切换分支 / pull / clone 之后自动准备数据包。
+#
+# git 没有 post-clone 钩子，所以真正的入口是：
+#   git clone ... && cd repo && git config core.hooksPath .githooks
+#   python scripts/fetch_data.py        <- 第一次显式跑一次
+# 之后每次 checkout 都会自动补，数据在的时候 0.5 秒返回。
+#
+# 本文件必须保持 LF 行尾（见 .gitattributes）。
+
+[ "$3" = "0" ] && exit 0          # 0 = 只检出文件，不需要处理
+
+if ! python scripts/fetch_data.py --fast >/dev/null 2>&1; then
+    echo ""
+    echo "──────────────────────────────────────────────────────"
+    echo " 数据包未就绪，正在解压（8.6MB zip -> 43MB db，约 1 秒）"
+    echo "──────────────────────────────────────────────────────"
+    python scripts/fetch_data.py
+fi
+
+# 钩子永远不能阻断 checkout
+exit 0

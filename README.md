@@ -24,8 +24,10 @@
 
 ## 三条必须先知道的事
 
-**1. 原始数据不在仓库里。** 体积原因，需从课程数据包获取。
-`db/snapshot.py` 会用 SHA256 校验，数据包不对会直接拒绝建库。
+**1. 数据包随仓库分发，解压后才可用。** `data/_archive/geodata-teaching-v1.0.zip`
+（8.6MB）是原始数据包，`scripts/fetch_data.py` 负责解压到 `data/geodata-teaching/`。
+解压和建库都会做 SHA256 校验（`fd0e8ff3…`），数据不对直接拒绝运行——
+这样三个人手上的数据一定一致。
 
 **2. 这是有缺陷的真实数据，缺陷就是题目。** 描述含 HTML 残留、字段语义错误、
 关键词里有内部标志位混入——这些不是 bug，是分析对象。详见 `docs/metrics.md`。
@@ -42,21 +44,26 @@
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-# 1. 启用人工审查钩子（每个 clone 各做一次）
+# 1. 启用钩子（每个 clone 各做一次）
 git config core.hooksPath .githooks
-chmod +x .githooks/pre-commit
+chmod +x .githooks/pre-commit .githooks/post-checkout
 
-# 2. 生成数据资产（已提交，通常不需要重跑）
-python scripts/build_assets.py \
-  --src /path/to/工程实训数据包-v1.0 \
-  --gcmd /path/to/gcmd_sciencekeywords.csv
+# 2. 解压数据包（8.6MB zip -> 43MB db，约 1 秒，带 SHA256 校验）
+python scripts/fetch_data.py
 
 # 3. 建派生库（快照 20,000 条 + 300 条抽样清单）
-python db/snapshot.py --src /path/to/工程实训数据包-v1.0
+python db/snapshot.py
 
 # 4. 一键跑全流程（流水线齐备后可用）
-python run_all.py --src /path/to/工程实训数据包-v1.0
+python run_all.py
 ```
+
+> 数据包不直接放进 Git（96MB 里有 54MB 的 `flat/` 与 DB 内容重复），
+> 而是打成 `data/_archive/geodata-teaching-v1.0.zip`（8.6MB）随仓库分发。
+> `fetch_data.py` 解压并校验 SHA256，重复运行会秒返回；
+> 启用钩子后，每次 `git checkout`/`pull` 发现数据缺失会自动补。
+>
+> 想从网络取而不是用仓库内副本：`python scripts/fetch_data.py --url <zip 地址>`。
 
 验证快照正确：
 
@@ -81,6 +88,9 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 │   ├── schema.sql             ← 契约①10 张表 + 2 视图（只有 C 能改）
 │   └── snapshot.py            ← 契约①建库 + SHA256 校验 + 快照
 ├── data/
+│   ├── _archive/
+│   │   └── geodata-teaching-v1.0.zip ← 数据包本体，8.6MB，随仓库分发
+│   ├── geodata-teaching/      ← 解压产物（43MB，不入库，由 fetch_data.py 生成）
 │   ├── fixture_50.json        ← 契约②50 条开发样例（11 源全覆盖）
 │   └── sample_300.csv         ← 契约②300 条标注清单（轮转双标）
 ├── assets/
@@ -98,6 +108,8 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 ├── service/                   ← C：Flask 标注与审计接口（待实现）
 ├── eval/                      ← C：基线/评测/消融/Kappa（待实现）
 ├── scripts/
+│   ├── fetch_data.py          ← 解压数据包 + SHA256 校验（clone 后先跑这个）
+│   ├── pack_data.py           ← 把数据包重打成 zip（带校验和，可复现）
 │   ├── build_assets.py        ← 生成 assets 与 data（seed 固定）
 │   └── review_gate.py         ← 审查闸门工具
 ├── tasks/                     ← 任务卡（agent 直接读）
@@ -180,18 +192,32 @@ python scripts/review_gate.py check                            # 提交前自检
 ## 可复现性
 
 ```bash
-# 数据资产：seed=20261203，重跑应逐字节一致（已验证）
-python scripts/build_assets.py --src ... --gcmd ...
+# 数据包：解压 + SHA256 校验（幂等，重复运行秒返回）
+python scripts/fetch_data.py
+python scripts/fetch_data.py --check          # 只校验不修改
+
+# 数据资产：seed=20261203，重跑逐字节一致（已验证）
+python scripts/build_assets.py \
+  --src data/geodata-teaching \
+  --gcmd <GCMD sciencekeywords CSV>
 
 # 快照：SHA256 硬校验 + 行数校验
-python db/snapshot.py --src ...
+python db/snapshot.py
 
 # 全流程
-python run_all.py --src ...
+python run_all.py
 ```
 
+三个校验和构成一条链，任何一环不对都会立刻失败：
+
+| 环节 | 校验对象 | 值 |
+|---|---|---|
+| `fetch_data.py` | 仓库内 zip | `9386ef8a…` |
+| `fetch_data.py` / `snapshot.py` | 解压出的 db | `fd0e8ff3…` |
+| `snapshot.py` | 记录数 | 20,000 |
+
 **换机测试**是 15% 的评分项。做法：新建 venv → `pip install -r requirements.txt`
-→ `python run_all.py` → 把耗时和截图贴进本节。
+→ `python scripts/fetch_data.py` → `python run_all.py` → 把耗时和截图贴进本节。
 
 ---
 

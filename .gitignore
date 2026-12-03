@@ -1,6 +1,10 @@
-# 原始数据与派生库都不入库（体积大、可由脚本重建）
-data/geodata-teaching.db
-data/*.db
+# 数据包：zip 入库，解压后的原始文件不入库
+#   data/_archive/geodata-teaching-v1.0.zip   8.6MB  ← 提交这个
+#   data/geodata-teaching/                    43.2MB ← 由 scripts/fetch_data.py 解压
+data/geodata-teaching/
+data/geodata-teaching-v1.0/
+
+# 派生库与任何数据库文件都不入库（可由脚本重建）
 derived/
 *.db
 *.sqlite
@@ -28,6 +32,7 @@ venv/
 Thumbs.db
 
 # 注意：以下文件必须入库，不要加进忽略列表
+#   data/_archive/geodata-teaching-v1.0.zip  ← 数据包本体，8.6MB
 #   data/fixture_50.json   ← B/C 无全量快照时的唯一开发输入
 #   data/sample_300.csv    ← 标注清单，必须可复现
 #   assets/gcmd.json

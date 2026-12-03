@@ -77,7 +77,9 @@ GCMD 受控词表。最终主口径 7,163 条。
 
 ### 铁律 3｜数据只读，派生库不入 Git
 
-- 原始库 `geodata-teaching.db` **只允许 `mode=ro` 打开**
+- 原始库 `data/geodata-teaching/geodata-teaching.db` **只允许 `mode=ro` 打开**
+- 数据包由 `scripts/fetch_data.py` 从 `data/_archive/*.zip` 解压得到。
+  **不要解压到别处、不要改这个目录里的任何文件、不要把自己的中间结果写进去**
 - 派生物全部写入 `derived/kw.sqlite`
 - `derived/` 在 `.gitignore` 里，**永远不要提交**
 - 但 `data/fixture_50.json` 和 `data/sample_300.csv` **必须入库**——
@@ -127,14 +129,15 @@ db/ → assets/ + docs/ → pipeline/ → service/ → eval/ → 报告
 | 2 | 修改 `docs/metrics.md` 的指标定义或分母 | 三个人报出三个命中率，整份报告作废 |
 | 3 | 自己定义"命中率""F1""Kappa" | 同上 |
 | 4 | 写 `records` 表 / 改原始库 | 数据源是唯一的，改了就不可复现 |
-| 5 | 提交 `derived/*.db` | 体积大且可重建 |
-| 6 | 用 `citation_count` / `cnci_score` 做分析 | 整列为 0，任何结论都是假的 |
-| 7 | 基于 `temporal_end` 下时间范围结论 | 该字段大量是采集时刻，不是数据终点 |
-| 8 | 把结论推广到"全球地学数据" | 抽样设计不支持，这是明确的越界 |
-| 9 | 在 `candidates.keyword` 里存已映射的受控词 | 无法再做"映射增益"分析 |
-| 10 | 为了指标好看而调测试集 | 评测严谨性 20% 直接归零 |
-| 11 | 跳过第 5 节的审查闸门直接提交 | PR 不合并 |
-| 12 | 在 `pipeline/` 以外的目录写算法；在 `eval/` 里写算法 | 运动员兼裁判，结论不可信 |
+| 5 | 提交 `derived/*.db` 或 `data/geodata-teaching/` | 体积大且可重建；数据包以 `data/_archive/*.zip` 分发，解压产物不入库 |
+| 6 | 改 `data/_archive/*.zip` | 它的 SHA256 写在 `fetch_data.py` 里，改了全员校验失败 |
+| 7 | 用 `citation_count` / `cnci_score` 做分析 | 整列为 0，任何结论都是假的 |
+| 8 | 基于 `temporal_end` 下时间范围结论 | 该字段大量是采集时刻，不是数据终点 |
+| 9 | 把结论推广到"全球地学数据" | 抽样设计不支持，这是明确的越界 |
+| 10 | 在 `candidates.keyword` 里存已映射的受控词 | 无法再做"映射增益"分析 |
+| 11 | 为了指标好看而调测试集 | 评测严谨性 20% 直接归零 |
+| 12 | 跳过第 5 节的审查闸门直接提交 | PR 不合并 |
+| 13 | 在 `pipeline/` 以外的目录写算法；在 `eval/` 里写算法 | 运动员兼裁判，结论不可信 |
 
 ---
 

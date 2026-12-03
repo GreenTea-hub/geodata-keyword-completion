@@ -2,7 +2,9 @@
 """建库 + 快照 + 抽样清单落库（契约 C1）。
 
 运行：
+    python scripts/fetch_data.py        # 先解压数据包（clone 后只需一次）
     python db/snapshot.py --src <数据包目录> --db derived/kw.sqlite
+    # --src 默认 data/geodata-teaching，也就是 fetch_data.py 的解压位置
 
 它做四件事，任何一步失败都必须中断：
     1. 校验原始库 SHA256 与本文件 SHA256_EXPECTED 一致
@@ -66,7 +68,8 @@ def derive_flags(title: str, desc: str, kw_raw: str) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", required=True, help="数据包目录（含 geodata-teaching.db）")
+    ap.add_argument("--src", default="data/geodata-teaching",
+                    help="数据包目录（含 geodata-teaching.db）。默认用 fetch_data.py 解压出的位置")
     ap.add_argument("--db", default="derived/kw.sqlite", help="派生库输出路径")
     ap.add_argument("--schema", default="db/schema.sql")
     ap.add_argument("--sample", default="data/sample_300.csv")
