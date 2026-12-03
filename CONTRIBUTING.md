@@ -64,11 +64,11 @@ python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute
 ## 2. 每天怎么干（五步，别跳）
 
 ```
-① 认领任务卡         tasks/T-B2.md（没有就先按 _TEMPLATE.md 写一张）
+① 认领任务卡         tasks/T-B2.md（27 张卡，见 tasks/README.md）
         ↓
-② agent 开工前确认    RG1：它必须说出"改哪些文件、不做什么"
+② 查依赖（必做）      python scripts/task.py check T-B2
         ↓
-③ agent 干活 + 自检    在 fixture 50 条上跑通
+③ agent 开工 + 自检    RG1 确认范围 → 在 fixture 50 条上跑通
         ↓
 ④ 人工审查 RG2        review_gate.py open → 看 diff → verdict
         ↓
@@ -78,13 +78,15 @@ python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute
 ### 具体命令
 
 ```bash
-# ① 开分支（命名：类型/任务号-简述）
-git checkout -b feat/b2-m1
+# ① 看今天能干什么（按日排序，标出可开工/阻塞/完成）
+python scripts/task.py list
+python scripts/task.py list --owner B -v     # 只看 B 的，连缺什么一起看
 
-# ② 把任务卡丢给 agent，让它先复述（RG1），确认后再开工
-#    任务卡写法见 tasks/_TEMPLATE.md
+# ② 查这张卡的输入齐了没
+python scripts/task.py check T-B2
 
-# ③ agent 干完，让它自己跑自检并贴出真实输出
+# ③ 把任务卡丢给 agent，让它先复述（RG1），确认后再开工
+#    卡在 tasks/T-B2.md，八节结构，agent 直接读
 
 # ④ 生成审查事实（自动带 diff、越界检查、改动指纹）
 python scripts/review_gate.py open --task T-B2 --gate RG2
@@ -93,11 +95,25 @@ python scripts/review_gate.py open --task T-B2 --gate RG2
 
 #    人给出结论
 python scripts/review_gate.py verdict --task T-B2 --gate RG2
-#    交互式问：1 通过 / 2 打回 / 3 有条件通过
 
 # ⑤ 提交（钩子会校验指纹）
 git add -A && git commit -m "feat(m1): 词表匹配首版，50 条样例产出 137 候选"
 git push -u origin feat/b2-m1
+```
+
+### 卡住了怎么办（重要）
+
+**不要硬扛，也不要自己造一个假输入凑合。** 两条命令解决：
+
+```bash
+python scripts/task.py block T-B2 --why "等 A7 的映射表"
+```
+
+它会打印一段**可以直接粘给队友的话**（含任务卡路径、需要他做什么、要他什么时候回），
+并记进 `docs/blockers.md`。发完就换个不依赖他的卡做：
+
+```bash
+python scripts/task.py list        # 找一个标着"可开工"的
 ```
 
 **打回之后**：改代码 → 重新 `open` → 重新 `verdict`。
@@ -166,6 +182,8 @@ squash 之后 `main` 上一个任务一条记录，回溯起来干净。
 
 | 症状 | 原因 | 解决 |
 |---|---|---|
+| `task.py check` 说缺文件 | 前置任务没做完 | `task.py block <任务> --why "..."`，把生成的消息发给那个人 |
+| 不知道该干什么 | 没看全景 | `python scripts/task.py list`，挑标着「可开工」的 |
 | `git commit` 报「未开启审查记录」 | 没走审查 | 先 `open` → `verdict`，再 commit |
 | `db/snapshot.py` 说找不到 `geodata-teaching.db` | 数据包没解压 | `python scripts/fetch_data.py` |
 | `fetch_data.py` 报「仓库内 zip 校验失败」 | clone 不完整，或 zip 被改过 | `git checkout -- data/_archive` 后重试；仍失败就重新 clone |
