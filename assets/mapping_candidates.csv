@@ -1,0 +1,139 @@
+free_keyword,gcmd_term,relation,gcmd_level,gcmd_path,src_freq,rule,review,note
+bureau of land management,LAND MANAGEMENT,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL GOVERNANCE/MANAGEMENT > LAND MANAGEMENT,286,M-011,N,机构名，不构成主题
+world ocean circulation experiment,OCEAN CIRCULATION,manual,Term,EARTH SCIENCE > OCEANS > OCEAN CIRCULATION,137,M-012,Y,主题相符，限定语可丢
+bathymetry and elevation,BATHYMETRY,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > BATHYMETRY/SEAFLOOR TOPOGRAPHY > BATHYMETRY,125,M-012,Y,主题相符，限定语可丢
+data visualization & tools,DATA VISUALIZATION,manual,Term,EARTH SCIENCE SERVICES > DATA ANALYSIS AND VISUALIZATION > DATA VISUALIZATION,113,M-011,Y,主题相符，限定语可丢
+sea-level rise and coasts,SEA LEVEL RISE,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > ATMOSPHERIC/OCEAN INDICATORS > SEA LEVEL RISE,87,M-012,Y,主题相符，限定语可丢
+"drought, fire and extreme weather",EXTREME WEATHER,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > ATMOSPHERIC/OCEAN INDICATORS > EXTREME WEATHER,84,M-012,Y,主题相符，限定语可丢
+precipitation (atmospheric),PRECIPITATION,manual,Term,EARTH SCIENCE > ATMOSPHERE > PRECIPITATION,71,M-012,Y,主题相符，限定语可丢
+glaciers_austria,GLACIERS,manual,Variable_Level_1,EARTH SCIENCE > CRYOSPHERE > GLACIERS/ICE SHEETS > GLACIERS,70,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+vegetation structure,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,65,M-012,Y,主题相符，限定语可丢
+electrical conductivity of the water column,ELECTRICAL CONDUCTIVITY,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > ELECTRICAL CONDUCTIVITY,59,M-012,N,目标条目属另一介质/领域，本体域错配
+"rivers, streams and lakes",RIVERS/STREAMS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > FRESHWATER ECOSYSTEMS > RIVERS/STREAMS,57,M-012,Y,主题相符，限定语可丢
+canary islands,ISLANDS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > TERRESTRIAL ECOSYSTEMS > ISLANDS,54,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+atmospheric humidity,HUMIDITY,manual,Variable_Level_2,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > HUMIDITY,53,M-012,Y,主题相符，限定语可丢
+wetland ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,50,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+water temperature sensor,WATER TEMPERATURE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN TEMPERATURE > WATER TEMPERATURE,49,M-011,Y,主题相符，限定语可丢
+colorado plateau,PLATEAU,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > TECTONIC LANDFORMS > PLATEAU,44,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+glaciers austria,GLACIERS,manual,Variable_Level_1,EARTH SCIENCE > CRYOSPHERE > GLACIERS/ICE SHEETS > GLACIERS,43,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+climatic models,MODELS,manual,Topic,EARTH SCIENCE SERVICES > MODELS,36,M-012,Y,主题相符，限定语可丢
+total magnetic intensity,MAGNETIC INTENSITY,manual,Variable_Level_2,EARTH SCIENCE > SOLID EARTH > GEOMAGNETISM > MAGNETIC FIELD > MAGNETIC INTENSITY,36,M-011,Y,主题相符，限定语可丢
+precipitation extremes,PRECIPITATION,manual,Term,EARTH SCIENCE > ATMOSPHERE > PRECIPITATION,30,M-012,Y,主题相符，限定语可丢
+skin temperature of the water column,SKIN TEMPERATURE,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > SURFACE THERMAL PROPERTIES > SKIN TEMPERATURE,30,M-012,N,目标条目属另一介质/领域，本体域错配
+conservation ngos,CONSERVATION,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL IMPACTS > CONSERVATION,29,M-011,N,机构名，不构成主题
+es data analysis site,DATA ANALYSIS,manual,Term,EARTH SCIENCE SERVICES > DATA ANALYSIS AND VISUALIZATION > DATA ANALYSIS,28,M-011,N,多值/路径串，截取即随机映射
+sea ice melt,SEA ICE,manual,Term,EARTH SCIENCE > CRYOSPHERE > SEA ICE,28,M-012,Y,主题相符，限定语可丢
+marine survey,MARINE,manual,Variable_Level_3,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS > MARINE,26,M-012,N,目标是领域限定词而非主题面
+salinity sensor,SALINITY,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > SALINITY,26,M-012,Y,主题相符，限定语可丢
+extreme weather and climate events,EXTREME WEATHER,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > ATMOSPHERIC/OCEAN INDICATORS > EXTREME WEATHER,24,M-012,Y,主题相符，限定语可丢
+stream discharge,DISCHARGE,manual,Variable_Level_2,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER PROCESSES/MEASUREMENTS > DISCHARGE,20,M-012,N,目标条目属另一介质/领域，本体域错配
+surface water (non-marine),SURFACE WATER,manual,Term,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER,20,M-012,Y,主题相符，限定语可丢
+grasslands and plains,GRASSLANDS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > TERRESTRIAL ECOSYSTEMS > GRASSLANDS,19,M-012,Y,主题相符，限定语可丢
+"land-use, land-cover and land architecture",LAND USE/LAND COVER,manual,Term,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER,19,M-012,Y,主题相符，限定语可丢
+petroleum exploration,PETROLEUM,manual,Variable_Level_1,EARTH SCIENCE > SOLID EARTH > EARTH GASES/LIQUIDS > PETROLEUM,19,M-012,Y,主题相符，限定语可丢
+glaciers and permafrost,PERMAFROST,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > PERMAFROST,18,M-012,N,目标条目属另一介质/领域，本体域错配
+atmospheric deposition,DEPOSITION,manual,Variable_Level_1,EARTH SCIENCE > ATMOSPHERE > AEROSOLS > DEPOSITION,17,M-012,Y,主题相符，限定语可丢
+coastal ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,17,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+coastal structure,COASTAL,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > MARINE ECOSYSTEMS > COASTAL,17,M-012,N,目标是领域限定词而非主题面
+active layer thickness,ACTIVE LAYER,manual,Variable_Level_1,EARTH SCIENCE > CRYOSPHERE > FROZEN GROUND > ACTIVE LAYER,16,M-012,Y,主题相符，限定语可丢
+air temperature - wet bulb,AIR TEMPERATURE,manual,Variable_Level_2,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE,16,M-011,Y,主题相符，限定语可丢
+marine geology,MARINE,manual,Variable_Level_3,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS > MARINE,16,M-012,N,目标是领域限定词而非主题面
+pacific islands,ISLANDS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > TERRESTRIAL ECOSYSTEMS > ISLANDS,16,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+conservation planning,CONSERVATION,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL IMPACTS > CONSERVATION,15,M-012,Y,主题相符，限定语可丢
+sound velocity,VELOCITY,manual,Variable_Level_1,EARTH SCIENCE > PALEOCLIMATE > ICE CORE RECORDS > VELOCITY,15,M-012,N,目标条目属另一介质/领域，本体域错配
+south florida water management district,WATER MANAGEMENT,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL GOVERNANCE/MANAGEMENT > WATER MANAGEMENT,15,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+coastal wetlands,WETLANDS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS,14,M-012,Y,主题相符，限定语可丢
+land use/land cover,LAND USE/LAND COVER,exact,Term,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER,14,M-001,Y,主题相符，限定语可丢
+marine data,MARINE,manual,Variable_Level_3,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS > MARINE,14,M-012,N,目标是领域限定词而非主题面
+snow/ice,SNOW/ICE,exact,Term,EARTH SCIENCE > CRYOSPHERE > SNOW/ICE,14,M-001,Y,主题相符，限定语可丢
+air temperature - dry bulb,AIR TEMPERATURE,manual,Variable_Level_2,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE,13,M-011,Y,主题相符，限定语可丢
+tanana river,RIVER,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > RIVER,13,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+carbonate system,CARBONATE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN CHEMISTRY > CARBONATE,12,M-012,Y,主题相符，限定语可丢
+extreme precipitation and storms,EXTREME PRECIPITATION,manual,Variable_Level_2,EARTH SCIENCE > CLIMATE INDICATORS > ATMOSPHERIC/OCEAN INDICATORS > EXTREME WEATHER > EXTREME PRECIPITATION,12,M-011,Y,主题相符，限定语可丢
+flooding and inundation,INUNDATION,manual,Variable_Level_2,EARTH SCIENCE > CLIMATE INDICATORS > ATMOSPHERIC/OCEAN INDICATORS > SEA LEVEL RISE > INUNDATION,12,M-012,Y,主题相符，限定语可丢
+louisiana coastal,COASTAL,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > MARINE ECOSYSTEMS > COASTAL,12,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+optical backscatter,BACKSCATTER,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN OPTICS > BACKSCATTER,12,M-012,Y,主题相符，限定语可丢
+sea level recorders,SEA LEVEL,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > SEA SURFACE TOPOGRAPHY > SEA LEVEL,12,M-012,Y,主题相符，限定语可丢
+total phosphorus,PHOSPHORUS,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > PHOSPHORUS,12,M-011,N,目标条目属另一介质/领域，本体域错配
+transports-infrastructure-routier,INFRASTRUCTURE,manual,Term,EARTH SCIENCE > HUMAN DIMENSIONS > INFRASTRUCTURE,12,M-012,Y,主题相符，限定语可丢
+water body silicate,SILICATE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN CHEMISTRY > SILICATE,12,M-012,Y,主题相符，限定语可丢
+yukon river,RIVER,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > RIVER,12,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+forest ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,11,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+riparian vegetation,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,11,M-012,Y,主题相符，限定语可丢
+san luis valley,VALLEY,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > VALLEY,11,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+shrubland ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,11,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+current velocity,VELOCITY,manual,Variable_Level_1,EARTH SCIENCE > PALEOCLIMATE > ICE CORE RECORDS > VELOCITY,10,M-012,N,目标条目属另一介质/领域，本体域错配
+grand canyon,CANYON,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > CANYON,10,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+marine data,MARINE,manual,Variable_Level_3,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS > MARINE,10,M-012,N,目标是领域限定词而非主题面
+seismic reflection,REFLECTION,manual,Variable_Level_3,EARTH SCIENCE > SOLID EARTH > ROCKS/MINERALS/CRYSTALS > GAS HYDRATES > GAS HYDRATES PHYSICAL/OPTICAL PROPERTIES > REFLECTION,10,M-012,N,目标条目属另一介质/领域，本体域错配
+snow/ice,SNOW/ICE,exact,Term,EARTH SCIENCE > CRYOSPHERE > SNOW/ICE,10,M-001,Y,主题相符，限定语可丢
+water body phosphate,PHOSPHATE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN CHEMISTRY > PHOSPHATE,10,M-012,Y,主题相符，限定语可丢
+glacier elevation/ice sheet elevation,GLACIER ELEVATION/ICE SHEET ELEVATION,exact,Variable_Level_1,EARTH SCIENCE > CRYOSPHERE > GLACIERS/ICE SHEETS > GLACIER ELEVATION/ICE SHEET ELEVATION,9,M-001,Y,主题相符，限定语可丢
+isotope geochemistry,GEOCHEMISTRY,manual,Term,EARTH SCIENCE > SOLID EARTH > GEOCHEMISTRY,9,M-011,Y,主题相符，限定语可丢
+lake sediments,SEDIMENTS,manual,Variable_Level_2,EARTH SCIENCE > CLIMATE INDICATORS > PALEOCLIMATE INDICATORS > LAND RECORDS > SEDIMENTS,9,M-011,Y,主题相符，限定语可丢
+land use/land cover classification,LAND USE/LAND COVER CLASSIFICATION,exact,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER > LAND USE/LAND COVER CLASSIFICATION,9,M-001,Y,主题相符，限定语可丢
+soil carbon,CARBON,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > CARBON,9,M-012,Y,主题相符，限定语可丢
+vegetation change,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,9,M-012,Y,主题相符，限定语可丢
+water pressure sensors,WATER PRESSURE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN PRESSURE > WATER PRESSURE,9,M-011,Y,主题相符，限定语可丢
+aquatic vegetation,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,8,M-012,Y,主题相符，限定语可丢
+conservation planning,CONSERVATION,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL IMPACTS > CONSERVATION,8,M-012,Y,主题相符，限定语可丢
+disturbance patterns,DISTURBANCE,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER > DISTURBANCE,8,M-012,Y,主题相符，限定语可丢
+innoko river,RIVER,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > RIVER,8,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+n+p nutrients,NUTRIENTS,manual,Variable_Level_1,EARTH SCIENCE > BIOSPHERE > VEGETATION > NUTRIENTS,8,M-011,Y,主题相符，限定语可丢
+seismic velocity,VELOCITY,manual,Variable_Level_1,EARTH SCIENCE > PALEOCLIMATE > ICE CORE RECORDS > VELOCITY,8,M-012,N,目标条目属另一介质/领域，本体域错配
+subglacial discharge,DISCHARGE,manual,Variable_Level_2,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER PROCESSES/MEASUREMENTS > DISCHARGE,8,M-012,N,目标条目属另一介质/领域，本体域错配
+surface water quality,WATER QUALITY,manual,Term,EARTH SCIENCE > OCEANS > WATER QUALITY,8,M-011,N,目标条目属另一介质/领域，本体域错配
+water body chlorophyll-a,CHLOROPHYLL-A,manual,Variable_Level_2,EARTH SCIENCE > OCEANS > OCEAN OPTICS > CHLOROPHYLL > CHLOROPHYLL-A,8,M-012,Y,主题相符，限定语可丢
+animals/vertebrates,ANIMALS/VERTEBRATES,exact,Term,EARTH SCIENCE > BIOLOGICAL CLASSIFICATION > ANIMALS/VERTEBRATES,7,M-001,Y,主题相符，限定语可丢
+central valley,VALLEY,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > VALLEY,7,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+current-velocity,VELOCITY,manual,Variable_Level_1,EARTH SCIENCE > PALEOCLIMATE > ICE CORE RECORDS > VELOCITY,7,M-012,N,目标条目属另一介质/领域，本体域错配
+earth science > atmosphere > atmospheric water vapor > humidity,ATMOSPHERIC WATER VAPOR,manual,Term,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR,7,M-012,Y,主题相符，限定语可丢
+grassland ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,7,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+land surface characteristics,LAND SURFACE,manual,Topic,EARTH SCIENCE > LAND SURFACE,7,M-012,Y,主题相符，限定语可丢
+land use classes|analysis|computer model,LAND USE CLASSES,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER > LAND USE CLASSES,7,M-012,N,多值/路径串，截取即随机映射
+optical backscatter sensors,BACKSCATTER,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN OPTICS > BACKSCATTER,7,M-012,Y,主题相符，限定语可丢
+population ecology,POPULATION,manual,Term,EARTH SCIENCE > HUMAN DIMENSIONS > POPULATION,7,M-012,N,目标条目属另一介质/领域，本体域错配
+soil moisture/water content,SOIL MOISTURE/WATER CONTENT,exact,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > SOIL MOISTURE/WATER CONTENT,7,M-001,Y,主题相符，限定语可丢
+vegetation dynamics,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,7,M-012,Y,主题相符，限定语可丢
+ablation area,ABLATION,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > GLACIAL PROCESSES > ABLATION,6,M-011,N,目标条目属另一介质/领域，本体域错配
+barrier vegetation,VEGETATION,manual,Term,EARTH SCIENCE > BIOSPHERE > VEGETATION,6,M-012,Y,主题相符，限定语可丢
+climate models,MODELS,manual,Topic,EARTH SCIENCE SERVICES > MODELS,6,M-012,Y,主题相符，限定语可丢
+coastal erosion,COASTAL,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > MARINE ECOSYSTEMS > COASTAL,6,M-012,N,目标是领域限定词而非主题面
+conservation science,CONSERVATION,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL IMPACTS > CONSERVATION,6,M-011,Y,主题相符，限定语可丢
+exploration geochemistry,GEOCHEMISTRY,manual,Term,EARTH SCIENCE > SOLID EARTH > GEOCHEMISTRY,6,M-012,Y,主题相符，限定语可丢
+glaciers/ice sheets,GLACIERS/ICE SHEETS,exact,Term,EARTH SCIENCE > CRYOSPHERE > GLACIERS/ICE SHEETS,6,M-001,Y,主题相符，限定语可丢
+marine survey,MARINE,manual,Variable_Level_3,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > AQUATIC ECOSYSTEMS > WETLANDS > MARINE,6,M-012,N,目标是领域限定词而非主题面
+marsh health,MARSH,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > MARSH,6,M-012,Y,主题相符，限定语可丢
+non-native or invasive species,INVASIVE SPECIES,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > BIOSPHERIC INDICATORS > INVASIVE SPECIES,6,M-012,Y,主题相符，限定语可丢
+plankton nets,PLANKTON,manual,Variable_Level_1,EARTH SCIENCE > BIOLOGICAL CLASSIFICATION > PROTISTS > PLANKTON,6,M-011,Y,主题相符，限定语可丢
+rock and sediment chemistry,SEDIMENT CHEMISTRY,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > EROSION/SEDIMENTATION > SEDIMENT CHEMISTRY,6,M-011,Y,主题相符，限定语可丢
+soil organic carbon,ORGANIC CARBON,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN CHEMISTRY > ORGANIC CARBON,6,M-011,N,目标条目属另一介质/领域，本体域错配
+spatial and landscape ecology,LANDSCAPE ECOLOGY,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > LANDSCAPE > LANDSCAPE ECOLOGY,6,M-012,Y,主题相符，限定语可丢
+stream flow,STREAM,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > FLUVIAL LANDFORMS > STREAM,6,M-012,Y,主题相符，限定语可丢
+agricultural lands|analysis|computer model,AGRICULTURAL LANDS,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > ANTHROPOGENIC/HUMAN INFLUENCED ECOSYSTEMS > AGRICULTURAL LANDS,5,M-012,N,多值/路径串，截取即随机映射
+bathymetry measurement,BATHYMETRY,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > BATHYMETRY/SEAFLOOR TOPOGRAPHY > BATHYMETRY,5,M-012,Y,主题相符，限定语可丢
+carbon cycle,CARBON,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > CARBON,5,M-012,N,目标条目属另一介质/领域，本体域错配
+carbon stock,CARBON,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > CARBON,5,M-012,Y,主题相符，限定语可丢
+coastal erosion,COASTAL,manual,Variable_Level_2,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > MARINE ECOSYSTEMS > COASTAL,5,M-012,N,目标是领域限定词而非主题面
+dissolved inorganic carbon,INORGANIC CARBON,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN CHEMISTRY > INORGANIC CARBON,5,M-011,Y,主题相符，限定语可丢
+disturbance patterns,DISTURBANCE,manual,Variable_Level_1,EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER > DISTURBANCE,5,M-012,Y,主题相符，限定语可丢
+earth science > terrestrial hydrosphere > surface water,TERRESTRIAL HYDROSPHERE,manual,Topic,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE,5,M-012,Y,主题相符，限定语可丢
+fragile ecosystems,ECOSYSTEMS,manual,Term,EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS,5,M-012,N,丢失子类区分项（森林/草地/湿地），语义降级过大
+geographic information systems (gis),GEOGRAPHIC INFORMATION SYSTEMS,manual,Term,EARTH SCIENCE SERVICES > DATA ANALYSIS AND VISUALIZATION > GEOGRAPHIC INFORMATION SYSTEMS,5,M-011,Y,主题相符，限定语可丢
+hydrogen isotopes,ISOTOPES,manual,Variable_Level_1,EARTH SCIENCE > CRYOSPHERE > SEA ICE > ISOTOPES,5,M-012,N,目标条目属另一介质/领域，本体域错配
+ice depth/thickness,ICE DEPTH/THICKNESS,exact,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > ICE DEPTH/THICKNESS,5,M-001,Y,主题相符，限定语可丢
+ice flow velocity,FLOW VELOCITY,manual,Variable_Level_3,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER PROCESSES/MEASUREMENTS > SUBSURFACE FLOW > FLOW VELOCITY,5,M-011,N,目标条目属另一介质/领域，本体域错配
+its-90 water temperature,WATER TEMPERATURE,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN TEMPERATURE > WATER TEMPERATURE,5,M-011,Y,主题相符，限定语可丢
+land surface phenology,LAND SURFACE,manual,Topic,EARTH SCIENCE > LAND SURFACE,5,M-012,N,目标条目属另一介质/领域，本体域错配
+landscape genomics,LANDSCAPE,manual,Term,EARTH SCIENCE > LAND SURFACE > LANDSCAPE,5,M-012,N,目标条目属另一介质/领域，本体域错配
+landscape scale conservation,CONSERVATION,manual,Variable_Level_1,EARTH SCIENCE > HUMAN DIMENSIONS > ENVIRONMENTAL IMPACTS > CONSERVATION,5,M-012,Y,主题相符，限定语可丢
+precipitation monitoring,PRECIPITATION,manual,Term,EARTH SCIENCE > ATMOSPHERE > PRECIPITATION,5,M-012,Y,主题相符，限定语可丢
+sea_water_potential_temperature,POTENTIAL TEMPERATURE,manual,Variable_Level_2,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > POTENTIAL TEMPERATURE,5,M-011,N,目标条目属另一介质/领域，本体域错配
+snow/ice,SNOW/ICE,exact,Term,EARTH SCIENCE > CRYOSPHERE > SNOW/ICE,5,M-001,Y,主题相符，限定语可丢
+soil carbon,CARBON,manual,Variable_Level_1,EARTH SCIENCE > AGRICULTURE > SOILS > CARBON,5,M-012,Y,主题相符，限定语可丢
+stable isotopes in biota,STABLE ISOTOPES,manual,Variable_Level_2,EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > STABLE ISOTOPES,5,M-011,N,目标条目属另一介质/领域，本体域错配
+tibetan plateau,PLATEAU,manual,Variable_Level_2,EARTH SCIENCE > LAND SURFACE > GEOMORPHIC LANDFORMS/PROCESSES > TECTONIC LANDFORMS > PLATEAU,5,M-012,N,地理专名，应走 R2 GEO 判定而非映射
+topography a,TOPOGRAPHY,manual,Term,EARTH SCIENCE > LAND SURFACE > TOPOGRAPHY,5,M-011,N,多值/路径串，截取即随机映射
+water body dissolved oxygen saturation,DISSOLVED OXYGEN,manual,Variable_Level_2,EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > GASES > DISSOLVED OXYGEN,5,M-012,Y,主题相符，限定语可丢
+water body salinity,SALINITY,manual,Variable_Level_1,EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > SALINITY,5,M-012,Y,主题相符，限定语可丢
+wave height estimates,WAVE HEIGHT,manual,Variable_Level_1,EARTH SCIENCE > OCEANS > OCEAN WAVES > WAVE HEIGHT,5,M-012,Y,主题相符，限定语可丢
