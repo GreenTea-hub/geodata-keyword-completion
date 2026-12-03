@@ -46,7 +46,8 @@ OWNERSHIP = [
     ("requirements.txt", "C"), ("README.md", "C"), ("run_all.py", "C"),
     ("docs/roles/C-eng.md", "C"),
     # 全员共管：改动需三人 approve
-    ("AGENTS.md", "*"), ("docs/review-gates.md", "*"), ("docs/review-log.md", "*"),
+    ("AGENTS.md", "*"), ("CONTRIBUTING.md", "*"),
+    ("docs/review-gates.md", "*"), ("docs/review-log.md", "*"),
 ]
 
 # 受契约保护的文件：任何人不得单方面修改，改则必须走 RG3
@@ -56,6 +57,7 @@ PROTECTED = {
     "docs/decision-log.md": "决策记录，新增可，改冻结项需 RG3",
     "assets/mapping.csv": "映射表，A 维护，格式变更需 RG3",
     "AGENTS.md": "本约束，三人共管",
+    "CONTRIBUTING.md": "协作流程，三人共管",
 }
 
 

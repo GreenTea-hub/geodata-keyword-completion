@@ -1,0 +1,213 @@
+# 协作指南（人看这一页）
+
+> 三份文档分工，别搞混：
+>
+> | 文档 | 给谁看 | 讲什么 |
+> |---|---|---|
+> | **CONTRIBUTING.md**（本页） | **人** | 每天怎么干、PR 怎么走、卡住了怎么办 |
+> | `AGENTS.md` | **agent** | 行为约束、禁止清单、审查框格式 |
+> | `docs/review-gates.md` | 人 + agent | 五个闸门的细则与理由 |
+>
+> 人不需要读完 `AGENTS.md`，但要知道它管着 agent 的什么事。
+
+---
+
+## 1. 第一次上手（5 分钟）
+
+```bash
+git clone https://github.com/GreenTea-hub/geodata-keyword-completion.git
+cd geodata-keyword-completion
+
+# 关键一步：开审查钩子（不做这步，本地永远不会拦）
+git config core.hooksPath .githooks
+chmod +x .githooks/pre-commit
+
+# 装依赖
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+# 建派生库（需要课程数据包，路径自己改）
+python db/snapshot.py --src /path/to/工程实训数据包-v1.0
+```
+
+验证三件事都对：
+
+```bash
+# 1. 钩子是否生效（应该打印拦截信息并让 commit 失败）
+echo x >> README.md && git commit -am "test" ; git checkout -- README.md
+
+# 2. 快照是否建对
+python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute('select count(*) from records').fetchone())"
+# 期望 (20000,)
+
+# 3. 待标注队列是否就绪
+python -c "import sqlite3;c=sqlite3.connect('derived/kw.sqlite');print(c.execute('select count(*) from v_pending').fetchone())"
+# 期望 (300,)
+```
+
+---
+
+## 2. 每天怎么干（五步，别跳）
+
+```
+① 认领任务卡         tasks/T-B2.md（没有就先按 _TEMPLATE.md 写一张）
+        ↓
+② agent 开工前确认    RG1：它必须说出"改哪些文件、不做什么"
+        ↓
+③ agent 干活 + 自检    在 fixture 50 条上跑通
+        ↓
+④ 人工审查 RG2        review_gate.py open → 看 diff → verdict
+        ↓
+⑤ 推分支 + 开 PR      ← 这一步之后就别再动代码了
+```
+
+### 具体命令
+
+```bash
+# ① 开分支（命名：类型/任务号-简述）
+git checkout -b feat/b2-m1
+
+# ② 把任务卡丢给 agent，让它先复述（RG1），确认后再开工
+#    任务卡写法见 tasks/_TEMPLATE.md
+
+# ③ agent 干完，让它自己跑自检并贴出真实输出
+
+# ④ 生成审查事实（自动带 diff、越界检查、改动指纹）
+python scripts/review_gate.py open --task T-B2 --gate RG2
+#    看三件事：改了哪些文件 / 有没有越界 / 有没有动契约文件
+#    agent 必须按 AGENTS.md 第 5 节的框输出"跑了什么"+"三件待判断的事"
+
+#    人给出结论
+python scripts/review_gate.py verdict --task T-B2 --gate RG2
+#    交互式问：1 通过 / 2 打回 / 3 有条件通过
+
+# ⑤ 提交（钩子会校验指纹）
+git add -A && git commit -m "feat(m1): 词表匹配首版，50 条样例产出 137 候选"
+git push -u origin feat/b2-m1
+```
+
+**打回之后**：改代码 → 重新 `open` → 重新 `verdict`。
+不许 `git commit --no-verify` 绕过，RG5 会看到。
+
+---
+
+## 3. PR 规则
+
+开 PR 时 GitHub 会自动带出模板（`.github/pull_request_template.md`），四段必须填：
+
+1. **任务编号**（T-B2）
+2. **输入**（依赖了谁的哪个产出）
+3. **改了什么**（一句话）
+4. **跑了什么 / 数字是多少**（真实命令 + 真实输出）
+
+> 第 4 段是重点。agent 很容易写出"看起来对但从没跑过"的代码，
+> 只有贴出真实输出，人才能在 30 秒内判断它到底动了没有。
+
+### 谁审谁
+
+| PR 作者 | 必须由谁 approve |
+|---|---|
+| A 谢嘉辉 | B 或 C |
+| B 王文挺 | A 或 C |
+| C 邱润峰 | A 或 B |
+
+**自己不能批自己的 PR**（GitHub 也不允许）。
+涉及契约文件的 PR，除 owner 外还需**三人一致同意**（走 RG3）。
+
+### 合并顺序（反序必冲突）
+
+```
+db/schema.sql → assets/ + docs/ → pipeline/ → service/ → eval/ → 报告
+```
+
+多个 PR 同时待合并时，按这个顺序合。前面的没合，后面的先别合。
+
+### 合并方式
+
+用 **Squash and merge**。理由：agent 常常一个任务产生 5–10 个碎提交，
+squash 之后 `main` 上一个任务一条记录，回溯起来干净。
+
+---
+
+## 4. 谁管哪些文件
+
+| 角色 | 目录 | 一句话 |
+|---|---|---|
+| **A** 谢嘉辉 `@GreenTea-hub` | `assets/` `docs/` `tasks/` | 定口径、做词表、写报告。不写算法 |
+| **B** 王文挺 `@wwt1733` | `pipeline/` | 只产候选。不写评测 |
+| **C** 邱润峰 `@Krinph` | `db/` `service/` `eval/` `scripts/` | 建库、评测、复现。不定口径 |
+
+完整名单见 `.github/CODEOWNERS`。要改别人的文件 → 开 issue，别自己动。
+
+**四个文件是全组禁区**（改了必须三人同意）：
+
+- `db/schema.sql` —— 只有 C 能改，改完全员重跑
+- `docs/metrics.md` —— 只有 A 能改，改了所有人的数字作废
+- `docs/decision-log.md` —— 可新增，改已冻结条目需 RG3
+- `AGENTS.md` —— 三人共管
+
+---
+
+## 5. 卡住了怎么办（先查这张表）
+
+| 症状 | 原因 | 解决 |
+|---|---|---|
+| `git commit` 报「未开启审查记录」 | 没走审查 | 先 `open` → `verdict`，再 commit |
+| 钩子没反应，提交直接成功 | 没设 `core.hooksPath`，或钩子被转成 CRLF | `git config core.hooksPath .githooks`；确认 `.gitattributes` 里有 `.githooks/* text eol=lf` |
+| 报「代码在审查之后又被改动过」 | 审查后 agent 又改了文件 | 重新 `open` → `verdict`。**这是特性，不是 bug** |
+| PR 显示 *Waiting for code owner* 但没人能批 | 三人没有 write 权限 | Settings → Collaborators，确认三人都已接受邀请且角色是 **Write** |
+| `git push origin main` 报 `GH006` | 分支保护生效 | 正常。改走分支 + PR |
+| 审查卡里标红「越界」 | 改了别人目录 | 回滚那次改动，开 issue 让 owner 改 |
+| 两个人算出不同的 F1 | 口径不一致 | **停下**，走 RG3，由 A 裁定。不要各自报自己的数 |
+| 合并冲突 | 两人改了同一文件 | **谁后改谁解**。`git pull --rebase origin main` 后手工解，不要 `push -f` |
+| 换机跑不起来 | 依赖或路径写死 | 15% 的分数就在这。用相对路径、锁依赖、README 写清步骤 |
+
+### 三个不要
+
+1. **不要 `git push -f`**（分支保护会拦，但别试）
+2. **不要 `git commit --no-verify`**（绕过审查，RG5 会看到）
+3. **不要为了指标好看去调测试集**（20% 的评测分直接归零）
+
+---
+
+## 6. 每周例会看三个数
+
+```bash
+# 1. 审查有没有在真做（打回率 0% 说明没人看）
+grep -c "通过" docs/review-log.md
+grep -c "打回" docs/review-log.md
+
+# 2. 标注进度（每人应到 200 条）
+python -c "
+import sqlite3;c=sqlite3.connect('derived/kw.sqlite')
+print(c.execute('select annotator,count(*) from annotations group by 1').fetchall())"
+
+# 3. 门禁走到哪了（G1 D1 / G2 D3 / G3 D7 / G4 D10 / G5 D12）
+git log --oneline main | head -20
+```
+
+| 打回率 | 说明 |
+|---|---|
+| 0% | **审查是走过场。** 三个人都没真的看 |
+| 10–25% | 健康 |
+| > 40% | 契约没定清，agent 在反复猜，回头改 `docs/metrics.md` 或任务卡 |
+
+---
+
+## 7. 交作业前
+
+- [ ] `python run_all.py` 在干净 venv 里跑通，耗时和截图贴进 README
+- [ ] `docs/review-log.md` 里每个任务都有记录，且打回率不是 0
+- [ ] `git clone` 到另一个目录能跑（换机测试）
+- [ ] 报告里每个数字都能追到一条命令
+- [ ] 报告里有边界声明：「仅限 20,000 条教学样本」
+- [ ] 三个人的贡献系数在 D10 前公示过，不是最后才评
+
+---
+
+## 8. 一句话原则
+
+> **宁可停下来问三分钟，不要猜错做三小时。**
+>
+> 契约优先于个人判断。要改契约，走 RG3，不要先改了再说。
