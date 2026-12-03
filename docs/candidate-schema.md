@@ -72,12 +72,21 @@ def normalize(scores: list[float]) -> list[float]:
   "similarity": 0.7341,
   "from_keyword": "SEA ICE",
   "neighbor_title": "Arctic sea ice concentration 1978-2015",
-  "rank": 1
+  "rank": 1,
+  "support": 3
 }
 ```
 
 - `neighbor_id` 必须是**有关键词的真实记录**的 record_id
 - `rank`：该邻居在 Top-K 里的名次，用于分析 K 的影响
+- `support`：Top-K 邻居里**有几个给出了同一个词**（`neighbor_id` 记的是相似度最高那次）。
+  同一邻居的所有词共享同一相似度，归一化后必然形成"高分平台"（实测 25% 的行 score=1.0），
+  只按 score 排序时平台内部实际由字母序决定。`support` 提供平台内的区分依据：
+  merge 排序可用 `(-best_score, -support, keyword)`，优先多邻居共识的词。
+- **源词黑名单**：邻居的关键词来自人工标注，混有 `Published_External` 这类
+  "绝对不标"的形态（规范第 4 节）。M2 在搬运前按规范第 4、5 节过滤，
+  规则表在 `pipeline/m2_similar.py` 的 `NON_TOPIC_KEYWORDS`，`--no-blacklist` 可关。
+  这是**搬运时的过滤**，不改邻居库本身。
 
 ### M3 统计提取
 
@@ -115,12 +124,34 @@ def normalize(scores: list[float]) -> list[float]:
   1. 同一 (record_id, keyword) 只保留一行
   2. 分数取各路最高分，不是求和（求和会让"三路都弱命中"压过"一路强命中"）
   3. methods 字段记录所有来源方法，JSON 数组，按固定顺序 ["M1","M2","M3","M4"]
-  4. 按 best_score 降序排列，截断到 N=5
+  4. 按 (-best_score, method_rank, -support, keyword) 排列，截断到 N=5
+     method_rank = M1(0) < M2(1) < M3(2) < M4(3)
 输出：candidates_mapped 表
 ```
 
 **固定顺序的理由**：消融实验要按 method 过滤后重跑，
 若顺序不固定，同一份数据两次运行的 Top-5 可能不同，实验不可复现。
+
+### 排序为什么不是"只看 best_score"（RG3 · 2026-12-03）
+
+三路的最高分都经常是 1.0（M1 命中即 1.0；M2/M3 记录内归一化后头部也是 1.0），
+只看 best_score 时 Top-5 实际由 `keyword` 的字母序决定，等于随机截断。
+因此追加两个 tie-break 维度：
+
+| 维度 | 依据 | 作用范围 |
+|---|---|---|
+| `method_rank` | annotation-guide 第 6 节"先想受控词，实在没有才用自由词" | 跨方法同分 |
+| `support` | M2 的 Top-K 邻居共识数（其他方法无此字段，记 0） | **同一方法内部**，打破 M2 的高分平台 |
+
+**`support` 不能单独用于跨方法排序**。它只有 M2 提供，跨方法比较等于"M2 必胜"，
+与 M2 是否更准无关。实测纯 support 排序会把 M1 行数从 5,362 压到 2,644、
+映射率从 17.8% 降到 12.7%，所以 method_rank 必须排在 support 之前。
+
+三档口径都保留在 `merge.py --sort`（`priority` 默认 / `support` / `score`），
+供 C10 消融对照。
+
+> 本条已按 RG3 批准（发起人 B，2026-12-03）。`method_rank` 属于 decision-log
+> 意义上的"手工调权重"，需在 `docs/decision-log.md` 补一条记录（A 维护）。
 
 ### 写入 candidates_mapped 时
 
