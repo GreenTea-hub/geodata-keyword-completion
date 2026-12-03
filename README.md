@@ -3,7 +3,12 @@
 基于标题与描述的地学数据集**关键词自动补全与质量改进**。
 
 > 计算机工程实训 · 第二层：分类与标注质量改进
-> 谢嘉辉（A·口径/词表/报告）· 王文挺（B·算法）· 邱润峰（C·工程/评测）
+>
+> | 角色 | 姓名 | GitHub | 负责 |
+> |---|---|---|---|
+> | A | 谢嘉辉（组长） | [@GreenTea-hub](https://github.com/GreenTea-hub) | 口径 / 词表 / 报告 |
+> | B | 王文挺 | [@wwt1733](https://github.com/wwt1733) | 算法 M1/M2/M3 |
+> | C | 邱润峰 | [@Krinph](https://github.com/Krinph) | 工程 / 评测 |
 
 ---
 
@@ -104,12 +109,15 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 
 | 角色 | 可改目录 | 不做什么 |
 |---|---|---|
-| **A** 组长 | `assets/` `docs/` `tasks/` | 不写算法、不写 Flask |
-| **B** 算法 | `pipeline/` | 不写评测（避免运动员兼裁判） |
-| **C** 工程/评测 | `db/` `service/` `eval/` `scripts/` | 不定口径（只实现 A 定的） |
+| **A** 谢嘉辉 `@GreenTea-hub` | `assets/` `docs/` `tasks/` | 不写算法、不写 Flask |
+| **B** 王文挺 `@wwt1733` | `pipeline/` | 不写评测（避免运动员兼裁判） |
+| **C** 邱润峰 `@Krinph` | `db/` `service/` `eval/` `scripts/` | 不定口径（只实现 A 定的） |
 
-完整规则见 `AGENTS.md` 铁律 1。**CODEOWNERS 里的 `@TODO-*` 必须先换成真实用户名**，
-否则文件所有权保护不生效。
+完整规则见 `AGENTS.md` 铁律 1，名单见 `.github/CODEOWNERS`。
+
+**CODEOWNERS 只在 PR 上生效，直接 push 到 main 不受约束。**
+所以 main 必须开 Branch protection 并勾选 *Require review from Code Owners*，
+否则文件所有权保护形同虚设。
 
 ---
 

@@ -48,13 +48,16 @@ GCMD 受控词表。最终主口径 7,163 条。
 
 | 角色 | 你可以改 | 你绝对不能改 |
 |---|---|---|
-| **A** 谢嘉辉 | `assets/` `docs/`（除 candidate-schema）`tasks/` | `pipeline/` `service/` `eval/` `db/` |
-| **B** 王文挺 | `pipeline/` `docs/candidate-schema.md` | `service/` `eval/` `db/` `assets/` `docs/metrics.md` |
-| **C** 邱润峰 | `db/` `service/` `eval/` `scripts/` `data/` `.github/` `README.md` `requirements.txt` `run_all.py` | `pipeline/` `assets/` `docs/metrics.md` |
+| **A** 谢嘉辉 `@GreenTea-hub` | `assets/` `docs/`（除 candidate-schema）`tasks/` | `pipeline/` `service/` `eval/` `db/` |
+| **B** 王文挺 `@wwt1733` | `pipeline/` `docs/candidate-schema.md` | `service/` `eval/` `db/` `assets/` `docs/metrics.md` |
+| **C** 邱润峰 `@Krinph` | `db/` `service/` `eval/` `scripts/` `data/` `.github/` `README.md` `requirements.txt` `run_all.py` | `pipeline/` `assets/` `docs/metrics.md` |
 
 **跨目录修改的唯一合法途径**：开 issue，说明为什么必须跨，由 owner 改或授权。
 
 **`db/schema.sql` 只有 C 能改。** 你要新字段 → 开 issue → C 改 → 全员重跑。
+
+> 注意：`.github/CODEOWNERS` 只在 PR 上生效。**谁都不能直接 push main**，
+> main 已设 Branch protection。绕过 PR 直接推，等于放弃文件所有权保护。
 
 ### 铁律 2｜契约先行，八个文件在 D1 冻结
 

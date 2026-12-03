@@ -1,43 +1,44 @@
 # CODEOWNERS —— 文件所有权，防止三个 agent 互相覆盖
 #
-# 用法：把下面的 @TODO-* 换成真实 GitHub 用户名后提交。
-# 未替换前 CODEOWNERS 不会生效，等于没有保护。
-#
-#   谢嘉辉（组长）  -> @TODO-XJH
-#   王文挺          -> @TODO-WWT
-#   邱润峰          -> @TODO-QRF
+#   谢嘉辉（组长，A）  @GreenTea-hub
+#   王文挺（B）        @wwt1733
+#   邱润峰（C）        @Krinph
 #
 # 规则：一个路径只有一个 owner。跨目录修改必须由 owner 批准。
+# 注意：CODEOWNERS 只在 PR 上生效，直接 push 到 main 不受约束。
+#       所以 main 分支要开 Branch protection（Require review from Code Owners）。
 
-# ---------- A：口径 / 词表 / 文档 ----------
-/assets/                @TODO-XJH
-/docs/metrics.md        @TODO-XJH
-/docs/decision-log.md   @TODO-XJH
-/docs/annotation-guide.md @TODO-XJH
-/docs/audit-rules.md    @TODO-XJH
-/docs/audit-report.md   @TODO-XJH
-/docs/roles/A-pm.md     @TODO-XJH
-/tasks/                 @TODO-XJH
+# ---------- A：谢嘉辉 —— 口径 / 词表 / 文档 ----------
+/assets/                  @GreenTea-hub
+/docs/metrics.md          @GreenTea-hub
+/docs/decision-log.md     @GreenTea-hub
+/docs/annotation-guide.md @GreenTea-hub
+/docs/audit-rules.md      @GreenTea-hub
+/docs/audit-report.md     @GreenTea-hub
+/docs/roles/A-pm.md       @GreenTea-hub
+/tasks/                   @GreenTea-hub
 
-# ---------- B：算法 ----------
-/pipeline/              @TODO-WWT
-/docs/candidate-schema.md @TODO-WWT
-/docs/roles/B-algo.md   @TODO-WWT
+# ---------- B：王文挺 —— 算法 ----------
+/pipeline/                @wwt1733
+/docs/candidate-schema.md @wwt1733
+/docs/roles/B-algo.md     @wwt1733
 
-# ---------- C：工程 / 评测 / 基础设施 ----------
-/db/                    @TODO-QRF
-/service/               @TODO-QRF
-/eval/                  @TODO-QRF
-/scripts/               @TODO-QRF
-/.github/               @TODO-QRF
-/.githooks/             @TODO-QRF
-/requirements.txt       @TODO-QRF
-/README.md              @TODO-QRF
-/run_all.py             @TODO-QRF
-/data/                  @TODO-QRF
-/docs/roles/C-eng.md    @TODO-QRF
+# ---------- C：邱润峰 —— 工程 / 评测 / 基础设施 ----------
+/db/                      @Krinph
+/service/                 @Krinph
+/eval/                    @Krinph
+/scripts/                 @Krinph
+/.github/                 @Krinph
+/.githooks/               @Krinph
+/requirements.txt         @Krinph
+/README.md                @Krinph
+/run_all.py               @Krinph
+/data/                    @Krinph
+/.gitattributes           @Krinph
+/.gitignore               @Krinph
+/docs/roles/C-eng.md      @Krinph
 
 # ---------- 全员共管（改动需三人 approve） ----------
-/AGENTS.md              @TODO-XJH @TODO-WWT @TODO-QRF
-/docs/review-gates.md   @TODO-XJH @TODO-WWT @TODO-QRF
-/docs/review-log.md     @TODO-XJH @TODO-WWT @TODO-QRF
+/AGENTS.md                @GreenTea-hub @wwt1733 @Krinph
+/docs/review-gates.md     @GreenTea-hub @wwt1733 @Krinph
+/docs/review-log.md       @GreenTea-hub @wwt1733 @Krinph

@@ -128,7 +128,8 @@ def ownership_report(files: list[str], role: str) -> tuple[list[str], list[str]]
             violations.append(f"越界：{f} 属于 {o}，你是 {role}")
         if f in PROTECTED:
             protected_hits.append(f)
-    return violations, protected_hits
+    # 去重但保持顺序：一个文件可能同时命中"共管"和"受保护"两条规则
+    return (list(dict.fromkeys(violations)), list(dict.fromkeys(protected_hits)))
 
 
 def cmd_open(a) -> int:
