@@ -10,7 +10,16 @@
 3. methods = 来源方法的固定顺序 ["M1","M2","M3","M4"]，**不按分数排**
    （消融要按 method 过滤后重跑，顺序不固定会让两次 Top-5 不同）
 4. 查 mapping：命中填 keyword_gcmd + mapped=1，否则 mapped=0 但**行必须保留**
-5. 按 (-best_score, keyword) 排序，截断到 N=5
+5. 按 (-best_score, method_rank, -support, keyword) 排序，截断到 N=5
+   - `support` 只由 M2 提供（=Top-K 邻居里给出该词的不同邻居数），其他路记 0，
+     合并时取各路最大值。它**只在同一方法内部**起作用（打破 M2 的高分平台）。
+   - `method_rank` = M1 < M2 < M3 < M4。依据 annotation-guide 第 6 节
+     "先想受控词，实在没有才用自由词"：M1 命中即受控词、M3 是自由词，
+     同分时受控词在前是有依据的，不是为了指标好看。
+   - **不能只用 support 跨方法排序**：support 只有 M2 有，跨方法比等于
+     "M2 必胜"。实测纯 support 排序会把映射率从 17.8% 压到 12.7%
+     （M1 行数腰斩），所以必须带 method_rank 作为前一维。
+   - RG3 已批准（2026-12-03）；`--sort score` / `--sort support` 保留旧口径供消融。
 6. 写库，用 run_id 区分运行
 
 两条与 schema 有关的现实约束（已写进 RG2 请求）
@@ -69,25 +78,34 @@ def load_jsonl(path: Path) -> list[dict]:
     return rows
 
 
-def merge_rows(rows: list[dict], topn: int) -> list[dict]:
-    """按 (record_id, norm_text(keyword)) 合并，返回每记录不超过 topn 行。"""
+def merge_rows(rows: list[dict], topn: int, sort_mode: str = "priority") -> list[dict]:
+    """按 (record_id, norm_text(keyword)) 合并，返回每记录不超过 topn 行。
+
+    sort_mode="priority"：(-best_score, method_rank, -support, keyword)，RG3 口径（默认）
+    sort_mode="support" ：(-best_score, -support, keyword)，无方法优先级，消融对照
+    sort_mode="score"   ：(-best_score, keyword)，RG3 之前的旧口径，消融对照
+    """
     groups: dict[tuple[str, str], dict] = {}
     for r in rows:
         rid = r["record_id"]
         raw = str(r["keyword"]).strip()
         if not raw:
             continue
+        # support 只有 M2 会给（evidence.support），其余方法按 0 计
+        sup = int((r.get("evidence") or {}).get("support") or 0)
         key = (rid, norm_text(raw))
         g = groups.get(key)
         if g is None:
             groups[key] = {
                 "record_id": rid, "norm": norm_text(raw), "keyword_raw": raw,
                 "best_score": float(r["score"]),
+                "support": sup,
                 "methods": {r["method"]},
                 "_best_method": r["method"],
             }
             continue
         g["methods"].add(r["method"])
+        g["support"] = max(g["support"], sup)     # 各路取最大，不累加
         score = float(r["score"])
         if score > g["best_score"] + 1e-12:
             g["best_score"] = score
@@ -104,14 +122,26 @@ def merge_rows(rows: list[dict], topn: int) -> list[dict]:
         by_record[g["record_id"]].append(g)
 
     out: list[dict] = []
+    method_rank = {m: i for i, m in enumerate(METHOD_ORDER)}
     for rid, items in by_record.items():
-        # 排序键：分数降序 + 词原文升序（第二键保证稳定，卡第 5 节第 5 条）
-        items.sort(key=lambda x: (-round(x["best_score"], 6), x["keyword_raw"]))
+        if sort_mode == "score":
+            # 旧口径：分数降序 + 词原文升序（第二键保证稳定）
+            items.sort(key=lambda x: (-round(x["best_score"], 6), x["keyword_raw"]))
+        elif sort_mode == "support":
+            # 消融口径：support 跨方法比较（support 只有 M2 有，等于 M2 必胜）
+            items.sort(key=lambda x: (-round(x["best_score"], 6), -x["support"],
+                                      x["keyword_raw"]))
+        else:
+            # RG3 口径：分数 → 方法优先级（受控词优先）→ 同方法内多邻居共识 → 词原文
+            items.sort(key=lambda x: (-round(x["best_score"], 6),
+                                      method_rank[x["_best_method"]],
+                                      -x["support"], x["keyword_raw"]))
         for g in items[:topn]:
             out.append({
                 "record_id": rid,
                 "keyword_raw": g["keyword_raw"],
                 "best_score": round(g["best_score"], 6),
+                "support": g["support"],
                 "methods": [m for m in METHOD_ORDER if m in g["methods"]],
             })
     out.sort(key=lambda x: (x["record_id"], -x["best_score"], x["keyword_raw"]))
@@ -193,7 +223,7 @@ def run(args: argparse.Namespace) -> int:
         print("输入为空", file=sys.stderr)
         return 2
 
-    merged = merge_rows(rows, args.topn)
+    merged = merge_rows(rows, args.topn, sort_mode=args.sort)
     run_id = args.run_id or new_run_id("merge")
 
     db = Path(args.db)
@@ -214,7 +244,10 @@ def run(args: argparse.Namespace) -> int:
     if not args.quiet:
         print(f"合并完成：{len(rows)} 行输入 -> {stats['inserted']} 行入库")
         print(f"  输入：{', '.join(f'{k}={v}' for k, v in per_file.items())}")
-        print(f"  记录 {len(records)} 条；每记录最多 {max(per_rec.values())} 行（topn={args.topn}）")
+        print(f"  记录 {len(records)} 条；每记录最多 {max(per_rec.values())} 行"
+              f"（topn={args.topn}，排序={args.sort}）")
+        print(f"  进入 Top-{args.topn} 的行里 support>0 有 "
+              f"{sum(1 for m in merged if m['support'] > 0)} 行（M2 多邻居共识）")
         print(f"  多路共同命中的词 {n_multi} 行；覆盖 {len(mapping)} 条映射（{mapping_src}）")
         print(f"  mapped=1 {stats['mapped']} 行（{stats['mapped'] / max(stats['inserted'], 1):.1%}），"
               f"mapped=0 {stats['inserted'] - stats['mapped']} 行")
@@ -228,6 +261,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--inputs", nargs="+", required=True, help="M1/M3 的 JSONL，可只给一路")
     p.add_argument("--db", default=str(ROOT / "derived" / "kw.sqlite"))
     p.add_argument("--topn", type=int, default=5, help="每记录保留的候选数（N=5，metrics.md 第 3 节）")
+    p.add_argument("--sort", choices=["priority", "support", "score"], default="priority",
+                   help="priority=(-score,方法优先级,-support,kw)，RG3 口径（默认）；"
+                        "support=(-score,-support,kw)，无方法优先级；"
+                        "score=(-score,kw)，RG3 之前的口径。后两个只供消融")
     p.add_argument("--run-id", default=None, help="不传则自动生成并写 runs 表")
     p.add_argument("--mapping-csv", default=str(DEFAULT_MAPPING))
     p.add_argument("--quiet", action="store_true")
