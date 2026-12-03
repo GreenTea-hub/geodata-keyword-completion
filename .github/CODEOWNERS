@@ -1,0 +1,43 @@
+# CODEOWNERS —— 文件所有权，防止三个 agent 互相覆盖
+#
+# 用法：把下面的 @TODO-* 换成真实 GitHub 用户名后提交。
+# 未替换前 CODEOWNERS 不会生效，等于没有保护。
+#
+#   谢嘉辉（组长）  -> @TODO-XJH
+#   王文挺          -> @TODO-WWT
+#   邱润峰          -> @TODO-QRF
+#
+# 规则：一个路径只有一个 owner。跨目录修改必须由 owner 批准。
+
+# ---------- A：口径 / 词表 / 文档 ----------
+/assets/                @TODO-XJH
+/docs/metrics.md        @TODO-XJH
+/docs/decision-log.md   @TODO-XJH
+/docs/annotation-guide.md @TODO-XJH
+/docs/audit-rules.md    @TODO-XJH
+/docs/audit-report.md   @TODO-XJH
+/docs/roles/A-pm.md     @TODO-XJH
+/tasks/                 @TODO-XJH
+
+# ---------- B：算法 ----------
+/pipeline/              @TODO-WWT
+/docs/candidate-schema.md @TODO-WWT
+/docs/roles/B-algo.md   @TODO-WWT
+
+# ---------- C：工程 / 评测 / 基础设施 ----------
+/db/                    @TODO-QRF
+/service/               @TODO-QRF
+/eval/                  @TODO-QRF
+/scripts/               @TODO-QRF
+/.github/               @TODO-QRF
+/.githooks/             @TODO-QRF
+/requirements.txt       @TODO-QRF
+/README.md              @TODO-QRF
+/run_all.py             @TODO-QRF
+/data/                  @TODO-QRF
+/docs/roles/C-eng.md    @TODO-QRF
+
+# ---------- 全员共管（改动需三人 approve） ----------
+/AGENTS.md              @TODO-XJH @TODO-WWT @TODO-QRF
+/docs/review-gates.md   @TODO-XJH @TODO-WWT @TODO-QRF
+/docs/review-log.md     @TODO-XJH @TODO-WWT @TODO-QRF

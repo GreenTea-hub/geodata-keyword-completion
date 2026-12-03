@@ -1,0 +1,26 @@
+# 人工审查记录
+
+> 本文件是《AI 使用记录》的核心证据：每一次闸门都**有人**做出判断。
+> 由 `scripts/review_gate.py verdict` 自动追加。**不要手改历史行**——
+> 审查记录被篡改，这门课的 15%（AI 使用规范）直接归零。
+
+## 怎么用
+
+```bash
+# 1. agent 改完代码，生成审查事实（含真实 diff、越界检查、改动指纹）
+python scripts/review_gate.py open --task T-B2 --gate RG2
+
+# 2. agent 按 AGENTS.md 第 5 节格式输出审查框，停下等人
+
+# 3. 人看完，记录结论（交互式，会问 通过/打回/有条件通过）
+python scripts/review_gate.py verdict --task T-B2 --gate RG2
+
+# 4. 提交时 hook 自动校验：没审查、被打回、或审查后代码又改了，都会被拦
+git commit -m "..."
+```
+
+## 记录表
+
+| 时间 | 任务 | 闸门 | 角色 | 改动文件 | 指纹 | 结论 | 原因/条件 |
+|---|---|---|---|---|---|---|---|
+| 2026-12-03 09:36 | T-C1 | RG2 | C | 28 个（pre-commit, CODEOWNERS…） | `ae67027ed97b48b8` | **通过** | D1 契约冻结：10 表 2 视图对齐设计说明 3.1，新增 meta/runs/sample_list 三表已记 decision-log D7；GCMD 25.3 实测 3783 行/2775 去重词；快照 20000 行可重建；资产重跑逐字节一致 |

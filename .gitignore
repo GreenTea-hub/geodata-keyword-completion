@@ -1,0 +1,37 @@
+# 原始数据与派生库都不入库（体积大、可由脚本重建）
+data/geodata-teaching.db
+data/*.db
+derived/
+*.db
+*.sqlite
+*.sqlite3
+
+# 中间产物与日志
+output/*
+!output/.gitkeep
+logs/
+*.log
+run_*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 注意：以下文件必须入库，不要加进忽略列表
+#   data/fixture_50.json   ← B/C 无全量快照时的唯一开发输入
+#   data/sample_300.csv    ← 标注清单，必须可复现
+#   assets/gcmd.json
+#   assets/mapping.csv
+
+# 审查状态（本地）
+.review/
