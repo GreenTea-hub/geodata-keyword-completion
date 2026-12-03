@@ -267,11 +267,17 @@ GUIDE = """
 """
 
 
+REVIEW_LOG = "docs/review-log.md"
+
+
 def cmd_check(a) -> int:
     pending_path = STATE_DIR / "pending.json"
     approved_path = ROOT / ".review" / "approved.json"
 
-    files = changed_files()
+    # 审查日志由 verdict 自己追加，它必然是「审批指纹之外」的改动。
+    # 若把它算进来，结论刚记录完就永远提交不上去（自己卡自己）。
+    # 所以这里和 content_hash 保持一致：忽略它。
+    files = [f for f in changed_files() if f != REVIEW_LOG]
     if not files:
         print("[review_gate] 没有待提交的改动，放行。")
         return 0
