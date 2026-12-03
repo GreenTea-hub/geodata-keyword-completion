@@ -72,12 +72,21 @@ def normalize(scores: list[float]) -> list[float]:
   "similarity": 0.7341,
   "from_keyword": "SEA ICE",
   "neighbor_title": "Arctic sea ice concentration 1978-2015",
-  "rank": 1
+  "rank": 1,
+  "support": 3
 }
 ```
 
 - `neighbor_id` 必须是**有关键词的真实记录**的 record_id
 - `rank`：该邻居在 Top-K 里的名次，用于分析 K 的影响
+- `support`：Top-K 邻居里**有几个给出了同一个词**（`neighbor_id` 记的是相似度最高那次）。
+  同一邻居的所有词共享同一相似度，归一化后必然形成"高分平台"（实测 25% 的行 score=1.0），
+  只按 score 排序时平台内部实际由字母序决定。`support` 提供平台内的区分依据：
+  merge 排序可用 `(-best_score, -support, keyword)`，优先多邻居共识的词。
+- **源词黑名单**：邻居的关键词来自人工标注，混有 `Published_External` 这类
+  "绝对不标"的形态（规范第 4 节）。M2 在搬运前按规范第 4、5 节过滤，
+  规则表在 `pipeline/m2_similar.py` 的 `NON_TOPIC_KEYWORDS`，`--no-blacklist` 可关。
+  这是**搬运时的过滤**，不改邻居库本身。
 
 ### M3 统计提取
 
