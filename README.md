@@ -75,6 +75,7 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 
 ```
 .
+├── CONTRIBUTING.md            ← 人看这一页：每天怎么干、PR 怎么走
 ├── AGENTS.md                  ← 三个 agent 的共同约束（必读）
 ├── db/
 │   ├── schema.sql             ← 契约①10 张表 + 2 视图（只有 C 能改）
