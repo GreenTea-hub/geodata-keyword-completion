@@ -110,9 +110,13 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 ├── scripts/
 │   ├── fetch_data.py          ← 解压数据包 + SHA256 校验（clone 后先跑这个）
 │   ├── pack_data.py           ← 把数据包重打成 zip（带校验和，可复现）
+│   ├── task.py                ← 任务全景 / 依赖检查 / 报阻塞
 │   ├── build_assets.py        ← 生成 assets 与 data（seed 固定）
 │   └── review_gate.py         ← 审查闸门工具
-├── tasks/                     ← 任务卡（agent 直接读）
+├── tasks/
+│   ├── README.md              ← 27 张任务卡的索引与依赖图
+│   ├── T-A*.md T-B*.md T-C*.md T-S*.md
+│   └── _TEMPLATE.md           ← 新卡的模板
 └── run_all.py                 ← 一键复现（待实现）
 ```
 
