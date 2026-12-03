@@ -22,6 +22,18 @@
    - RG3 已批准（2026-12-03）；`--sort score` / `--sort support` 保留旧口径供消融。
 6. 写库，用 run_id 区分运行
 
+仅标题层策略（T-B7 的决定，RG3 授权跨卡修改本文件）
+-----------------------------------------------------
+主口径 7,163 条里有 3,666 条连描述都没有。这一层没有上下文，
+M2 搬来的词常与主题无关（实测抽样：脊椎动物标本馆 → frieze / Sculpture / CAPEX），
+M3 则是把标题自己切碎还回去。默认策略 `m1_if_hit`：
+
+  - 该层**有 M1 候选**的记录 → 只放行 M1，丢掉 M2/M3（去掉被淹没的噪声）
+  - 该层**没有 M1 候选**的记录 → 三路都留（不制造零候选，保住覆盖）
+
+另两个值供对照：`m1_only`（一律只放 M1，会让 3,045 条记录零候选）、
+`keep`（三路全参与，B7 之前的行为）。三档实测见 review-log 的 RG3 记录。
+
 两条与 schema 有关的现实约束（已写进 RG2 请求）
 ------------------------------------------------
 a) `candidates_mapped` 的唯一键是 (record_id, keyword_raw)，**不含 run_id**。
@@ -203,6 +215,16 @@ def write_db(db: Path, merged: list[dict], mapping: dict, run_id: str) -> dict:
     return stats
 
 
+def load_title_only_ids(conn: sqlite3.Connection) -> set[str]:
+    """主口径里"连描述都没有"的那一层（与 title_only.py 的 is_title_only 同定义）。
+
+    语料来自 records 表：未删除、无关键词、无描述。共 3,666 条。
+    """
+    return {r[0] for r in conn.execute(
+        "SELECT record_id FROM records"
+        " WHERE is_deleted = 0 AND n_keywords = 0 AND has_description = 0")}
+
+
 # --------------------------------------------------------------------------- #
 # 主流程
 # --------------------------------------------------------------------------- #
@@ -223,15 +245,38 @@ def run(args: argparse.Namespace) -> int:
         print("输入为空", file=sys.stderr)
         return 2
 
-    merged = merge_rows(rows, args.topn, sort_mode=args.sort)
     run_id = args.run_id or new_run_id("merge")
 
     db = Path(args.db)
     conn = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
     try:
         mapping, mapping_src = load_mapping(conn, Path(args.mapping_csv))
+        title_only_ids = load_title_only_ids(conn) if db.exists() else set()
     finally:
         conn.close()
+
+    # 仅标题层策略（T-B7 的决定，RG3 授权跨卡修改 merge）：
+    # 这一层没有描述，M2/M3 的候选基本不可信（实测 1,481 条记录的 Top-5 全是 M2，
+    # 而抽样里 M2 搬来的词常与主题无关），因此该层只放行 M1。
+    dropped_stratum = {"rows": 0, "records": set()}
+    if args.title_only_policy != "keep" and title_only_ids:
+        # m1_only   ：该层一律只放行 M1（没有 M1 的记录将零候选）
+        # m1_if_hit ：该层若有 M1 候选才只放行 M1；没有 M1 的记录保留三路（保覆盖）
+        m1_hit = {r["record_id"] for r in rows if r["method"] == "M1"}
+        kept = []
+        for r in rows:
+            if r["record_id"] in title_only_ids and r["method"] != "M1":
+                if args.title_only_policy == "m1_only" or r["record_id"] in m1_hit:
+                    dropped_stratum["rows"] += 1
+                    dropped_stratum["records"].add(r["record_id"])
+                    continue
+            kept.append(r)
+        rows = kept
+        if not rows:
+            print("过滤后输入为空", file=sys.stderr)
+            return 2
+
+    merged = merge_rows(rows, args.topn, sort_mode=args.sort)
 
     stats = write_db(db, merged, mapping, run_id)
 
@@ -251,6 +296,11 @@ def run(args: argparse.Namespace) -> int:
         print(f"  多路共同命中的词 {n_multi} 行；覆盖 {len(mapping)} 条映射（{mapping_src}）")
         print(f"  mapped=1 {stats['mapped']} 行（{stats['mapped'] / max(stats['inserted'], 1):.1%}），"
               f"mapped=0 {stats['inserted'] - stats['mapped']} 行")
+        if args.title_only_policy == "keep":
+            print("  仅标题层策略=keep：M1/M2/M3 全部参与该层")
+        else:
+            print(f"  仅标题层策略={args.title_only_policy}：丢弃该层非 M1 候选 "
+                  f"{dropped_stratum['rows']} 行（涉及 {len(dropped_stratum['records'])} 条记录）")
         print(f"  入库前清掉同记录旧行 {stats['deleted']} 行（schema 唯一键不含 run_id，见表说明）")
         print(f"  run_id = {run_id}")
     return 0
@@ -261,6 +311,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--inputs", nargs="+", required=True, help="M1/M3 的 JSONL，可只给一路")
     p.add_argument("--db", default=str(ROOT / "derived" / "kw.sqlite"))
     p.add_argument("--topn", type=int, default=5, help="每记录保留的候选数（N=5，metrics.md 第 3 节）")
+    p.add_argument("--title-only-policy", choices=["m1_if_hit", "m1_only", "keep"],
+                   default="m1_if_hit",
+                   help="仅标题层（3,666 条，无描述）的候选来源："
+                        "m1_only=只放行 M1；m1_if_hit=有 M1 才只放行 M1，否则三路都留；"
+                        "keep=三路全参与（旧行为）")
     p.add_argument("--sort", choices=["priority", "support", "score"], default="priority",
                    help="priority=(-score,方法优先级,-support,kw)，RG3 口径（默认）；"
                         "support=(-score,-support,kw)，无方法优先级；"
