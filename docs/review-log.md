@@ -24,3 +24,4 @@ git commit -m "..."
 | 时间 | 任务 | 闸门 | 角色 | 改动文件 | 指纹 | 结论 | 原因/条件 |
 |---|---|---|---|---|---|---|---|
 | 2026-12-03 09:36 | T-C1 | RG2 | C | 28 个（pre-commit, CODEOWNERS…） | `ae67027ed97b48b8` | **通过** | D1 契约冻结：10 表 2 视图对齐设计说明 3.1，新增 meta/runs/sample_list 三表已记 decision-log D7；GCMD 25.3 实测 3783 行/2775 去重词；快照 20000 行可重建；资产重跑逐字节一致 |
+| 2026-12-03 09:38 | T-C1 | RG2 | C | 4 个（.gitattributes, pre-commit…） | `1ffe77710c903a3b` | **通过** | 复查：实测发现 CRLF 使 pre-commit 静默失效（钩子打印拦截提示但提交仍成功）。已加 .gitattributes 强制 LF、钩子改用 exec 传递退出码、修正 open 截断 bug。实测未审查提交被拦、放行路径正常 |

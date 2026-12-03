@@ -250,37 +250,54 @@ def cmd_verdict(a) -> int:
     return 0
 
 
+GUIDE = """
+──────────────────────────────────────────────────────────────
+ 提交被拦住：本次改动未通过人工审查，或审查后代码被改动过。
+
+ 正确流程：
+   python scripts/review_gate.py open --task T-xx --gate RG2
+   （把审查卡输出给人，等人判断）
+   python scripts/review_gate.py verdict --task T-xx --gate RG2
+
+ 不要用 git commit --no-verify 绕过。RG5 会看到。
+──────────────────────────────────────────────────────────────
+"""
+
+
 def cmd_check(a) -> int:
     pending_path = STATE_DIR / "pending.json"
-    approved_path = STATE_DIR / "approved.json"
+    approved_path = ROOT / ".review" / "approved.json"
 
-    staged = content_hash([f for f in changed_files()])
-    if not changed_files():
+    files = changed_files()
+    if not files:
         print("[review_gate] 没有待提交的改动，放行。")
         return 0
-
-    if not pending_path.exists() and not approved_path.exists():
-        print("[review_gate] 未开启审查记录。")
-        print("  首次使用请先跑： python scripts/review_gate.py open --task T-xx --gate RG2")
-        print("  若确认本次提交不涉及代码变更（如只改文档），可加 --allow-untracked 跳过。")
-        return 1 if a.strict else 0
 
     if pending_path.exists():
         state = json.loads(pending_path.read_text(encoding="utf-8"))
         print(f"[review_gate] 任务 {state['task']} 的 {state['gate']} 审查尚未给出结论。")
-        print("  请先让人判断，然后运行 verdict。")
+        print(GUIDE)
         return 1
+
+    if not approved_path.exists():
+        print("[review_gate] 未开启审查记录。")
+        if a.strict:
+            print(GUIDE)
+            return 1
+        return 0
 
     appr = json.loads(approved_path.read_text(encoding="utf-8"))
     if appr.get("verdict") == "打回":
         print(f"[review_gate] 任务 {appr['task']} 上次审查结论为「打回」，不许提交。")
+        print(GUIDE)
         return 1
 
-    cur_hash = content_hash(changed_files())
+    cur_hash = content_hash(files)
     if appr.get("hash") and cur_hash != appr["hash"]:
         print("[review_gate] 代码在审查之后又被改动过。")
         print(f"  审查时指纹 {appr['hash']} / 当前指纹 {cur_hash}")
         print("  审查的是旧版本，不算数。请重新 open → verdict。")
+        print(GUIDE)
         return 1
 
     print(f"[review_gate] 通过：{appr['task']} {appr['gate']} 结论「{appr['verdict']}」。")

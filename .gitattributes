@@ -1,0 +1,20 @@
+# 统一行尾：仓库内一律 LF
+#
+# 为什么必须这么做：Windows 下 core.autocrlf=true 会把检出文件转成 CRLF，
+# 而 .githooks/pre-commit 是 sh 脚本，CRLF 会让脚本里的判断静默失效，
+# 表现是「钩子看起来在跑，但从来不拦」。
+# 这个坑已经踩过一次：钩子打印了拦截提示，提交却成功了。
+
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.py    text eol=lf
+*.sql   text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.csv   text eol=lf
+.githooks/* text eol=lf
+
+# 二进制文件不做转换
+*.db     binary
+*.sqlite binary

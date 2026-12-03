@@ -1,22 +1,9 @@
 #!/bin/sh
-# 提交前强制人工审查。启用方式（每个 clone 各做一次）：
+# 提交前强制人工审查。启用（每个 clone 各做一次）：
 #     git config core.hooksPath .githooks
+#     chmod +x .githooks/pre-commit
 #
-# 它检查两件事：
-#   1. 当前改动是否已有人给出「通过」结论
-#   2. 审查之后代码有没有被偷偷改过（指纹比对）
-
-python scripts/review_gate.py check
-if [ $? -ne 0 ]; then
-    echo ""
-    echo "──────────────────────────────────────────────────────────"
-    echo " 提交被拦住：本次改动未通过人工审查，或审查后代码被改动过。"
-    echo ""
-    echo " 正确流程："
-    echo "   python scripts/review_gate.py open --task T-xx --gate RG2"
-    echo "   （把审查卡输出给人，等人判断）"
-    echo "   python scripts/review_gate.py verdict --task T-xx --gate RG2"
-    echo "──────────────────────────────────────────────────────────"
-    exit 1
-fi
-exit 0
+# 本文件必须保持 LF 行尾（见 .gitattributes）。
+# 用 exec 让 python 的退出码直接成为钩子的退出码；
+# 不要写成 cmd; if [ $? -ne 0 ] —— CRLF 会让那一行静默失效。
+exec python scripts/review_gate.py check --strict
