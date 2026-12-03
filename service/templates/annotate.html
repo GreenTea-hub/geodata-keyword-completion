@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关键词补全 · 标注台</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --muted:#667085; --line:#e3e6eb;
+    --accent:#1f6feb; --accent-soft:#e8f0fe; --ok:#1a7f37; --bad:#cf222e; --warn:#9a6700;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55}
+  header{position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:10px 20px;background:#fff;border-bottom:1px solid var(--line)}
+  .brand{font-weight:650;letter-spacing:.2px}
+  .brand .tag{font:500 11px/1 var(--mono);color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:3px 7px;margin-left:6px;vertical-align:2px}
+  .who{display:flex;align-items:center;gap:14px;color:var(--muted)}
+  select,input,textarea,button{font:inherit;color:inherit}
+  select{padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+  .counter{font:600 13px/1 var(--mono);color:var(--ink)}
+  main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;padding:16px 20px 40px;max-width:1280px;margin:0 auto}
+  .col{display:flex;flex-direction:column;gap:16px;min-width:0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:8px}
+  .pill{border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-family:var(--mono);font-size:11px}
+  .pill.desc1{background:#eaf6ec;border-color:#c6e6cd;color:var(--ok)}
+  .pill.desc0{background:#fdf3e2;border-color:#efdcb8;color:var(--warn)}
+  h1{font-size:20px;line-height:1.35;margin:2px 0 12px;font-weight:650}
+  .desc{white-space:pre-wrap;word-break:break-word;max-height:46vh;overflow:auto;
+    background:#fbfbfc;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13.5px}
+  .muted{color:var(--muted)}
+  .hint{font-size:12px;color:var(--muted);margin-top:6px}
+  .side .card{padding:14px 16px}
+  .side h2{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:0 0 10px;font-weight:600}
+  .rules ol{margin:0;padding-left:18px}
+  .rules li{margin:3px 0;font-size:12.5px;color:#3d444d}
+  label.field{display:block;margin-bottom:14px}
+  label.field>span{display:flex;justify-content:space-between;align-items:baseline;
+    font-size:12.5px;font-weight:600;margin-bottom:5px}
+  label.field em{font-style:normal;font-weight:400;color:var(--muted);font-size:11.5px}
+  textarea,input[type=text]{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:7px;
+    background:#fff;resize:vertical;font-family:var(--mono);font-size:13px}
+  textarea:focus,input:focus,select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+  .actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  button{background:var(--accent);color:#fff;border:0;border-radius:7px;padding:9px 16px;font-weight:600;cursor:pointer}
+  button:disabled{opacity:.55;cursor:progress}
+  a{color:var(--accent);text-decoration:none}
+  #status{font-size:12.5px;min-height:18px}
+  .ok{color:var(--ok)} .bad{color:var(--bad)} .warn{color:var(--warn)}
+  .suggest-toggle{display:flex;align-items:center;gap:8px;font-size:12.5px}
+  .suggest-toggle .warn{font-size:11px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip{border:1px solid var(--line);background:#fafbfc;border-radius:999px;padding:3px 9px;
+    font:12px var(--mono);cursor:pointer}
+  .chip:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .prog-row{display:grid;grid-template-columns:44px 1fr 64px;gap:8px;align-items:center;margin:7px 0;font-size:12px}
+  .bar{height:6px;background:#eceff3;border-radius:999px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:var(--accent);width:0}
+  .prog-row .num{font-family:var(--mono);text-align:right;color:var(--muted)}
+  .empty{text-align:center;padding:48px 12px;color:var(--muted)}
+  .empty strong{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+  .toast{position:fixed;right:20px;bottom:20px;background:#1b1f24;color:#fff;padding:10px 14px;
+    border-radius:8px;font-size:13px;opacity:0;transform:translateY(6px);transition:.18s;pointer-events:none}
+  .toast.show{opacity:1;transform:none}
+  @media (max-width:980px){main{grid-template-columns:1fr}.desc{max-height:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">关键词补全 · 标注台<span class="tag">T-C4</span></div>
+  <div class="who">
+    <span class="counter" id="counter">— / —</span>
+    <label>标注人
+      <select id="annotator">
+        {% for a in annotators %}<option value="{{ a }}">{{ a }}</option>{% endfor %}
+      </select>
+    </label>
+  </div>
+</header>
+
+<main>
+  <div class="col">
+    <section class="card" id="recordCard">
+      <div class="meta" id="meta"></div>
+      <h1 id="title">载入中…</h1>
+      <div id="descWrap"><div class="desc" id="desc"></div></div>
+      <div id="descEmpty" class="hint" hidden>这条记录没有描述，只有标题（仅标题层）。按标注规范第 7 节处理：允许只标 1–2 个，note 写「仅标题」。</div>
+    </section>
+
+    <section class="card">
+      <label class="field">
+        <span>keywords <em>受控词，全大写，3–8 个，按相关性降序；每行一个</em></span>
+        <textarea id="keywords" rows="6" placeholder="SEA ICE&#10;ICE THICKNESS&#10;ARCTIC OCEAN"></textarea>
+      </label>
+      <label class="field">
+        <span>free_keywords <em>词表覆盖不到的专业术语，≤3 个，保留原文大小写</em></span>
+        <textarea id="freeKeywords" rows="2" placeholder="ice algae"></textarea>
+      </label>
+      <label class="field">
+        <span>note <em>keywords 少于 {{ min_keywords }} 个时必填；二次修改也写这里</em></span>
+        <input type="text" id="note" placeholder="例如：仅标题 / 描述不可读 / 原标注有误：…">
+      </label>
+      <div class="actions">
+        <button id="submitBtn">提交并取下一条</button>
+        <span id="status"></span>
+        <a id="traceLink" href="#" target="_blank" rel="noopener" hidden>查看这条的全链路 →</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="col side">
+    <section class="card suggest">
+      <h2>候选建议</h2>
+      <label class="suggest-toggle">
+        <input type="checkbox" id="suggestToggle">
+        显示候选建议 <span class="warn">仅第二轮校对，第一轮必须关闭</span>
+      </label>
+      <div class="chips" id="suggestList"></div>
+      <div class="hint">关闭候选是为了避免三人趋同、Kappa 虚高（decision-log D6）。</div>
+    </section>
+
+    <section class="card progress">
+      <h2>进度</h2>
+      <div id="progressRows" class="muted">载入中…</div>
+      <div class="hint" id="progressFoot"></div>
+    </section>
+
+    <section class="card rules">
+      <h2>提交前 30 秒自查</h2>
+      <ol>
+        <li>全大写，3–8 个，按相关性降序</li>
+        <li>不标 <code>EARTH SCIENCE</code>，不同时标父子节点</li>
+        <li>不标格式词 / 机构名 / 时间段 / 内部标志位</li>
+        <li>free_keywords ≤ {{ max_free }}，总数 ≤ {{ max_total }}</li>
+        <li>少于 3 个时，note 写明原因</li>
+      </ol>
+      <div class="hint">提交后不悄悄改；要改就在 note 里留痕（标注规范第 3 节）。</div>
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const ANNOTATORS = {{ annotators|tojson }};
+const state = { record: null, startedAt: 0, busy: false };
+
+const el = (id) => document.getElementById(id);
+const counter = el('counter'), meta = el('meta'), title = el('title'),
+      desc = el('desc'), descWrap = el('descWrap'), descEmpty = el('descEmpty'),
+      kwBox = el('keywords'), freeBox = el('freeKeywords'), noteBox = el('note'),
+      statusEl = el('status'), submitBtn = el('submitBtn'), traceLink = el('traceLink'),
+      suggestToggle = el('suggestToggle'), suggestList = el('suggestList'),
+      toastEl = el('toast'), annSel = el('annotator');
+
+function toast(msg, ms = 2200) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => toastEl.classList.remove('show'), ms);
+}
+
+function splitTerms(text) {
+  return text.split(/[\n,，、;；]+/).map(s => s.trim()).filter(Boolean);
+}
+
+async function api(path, opts) {
+  const res = await fetch(path, opts);
+  let data = null;
+  try { data = await res.json(); } catch (_) {}
+  if (!res.ok) {
+    const msg = (data && (data.reason || (data.errors || []).join('；'))) || ('HTTP ' + res.status);
+    const err = new Error(msg);
+    err.payload = data;
+    throw err;
+  }
+  return data;
+}
+
+function setStatus(text, cls = '') {
+  statusEl.textContent = text;
+  statusEl.className = cls;
+}
+
+function renderProgress(p) {
+  const rows = p.annotators.map(a => {
+    const pct = a.total ? Math.round(a.done / a.total * 100) : 0;
+    return `<div class="prog-row">
+      <span>${a.annotator}</span>
+      <span class="bar"><i style="width:${pct}%"></i></span>
+      <span class="num">${a.done}/${a.total}</span>
+    </div>`;
+  }).join('');
+  el('progressRows').innerHTML = rows;
+  const o = p.overall;
+  el('progressFoot').textContent =
+    `已标槽位 ${o.annotations}/${o.expected_slots}，覆盖 ${o.distinct_records_done}/${o.sample_size} 条记录`;
+}
+
+async function refreshProgress() {
+  try { renderProgress(await api('/progress')); } catch (_) {}
+}
+
+function renderSuggestions(list) {
+  suggestList.innerHTML = '';
+  if (!list || !list.length) {
+    const span = document.createElement('span');
+    span.className = 'hint';
+    span.textContent = state.suggestOn ? '该记录还没有候选（B 的流水线未产出）' : '第一轮关闭；勾选上方开关才请求候选';
+    suggestList.appendChild(span);
+    return;
+  }
+  for (const kw of list) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.textContent = kw;
+    b.addEventListener('click', () => {
+      const cur = splitTerms(kwBox.value);
+      if (!cur.includes(kw)) cur.push(kw);
+      kwBox.value = cur.join('\n');
+    });
+    suggestList.appendChild(b);
+  }
+}
+
+function renderRecord(r) {
+  state.record = r;
+  state.startedAt = Date.now();
+  if (!r || r.finished) {
+    counter.textContent = `${r ? r.done : 0} / ${r ? r.total : 0}`;
+    meta.innerHTML = '';
+    title.textContent = '这一组已经全部标完';
+    descWrap.hidden = true;
+    descEmpty.hidden = true;
+    submitBtn.disabled = true;
+    traceLink.hidden = true;
+    document.getElementById('recordCard').classList.add('empty');
+    setStatus('已完成。换标注人或等下一批。', 'ok');
+    return;
+  }
+  document.getElementById('recordCard').classList.remove('empty');
+  submitBtn.disabled = false;
+  counter.textContent = `${r.done} / ${r.total}`;
+  meta.innerHTML = '';
+  const pills = [
+    `seq ${r.seq}`, r.record_id, r.source_adapter, r.data_type,
+  ];
+  for (const t of pills) {
+    const s = document.createElement('span');
+    s.className = 'pill';
+    s.textContent = t;
+    meta.appendChild(s);
+  }
+  const d = document.createElement('span');
+  d.className = 'pill ' + (r.has_description ? 'desc1' : 'desc0');
+  d.textContent = r.has_description ? '有描述' : '仅标题';
+  meta.appendChild(d);
+
+  // 纯文本渲染：description 里有 HTML 残留，绝不用 innerHTML
+  title.textContent = r.title || '(无标题)';
+  desc.textContent = r.description || '';
+  descWrap.hidden = !r.has_description;
+  descEmpty.hidden = !!r.has_description;
+
+  traceLink.hidden = false;
+  traceLink.href = '/record/' + encodeURIComponent(r.record_id);
+  kwBox.value = ''; freeBox.value = ''; noteBox.value = '';
+  renderSuggestions(r.suggestions);
+  setStatus('');
+  kwBox.focus({ preventScroll: true });   // 取焦点但不把页面滚走，避免看不到正文
+}
+
+async function loadNext() {
+  if (state.busy) return;
+  state.busy = true;
+  submitBtn.disabled = true;
+  setStatus('载入中…', 'muted');
+  try {
+    const q = new URLSearchParams({ annotator: annSel.value, suggest: state.suggestOn ? '1' : '0' });
+    renderRecord(await api('/next?' + q.toString()));
+    refreshProgress();
+  } catch (e) {
+    setStatus('载入失败：' + e.message, 'bad');
+  } finally {
+    state.busy = false;
+    submitBtn.disabled = !!(state.record && state.record.finished);
+  }
+}
+
+async function submit() {
+  if (!state.record || state.record.finished) return;
+  const label = {
+    v: 1,
+    keywords: splitTerms(kwBox.value),
+    free_keywords: splitTerms(freeBox.value),
+    note: noteBox.value.trim(),
+  };
+  // 客户端只做提示，真正的判定在服务端（T-C4：不合法返回 400 + 原因）
+  if (!label.keywords.length && !label.free_keywords.length) {
+    setStatus('至少填一个词。', 'bad');
+    return;
+  }
+  if (state.busy) return;
+  state.busy = true;
+  submitBtn.disabled = true;
+  setStatus('提交中…', 'muted');
+  try {
+    const res = await api('/annotate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        record_id: state.record.record_id,
+        annotator: annSel.value,
+        label,
+        seconds: Math.max(1, Math.round((Date.now() - state.startedAt) / 1000)),
+      }),
+    });
+    setStatus(res.created ? '已保存（新建）' : '已覆盖上一次标注（同一条同一个人只留一行）', 'ok');
+    toast(res.created ? '已保存' : '已覆盖保存');
+    await loadNext();
+  } catch (e) {
+    const errs = (e.payload && e.payload.errors) || [];
+    setStatus('被拒：' + e.message, 'bad');
+    if (errs.length) console.warn('校验失败：', errs);
+  } finally {
+    state.busy = false;
+    submitBtn.disabled = !!(state.record && state.record.finished);
+  }
+}
+
+// ---- 事件 ----
+annSel.addEventListener('change', () => {
+  localStorage.setItem('kw.annotator', annSel.value);
+  loadNext();
+});
+suggestToggle.addEventListener('change', async () => {
+  state.suggestOn = suggestToggle.checked;
+  if (!state.record || state.record.finished) { renderSuggestions([]); return; }
+  // 只刷新候选，不重新渲染整条记录 —— 否则已经敲进去的词会被清空
+  try {
+    const q = new URLSearchParams({ annotator: annSel.value, suggest: state.suggestOn ? '1' : '0' });
+    const d = await api('/next?' + q.toString());
+    if (d.record_id !== state.record.record_id) return;   // 队列变了，别覆盖当前卡片
+    renderSuggestions(d.suggestions || []);
+  } catch (_) {
+    renderSuggestions([]);
+  }
+});
+submitBtn.addEventListener('click', submit);
+document.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') submit();
+});
+
+// ---- 初始化 ----
+state.suggestOn = false;
+const saved = localStorage.getItem('kw.annotator');
+annSel.value = ANNOTATORS.includes(saved) ? saved : ANNOTATORS[0];
+loadNext();
+</script>
+</body>
+</html>
