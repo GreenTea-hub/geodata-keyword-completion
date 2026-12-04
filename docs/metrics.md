@@ -205,7 +205,7 @@ Kappa < 0.75 的处理顺序（不得跳步）：
 | 资产 | 内容 | 生成方式 |
 |---|---|---|
 | `assets/gcmd.json` | GCMD Science Keywords **v25.3**，3,783 行 / 2,775 去重词 / 585 个同名多义 | `scripts/build_assets.py` |
-| `assets/mapping.csv` | 1,362 条（exact 1,353 + synonym 9） | 同上 |
+| `assets/mapping.csv` | 987 条（exact 827 + synonym 91 + manual 69），12-04 换表，见 decision-log D13 | `assets/build_mapping_v2.py`（A）；**`scripts/build_assets.py` 会覆盖它，勿跑** |
 | `data/fixture_50.json` | 50 条，覆盖 11 源 + 8 类缺陷 | 同上 |
 | `data/sample_300.csv` | 300 条 / 135 分层 / 每人 200 条 | 同上 |
 

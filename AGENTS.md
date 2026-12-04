@@ -67,7 +67,7 @@ GCMD 受控词表。最终主口径 7,163 条。
 | 2 | `data/fixture_50.json` | 50 条样例，11 源全覆盖 | C | ✅ 已冻结 |
 | 3 | `docs/metrics.md` | 指标口径 | A | ✅ 已冻结 |
 | 4 | `assets/gcmd.json` | GCMD 25.3，含 6 层路径 | A | ✅ 已冻结 |
-| 5 | `assets/mapping.csv` | 1,362 条映射种子 | A | ✅ 已冻结 |
+| 5 | `assets/mapping.csv` | 987 条映射（v2，12-04 起；exact 827 + synonym 91 + manual 69） | A | ✅ 已冻结（D13 换表） |
 | 6 | `docs/annotation-guide.md` | 标注规范 + label_json 结构 | A | ✅ 已冻结 |
 | 7 | `docs/decision-log.md` | 8 条决策 | A | ✅ 已冻结 |
 | 8 | `docs/candidate-schema.md` | 候选五元组 + evidence 结构 | B | ✅ 已冻结 |
