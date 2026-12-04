@@ -1,0 +1,201 @@
+record_id,label_json,seconds,ts
+dcat_129a3e0045aa,"{""v"": 1, ""keywords"": [""PRECIPITATION AMOUNT"", ""RAIN""], ""free_keywords"": [], ""note"": ""只支撑降水一个主题；radar/gauge 属观测手段，未标""}",61,2026-12-04T17:48:30
+dcat_a9d17c51ae29,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题，无描述；法语标题只表明「面积计算」，学科指向不明，不敢猜""}",24,2026-12-04T17:48:30
+dcat_7375a11b5913,"{""v"": 1, ""keywords"": [""SOIL MOISTURE""], ""free_keywords"": [], ""note"": ""单一变量记录（剖面土壤含水量 0–120 cm）""}",70,2026-12-04T17:48:30
+dcat_e647c83b7c19,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER"", ""LAND MANAGEMENT""], ""free_keywords"": [], ""note"": ""城市规划文件中的面状约束叠加图层""}",51,2026-12-04T17:48:30
+dcat_200d307ce23d,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER CHANGE"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": ""仅标题：国家公园三期土地利用变化""}",32,2026-12-04T17:48:31
+dcat_06c2b1eb3d44,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [], ""note"": ""仅标题，只能判断为植被/植物区系调查""}",27,2026-12-04T17:48:31
+dcat_2c19069967ca,"{""v"": 1, ""keywords"": [""TOPOGRAPHY""], ""free_keywords"": [], ""note"": ""WMS 服务，描述只提到地形主题，无法判断具体要素""}",45,2026-12-04T17:48:31
+dcat_2acfa7c834c9,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA""], ""free_keywords"": [""mid-infrared spectroscopy"", ""ultrasound""], ""note"": ""标题只有测量对象与手段，无其他主题词""}",32,2026-12-04T17:48:31
+dcat_2415809fc412,"{""v"": 1, ""keywords"": [""VEGETATION"", ""SEA CLIFFS""], ""free_keywords"": [], ""note"": ""单次海崖植被范围调查数据""}",41,2026-12-04T17:48:31
+dcat_38e14cb5c04b,"{""v"": 1, ""keywords"": [""WATER TABLE""], ""free_keywords"": [], ""note"": ""描述仅重复标题「Groundwater level」，只支撑地下水位一个概念""}",27,2026-12-04T17:48:31
+dcat_030e622edd7a,"{""v"": 1, ""keywords"": [""CONSERVATION"", ""LAND MANAGEMENT""], ""free_keywords"": [""natural monuments""], ""note"": ""自然遗迹属法定保护对象，GCMD 无精确对应""}",84,2026-12-04T17:48:31
+dryad_1e78e7323c18,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA"", ""FUNGI"", ""SOILS"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": """"}",93,2026-12-04T17:48:31
+dryad_0ad5d0c8747f,"{""v"": 1, ""keywords"": [""TROPHIC DYNAMICS"", ""STABLE ISOTOPES"", ""ANIMALS/INVERTEBRATES""], ""free_keywords"": [], ""note"": """"}",94,2026-12-04T17:48:31
+dryad_13d763a5838c,"{""v"": 1, ""keywords"": [""POPULATION GENETICS/GENOMICS"", ""CONIFERS"", ""FORESTS""], ""free_keywords"": [], ""note"": """"}",78,2026-12-04T17:48:31
+dryad_028bfa7d0b6e,"{""v"": 1, ""keywords"": [""WILDFIRES"", ""SOCIAL BEHAVIOR""], ""free_keywords"": [], ""note"": ""调查类数据，公众感知无对应受控词""}",47,2026-12-04T17:48:31
+dryad_2016cd1533bb,"{""v"": 1, ""keywords"": [""BIRDS"", ""ANIMAL PHENOLOGICAL CHANGES""], ""free_keywords"": [], ""note"": ""可映射的受控词有限：海鸟生长对环境的响应""}",76,2026-12-04T17:48:31
+dryad_24370abd0822,"{""v"": 1, ""keywords"": [""SNOW COVER"", ""FREEZE/FROST"", ""PLANTS""], ""free_keywords"": [], ""note"": """"}",104,2026-12-04T17:48:31
+dryad_167be18a311a,"{""v"": 1, ""keywords"": [""VIRUSES"", ""SOILS"", ""MICROBIOME""], ""free_keywords"": [], ""note"": """"}",87,2026-12-04T17:48:31
+dryad_b28edfff2e95,"{""v"": 1, ""keywords"": [""FIRE ECOLOGY"", ""DESERTS"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": """"}",80,2026-12-04T17:48:31
+dryad_fee4181443c7,"{""v"": 1, ""keywords"": [""BIRDS"", ""URBAN LANDS"", ""POPULATION DYNAMICS"", ""ENDANGERED SPECIES""], ""free_keywords"": [], ""note"": """"}",54,2026-12-04T17:48:31
+dryad_2b6a1d360326,"{""v"": 1, ""keywords"": [""BENTHIC"", ""COMMUNITY DYNAMICS"", ""COASTAL""], ""free_keywords"": [], ""note"": """"}",91,2026-12-04T17:48:31
+dryad_178c9cdaa950,"{""v"": 1, ""keywords"": [""REPTILES"", ""POPULATION DYNAMICS""], ""free_keywords"": [], ""note"": ""体型下降无对应受控词，只保留类群+种群动态""}",92,2026-12-04T17:48:31
+dryad_1a5c761b6d07,"{""v"": 1, ""keywords"": [""AMPHIBIANS"", ""POPULATION GENETICS/GENOMICS""], ""free_keywords"": [], ""note"": ""谱系地理学无对应受控词，取类群+遗传学两个上位概念""}",98,2026-12-04T17:48:31
+dryad_3d6dc9ef6329,"{""v"": 1, ""keywords"": [""TROPICAL CYCLONES"", ""PALEOCLIMATE"", ""SEA SURFACE TEMPERATURE""], ""free_keywords"": [], ""note"": """"}",91,2026-12-04T17:48:31
+dryad_358658fe52d0,"{""v"": 1, ""keywords"": [""PARASITISM"", ""BACTERIA/ARCHAEA"", ""ANIMALS/INVERTEBRATES""], ""free_keywords"": [], ""note"": """"}",101,2026-12-04T17:48:31
+dryad_254a5ecb7ac4,"{""v"": 1, ""keywords"": [""PUBLIC HEALTH""], ""free_keywords"": [""thermal comfort"", ""manual dexterity""], ""note"": ""人体工效学实验，体温/热感觉/操作能力在 GCMD 无对应词""}",88,2026-12-04T17:48:31
+dryad_285c88f21792,"{""v"": 1, ""keywords"": [""POPULATION GENETICS/GENOMICS"", ""PLANTS"", ""FORESTS""], ""free_keywords"": [], ""note"": """"}",97,2026-12-04T17:48:31
+dryad_1c140c3d08b3,"{""v"": 1, ""keywords"": [""SOILS"", ""LAND USE/LAND COVER""], ""free_keywords"": [""plastic mulch"", ""microplastic""], ""note"": ""塑料污染无对应受控词；农田覆盖与土壤功能各取一个上位词""}",77,2026-12-04T17:48:31
+dryad_3d3d286a8d15,"{""v"": 1, ""keywords"": [""POLLINATOR SPECIES"", ""INSECTS"", ""LAND USE/LAND COVER""], ""free_keywords"": [], ""note"": """"}",93,2026-12-04T17:48:31
+dryad_22259ee63293,"{""v"": 1, ""keywords"": [""ENDANGERED SPECIES"", ""MAMMALS"", ""PRECIPITATION""], ""free_keywords"": [], ""note"": """"}",99,2026-12-04T17:48:31
+dryad_1a393d3e7810,"{""v"": 1, ""keywords"": [""DROUGHTS"", ""GRASSLANDS"", ""ARTHROPODS"", ""NITROGEN""], ""free_keywords"": [], ""note"": """"}",83,2026-12-04T17:48:31
+dryad_0bdd1cb57527,"{""v"": 1, ""keywords"": [""BIRDS"", ""AIR TEMPERATURE"", ""ANIMAL PHENOLOGICAL CHANGES""], ""free_keywords"": [], ""note"": """"}",100,2026-12-04T17:48:31
+dryad_3282c6bbfd18,"{""v"": 1, ""keywords"": [""FISH"", ""DISCHARGE/FLOW"", ""RIVERS/STREAMS""], ""free_keywords"": [], ""note"": """"}",89,2026-12-04T17:48:31
+dryad_3f9f2d15bd3c,"{""v"": 1, ""keywords"": [""PRECIPITATION"", ""SURFACE WATER"", ""GROUND WATER"", ""WATERSHED/DRAINAGE BASIN""], ""free_keywords"": [], ""note"": """"}",93,2026-12-04T17:48:31
+csw_82a600ad1cfe,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""地图服务，只说明是海洋化学气候态数据""}",24,2026-12-04T17:48:31
+csw_c83387a5bae3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，WCS 服务，只支撑水深一个主题""}",24,2026-12-04T17:48:31
+csw_830aabc17d0d,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，WFS 服务，只支撑水深一个主题""}",25,2026-12-04T17:48:31
+csw_565ef66823ec,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""仅标题：EMODnet 地图服务，无法判断数据主题，只能上溯到海洋""}",29,2026-12-04T17:48:31
+csw_ec7e0c1fe97d,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""仅标题：HCMR 要素服务，无学科主题信息""}",27,2026-12-04T17:48:31
+csw_b18bcc64bfd3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，海洋水深要素服务""}",30,2026-12-04T17:48:31
+csw_11d53af8d360,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""仅标题，海洋化学 CDI 要素服务""}",28,2026-12-04T17:48:31
+csw_3ef4ed894987,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""海洋化学观测要素服务，按 P36 词表分层""}",38,2026-12-04T17:48:31
+csw_2888d7fd7506,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，海洋水深地图服务""}",27,2026-12-04T17:48:31
+dcat_0099982405e6,"{""v"": 1, ""keywords"": [""CATTLE/SHEEP"", ""ANIMAL SCIENCE""], ""free_keywords"": [], ""note"": ""仅标题：牛只个体历史记录""}",25,2026-12-04T17:48:31
+dcat_20b2ae57de48,"{""v"": 1, ""keywords"": [""CATTLE/SHEEP"", ""ANIMAL SCIENCE""], ""free_keywords"": [], ""note"": ""仅标题：牛只按州分布统计""}",30,2026-12-04T17:48:31
+dcat_2aa5065b1bbb,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题，语义不可判断（疑为变更记录条目）""}",26,2026-12-04T17:48:31
+dcat_0fd0c5cc04c0,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题，疑为地块变更记录，无法判断主题""}",23,2026-12-04T17:48:31
+dcat_051882d3b65a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：市政合同台账，非地球科学数据""}",28,2026-12-04T17:48:31
+dcat_086bceb2e508,"{""v"": 1, ""keywords"": [""WATER MANAGEMENT"", ""CONSERVATION""], ""free_keywords"": [], ""note"": ""仅标题：水源保护区范围""}",28,2026-12-04T17:48:31
+dcat_11d88db687ae,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE"", ""COASTAL""], ""free_keywords"": [], ""note"": ""近岸浴场表层水温自动站数据""}",92,2026-12-04T17:48:31
+dcat_6319870f43cb,"{""v"": 1, ""keywords"": [""TRANSPORTATION"", ""URBAN AREAS""], ""free_keywords"": [], ""note"": ""仅标题：城市公共汽车客运量统计""}",32,2026-12-04T17:48:31
+dcat_a62421469a97,"{""v"": 1, ""keywords"": [""TRANSPORTATION"", ""URBAN AREAS""], ""free_keywords"": [], ""note"": ""仅标题：科英布拉城市公交 NeTEx 数据""}",25,2026-12-04T17:48:32
+dcat_01d1c57529ce,"{""v"": 1, ""keywords"": [""WATER TABLE""], ""free_keywords"": [], ""note"": ""仅标题：单点地下水位监测站""}",22,2026-12-04T17:48:32
+dcat_0965260f8b90,"{""v"": 1, ""keywords"": [""WATER TABLE""], ""free_keywords"": [], ""note"": ""仅标题：单点地下水位监测站""}",25,2026-12-04T17:48:32
+dcat_2ac85ab9420b,"{""v"": 1, ""keywords"": [""WEATHER FORECAST"", ""WAVE HEIGHT"", ""WATER TEMPERATURE""], ""free_keywords"": [], ""note"": ""气象+海洋预报 API，变量过多，取三个代表量""}",78,2026-12-04T17:48:32
+dcat_3cc260ec1fa4,"{""v"": 1, ""keywords"": [""SEDIMENTS"", ""CONTAMINANTS""], ""free_keywords"": [""acenaphthene""], ""note"": ""仅标题：干沉积物中苊（多环芳烃）含量，单化合物只作自由词""}",31,2026-12-04T17:48:32
+dcat_82cf4c72d658,"{""v"": 1, ""keywords"": [""SEDIMENTS""], ""free_keywords"": [""pore water content""], ""note"": ""仅标题：沉积物孔隙水含水率，GCMD 无对应变量""}",26,2026-12-04T17:48:32
+dcat_1bc080ba12be,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：地方「技术推广中心」名录，非地球科学数据""}",27,2026-12-04T17:48:32
+dcat_208e05da2c78,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER""], ""free_keywords"": [""racecourse""], ""note"": ""仅标题：赛马场用地范围""}",22,2026-12-04T17:48:32
+dcat_1e12c58e2625,"{""v"": 1, ""keywords"": [""ECONOMIC RESOURCES""], ""free_keywords"": [], ""note"": ""仅标题：汉堡州进口贸易统计，非地球科学主题，只能落到经济资源""}",26,2026-12-04T17:48:32
+dcat_0e4782f275f3,"{""v"": 1, ""keywords"": [""ADMINISTRATIVE DIVISIONS""], ""free_keywords"": [], ""note"": ""苏黎世行政分区（基于测量辖区），只有行政区划一个主题""}",29,2026-12-04T17:48:32
+dcat_80c97e02838c,"{""v"": 1, ""keywords"": [""RENEWABLE ENERGY INFRASTRUCTURE""], ""free_keywords"": [""wind farm""], ""note"": ""仅标题：诺曼底陆上风电场范围面""}",25,2026-12-04T17:48:32
+dcat_3f1a2f11f17e,"{""v"": 1, ""keywords"": [""SOIL CLASSIFICATION""], ""free_keywords"": [], ""note"": ""黑森州 1:5 万土壤图（BFD50）图幅数据""}",34,2026-12-04T17:48:32
+dcat_05d565fa1755,"{""v"": 1, ""keywords"": [""ECONOMIC RESOURCES""], ""free_keywords"": [], ""note"": ""仅标题：零售业营业额与就业统计，非地球科学主题""}",32,2026-12-04T17:48:32
+dcat_1291d9622778,"{""v"": 1, ""keywords"": [""TRANSPORTATION""], ""free_keywords"": [], ""note"": ""仅标题：INSPIRE 交通网络下载服务""}",26,2026-12-04T17:48:32
+dcat_487850e33a97,"{""v"": 1, ""keywords"": [""GROUND WATER""], ""free_keywords"": [], ""note"": ""仅标题：地下水监测网""}",21,2026-12-04T17:48:32
+dcat_16aa5d927514,"{""v"": 1, ""keywords"": [""WATER TABLE""], ""free_keywords"": [], ""note"": ""仅标题：单点地下水位测量点""}",30,2026-12-04T17:48:32
+gbif_1568694fc091,"{""v"": 1, ""keywords"": [""FISH""], ""free_keywords"": [""taxonomy""], ""note"": ""仅标题：兰屿新种虾虎鱼描述，无分布或生态信息""}",27,2026-12-04T17:48:32
+gbif_19ce32c64d6b,"{""v"": 1, ""keywords"": [""INSECTS""], ""free_keywords"": [""taxonomy""], ""note"": ""仅标题：越南茧蜂新种记述""}",29,2026-12-04T17:48:32
+gbif_2e77b414bab9,"{""v"": 1, ""keywords"": [""FISH"", ""SPECIES MIGRATION"", ""COASTAL""], ""free_keywords"": [], ""note"": ""仅标题：东北太平洋大白鲨季节性沿岸移动""}",31,2026-12-04T17:48:32
+gbif_2b5aa9e56ffc,"{""v"": 1, ""keywords"": [""PLANTS""], ""free_keywords"": [""herbarium""], ""note"": ""仅标题：高校植物标本馆馆藏""}",24,2026-12-04T17:48:32
+gbif_1f3f462e4539,"{""v"": 1, ""keywords"": [""PLANTS"", ""FUNGI""], ""free_keywords"": [], ""note"": ""法国植物保育机构联合的植物与真菌观测记录""}",97,2026-12-04T17:48:32
+gbif_0b71187c0fb9,"{""v"": 1, ""keywords"": [""MACROALGAE (SEAWEEDS)"", ""BENTHIC"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": """"}",48,2026-12-04T17:48:32
+gbif_25cf52707454,"{""v"": 1, ""keywords"": [""INSECTS"", ""POLLINATOR SPECIES"", ""CONSERVATION""], ""free_keywords"": [], ""note"": """"}",77,2026-12-04T17:48:32
+gbif_0552f842f791,"{""v"": 1, ""keywords"": [""VEGETATION COVER"", ""VEGETATION SPECIES"", ""CONSERVATION""], ""free_keywords"": [], ""note"": """"}",82,2026-12-04T17:48:32
+gbif_149cb0a8e87e,"{""v"": 1, ""keywords"": [""SEAGRASS"", ""CARBON SEQUESTRATION"", ""COASTAL""], ""free_keywords"": [], ""note"": """"}",85,2026-12-04T17:48:32
+gbif_3775122aa1f3,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": ""采石场项目的兽类调查，只有类群+分布两个概念""}",93,2026-12-04T17:48:32
+gbif_1aca429e247c,"{""v"": 1, ""keywords"": [""MAMMALS"", ""MACROFOSSILS""], ""free_keywords"": [""paleontology""], ""note"": ""渐新世哺乳动物化石新发现""}",91,2026-12-04T17:48:32
+gbif_274ef84ec213,"{""v"": 1, ""keywords"": [""MARINE MAMMALS"", ""SEA ICE"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": """"}",67,2026-12-04T17:48:32
+gbif_12f86822536d,"{""v"": 1, ""keywords"": [""FISH""], ""free_keywords"": [""taxonomy""], ""note"": ""仅标题：南太平洋新种灯笼鱼描述""}",26,2026-12-04T17:48:32
+gbif_05cce9d05ecf,"{""v"": 1, ""keywords"": [""FISH"", ""SPECIES MIGRATION"", ""COASTAL""], ""free_keywords"": [], ""note"": ""仅标题：厄瓜多尔沿岸鬼蝠鲼卫星标记追踪""}",33,2026-12-04T17:48:32
+gbif_293d258fb706,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION"", ""CONSERVATION""], ""free_keywords"": [], ""note"": """"}",58,2026-12-04T17:48:32
+gbif_0adfd4b01a42,"{""v"": 1, ""keywords"": [""FUNGI"", ""FORESTS""], ""free_keywords"": [""herbarium""], ""note"": ""南美假山毛榉林下 Descolea 属标本记录""}",34,2026-12-04T17:48:32
+gbif_2f71fcf0c8d0,"{""v"": 1, ""keywords"": [""PLANTS"", ""ENDANGERED SPECIES"", ""CONSERVATION""], ""free_keywords"": [], ""note"": """"}",27,2026-12-04T17:48:32
+gbif_01e3b0acd354,"{""v"": 1, ""keywords"": [""BIRDS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": ""仅标题：1922–1950 年荷兰繁殖鸟巢箱记录""}",29,2026-12-04T17:48:32
+gbif_1b34306c58b0,"{""v"": 1, ""keywords"": [""ANIMALS/INVERTEBRATES"", ""RIVERS/STREAMS"", ""LAKE/POND""], ""free_keywords"": [], ""note"": """"}",73,2026-12-04T17:48:32
+gbif_338d3473fd93,"{""v"": 1, ""keywords"": [""PHYTOPLANKTON"", ""LAKE/POND""], ""free_keywords"": [""taxonomy""], ""note"": ""贝加尔湖金藻形态与分类修订""}",86,2026-12-04T17:48:32
+gbif_1a47eb592af9,"{""v"": 1, ""keywords"": [""INSECTS""], ""free_keywords"": [""taxonomy""], ""note"": ""仅标题：角蝉科蚂蚁共生、若虫形态与振动信号首次描述""}",34,2026-12-04T17:48:32
+gbif_0b61c96d5645,"{""v"": 1, ""keywords"": [""INSECTS"", ""PLANTS""], ""free_keywords"": [], ""note"": ""仅标题：蝴蝶幼期形态与寄主植物新记录""}",29,2026-12-04T17:48:32
+gbif_044d440dc4dd,"{""v"": 1, ""keywords"": [""PLANTS"", ""GRASSLANDS""], ""free_keywords"": [""taxonomy""], ""note"": ""巴西开阔植被（草原/稀树草原）特有类群的分类修订""}",80,2026-12-04T17:48:32
+gbif_1066a742fdc2,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA"", ""SEDIMENTS"", ""GEOTHERMAL TEMPERATURE""], ""free_keywords"": [], ""note"": """"}",41,2026-12-04T17:48:32
+pangaea_066629d7460a,"{""v"": 1, ""keywords"": [""PLANKTON"", ""OCEAN ACIDIFICATION"", ""COASTAL""], ""free_keywords"": [], ""note"": ""仅标题：CO2 升高×营养限制×温度对近岸浮游生物的影响""}",32,2026-12-04T17:48:32
+pangaea_188e551c96e0,"{""v"": 1, ""keywords"": [""JELLYFISHES"", ""OCEAN ACIDIFICATION"", ""DISSOLVED OXYGEN""], ""free_keywords"": [], ""note"": ""仅标题：高温/高 CO2/低氧三因子实验""}",36,2026-12-04T17:48:32
+pangaea_0ef8af52c86a,"{""v"": 1, ""keywords"": [""MACROFOSSILS"", ""VEGETATION""], ""free_keywords"": [""coexistence approach""], ""note"": ""14 个大型植物群的古气候定量重建""}",48,2026-12-04T17:48:32
+pangaea_0cf5b697071b,"{""v"": 1, ""keywords"": [""CRUSTACEANS""], ""free_keywords"": [""haemolymph""], ""note"": ""仅标题：温度与镁对血淋巴离子组成及行为的影响，无其他可映射主题""}",34,2026-12-04T17:48:32
+pangaea_122ac66e5a88,"{""v"": 1, ""keywords"": [""ICE CORE RECORDS"", ""STABLE ISOTOPES""], ""free_keywords"": [], ""note"": ""仅标题：南北极冰芯稳定同位素记录""}",29,2026-12-04T17:48:32
+pangaea_2fa675077fa2,"{""v"": 1, ""keywords"": [""ISOTOPES""], ""free_keywords"": [""sulfur isotopes"", ""oceanic basement""], ""note"": ""仅标题：洋壳样品硫同位素，GCMD 无硫同位素专指词""}",30,2026-12-04T17:48:32
+pangaea_46b6d52145b9,"{""v"": 1, ""keywords"": [""OCEAN ACIDIFICATION"", ""CARBONATE""], ""free_keywords"": [""dissolved organic matter""], ""note"": ""仅标题：DOM 累积对 fCO2 与碳酸根计算的影响""}",27,2026-12-04T17:48:32
+pangaea_178d117f7236,"{""v"": 1, ""keywords"": [""BIRDS"", ""SEA ICE"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": """"}",90,2026-12-04T17:48:32
+pangaea_3b568b459651,"{""v"": 1, ""keywords"": [""SEDIMENTS"", ""GLACIATION"", ""STRATIGRAPHIC SEQUENCE""], ""free_keywords"": [], ""note"": """"}",76,2026-12-04T17:48:32
+pangaea_dd79f6385ac0,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA"", ""BENTHIC"", ""SEDIMENTS""], ""free_keywords"": [], ""note"": ""仅标题：斯瓦尔巴近岸砂质沉积物底栖细菌群落""}",34,2026-12-04T17:48:32
+pangaea_2fe34e8dea09,"{""v"": 1, ""keywords"": [""SEDIMENTS""], ""free_keywords"": [], ""note"": ""仅标题：单根沉积柱的地质调查，只支撑沉积物一个主题""}",28,2026-12-04T17:48:32
+pangaea_f75c96d68124,"{""v"": 1, ""keywords"": [""SEDIMENTS"", ""UPWELLING/DOWNWELLING"", ""BIOLOGICAL RECORDS""], ""free_keywords"": [""planktonic foraminifera""], ""note"": ""两根箱式岩芯的沉积学与古气候分析""}",88,2026-12-04T17:48:33
+pangaea_1d1801de7919,"{""v"": 1, ""keywords"": [""SOIL MOISTURE"", ""EVAPOTRANSPIRATION""], ""free_keywords"": [], ""note"": ""仅标题：多尺度光学/热红外遥感观测试验，只有两个变量""}",34,2026-12-04T17:48:33
+pangaea_436fa1c44a89,"{""v"": 1, ""keywords"": [""POLLEN""], ""free_keywords"": [""charcoal""], ""note"": ""仅标题：ACER 花粉与炭屑数据库，只支撑孢粉一个主题""}",27,2026-12-04T17:48:33
+pangaea_1f32a2b2ff13,"{""v"": 1, ""keywords"": [""MACROFOSSILS"", ""POLLEN"", ""MICROFOSSILS""], ""free_keywords"": [""coexistence approach""], ""note"": """"}",97,2026-12-04T17:48:33
+pangaea_1598b5479cbd,"{""v"": 1, ""keywords"": [""ANIMALS/INVERTEBRATES"", ""SPECIES DISTRIBUTION"", ""UPWELLING/DOWNWELLING""], ""free_keywords"": [], ""note"": """"}",70,2026-12-04T17:48:33
+pangaea_0542c6bb22aa,"{""v"": 1, ""keywords"": [""SEDIMENTS""], ""free_keywords"": [""X-ray fluorescence"", ""grain size""], ""note"": ""仅标题：岩芯 XRF 扫描与粒度分析，方法词不入受控词""}",31,2026-12-04T17:48:33
+pangaea_1c5d1b6f70e9,"{""v"": 1, ""keywords"": [""BROWN ALGAE"", ""OCEAN ACIDIFICATION"", ""WATER TEMPERATURE""], ""free_keywords"": [], ""note"": ""仅标题：增温与酸化对墨角藻早期生活史的实验""}",29,2026-12-04T17:48:33
+pangaea_190e8f4b94e5,"{""v"": 1, ""keywords"": [""POLLEN"", ""MICROFOSSILS""], ""free_keywords"": [], ""note"": ""中新世微体植物群古气候重建，只有孢粉+微体化石两个概念""}",81,2026-12-04T17:48:33
+pangaea_288eff8009e8,"{""v"": 1, ""keywords"": [""GLACIERS"", ""ICE VELOCITY"", ""TERRAIN ELEVATION""], ""free_keywords"": [], ""note"": """"}",94,2026-12-04T17:48:33
+stac_1b9fd0c5fbe0,"{""v"": 1, ""keywords"": [""COUPLED CLIMATE MODELS"", ""STATISTICAL DOWNSCALING MODELS"", ""AIR TEMPERATURE""], ""free_keywords"": [], ""note"": """"}",72,2026-12-04T17:48:33
+stac_15dc02c63ba6,"{""v"": 1, ""keywords"": [""SEA ICE CONCENTRATION""], ""free_keywords"": [], ""note"": ""单一变量产品：海冰密集度 L3 月产品""}",90,2026-12-04T17:48:33
+stac_22b52a7991d4,"{""v"": 1, ""keywords"": [""SOCIAL BEHAVIOR""], ""free_keywords"": [""community-based monitoring"", ""traditional knowledge""], ""note"": ""环北极社区监测与传统知识图集，无区域词可用，只能落到社会行为""}",41,2026-12-04T17:48:33
+stac_025c7c093b47,"{""v"": 1, ""keywords"": [""SEA SURFACE TEMPERATURE""], ""free_keywords"": [], ""note"": ""单一变量产品：逐时海表皮温（0.05°）""}",32,2026-12-04T17:48:33
+stac_bf623fe9293a,"{""v"": 1, ""keywords"": [""SOCIAL BEHAVIOR""], ""free_keywords"": [""subsistence harvest"", ""traditional knowledge""], ""note"": ""社区环境与物种观测报告，GCMD 无对应主题词""}",57,2026-12-04T17:48:33
+stac_066227ea540c,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""species distribution model""], ""note"": ""标题只有物种名+序号+年份，只能判断为分布预估产物""}",29,2026-12-04T17:48:33
+stac_3b221411c626,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""species distribution model""], ""note"": ""标题只有物种名+序号+年份，只能判断为分布预估产物""}",24,2026-12-04T17:48:33
+stac_360868a7d1c7,"{""v"": 1, ""keywords"": [""COUPLED CLIMATE MODELS""], ""free_keywords"": [""earth system model"", ""SSP5-8.5""], ""note"": ""标题只有模式名+情景+年份，无变量信息""}",25,2026-12-04T17:48:33
+stac_154f4ce2515f,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""species distribution model""], ""note"": ""标题只有物种名+序号+年份，只能判断为分布预估产物""}",29,2026-12-04T17:48:33
+stac_09de5a6428dc,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""species distribution model""], ""note"": ""标题只有物种名+序号+年份，只能判断为分布预估产物""}",23,2026-12-04T17:48:33
+stac_fa7ec728c9c6,"{""v"": 1, ""keywords"": [""AIR TEMPERATURE""], ""free_keywords"": [""bioclimatic variable""], ""note"": ""CHELSA bio6（最冷月最低温）预估产品，单一变量""}",29,2026-12-04T17:48:33
+stac_dbd089c4dfcc,"{""v"": 1, ""keywords"": [""AIR TEMPERATURE""], ""free_keywords"": [""bioclimatic variable""], ""note"": ""CHELSA bio4（温度季节性）预估产品，单一变量""}",27,2026-12-04T17:48:33
+stac_8635bea025ab,"{""v"": 1, ""keywords"": [""AIR TEMPERATURE""], ""free_keywords"": [""bioclimatic variable""], ""note"": ""CHELSA bio8（最湿季平均温）预估产品，单一变量""}",24,2026-12-04T17:48:33
+usgs_283db06a895e,"{""v"": 1, ""keywords"": [""NITROGEN"", ""BACTERIA/ARCHAEA"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": ""仅标题：氮循环功能基因丰度沿植被梯度""}",31,2026-12-04T17:48:33
+usgs_07115c629bc0,"{""v"": 1, ""keywords"": [""LENGTH OF GROWING SEASON"", ""VEGETATION PRODUCTIVITY""], ""free_keywords"": [], ""note"": ""仅标题：生长季延长与夏季植被生产力""}",31,2026-12-04T17:48:33
+usgs_3205640279be,"{""v"": 1, ""keywords"": [""MAMMALS"", ""ARCTIC TUNDRA"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": ""描述仅一句「见出版方网站」""}",34,2026-12-04T17:48:33
+usgs_2a8f9ef865bd,"{""v"": 1, ""keywords"": [""VEGETATION COVER""], ""free_keywords"": [], ""note"": ""威拉米特谷植被图合成，只有植被覆盖一个主题""}",35,2026-12-04T17:48:33
+usgs_1727821103fd,"{""v"": 1, ""keywords"": [""SOILS"", ""VEGETATION""], ""free_keywords"": [""dissolved organic carbon"", ""carbon dioxide""], ""note"": ""仅标题：植被与气候对北方土壤碳气体/溶解碳生成的控制""}",34,2026-12-04T17:48:33
+usgs_1681235dbba2,"{""v"": 1, ""keywords"": [""CLIMATE CHANGE RESPONSES"", ""LAND MANAGEMENT""], ""free_keywords"": [], ""note"": ""仅标题：南内华达 BLM 资源管理的气候适应策略""}",34,2026-12-04T17:48:33
+usgs_1cdda6c5e6a5,"{""v"": 1, ""keywords"": [""DROUGHTS"", ""LAND MANAGEMENT"", ""CLIMATE CHANGE RESPONSES""], ""free_keywords"": [], ""note"": """"}",60,2026-12-04T17:48:33
+usgs_3510862530fe,"{""v"": 1, ""keywords"": [""PRECIPITATION"", ""REGIONAL CLIMATE MODELS"", ""STATISTICAL DOWNSCALING MODELS""], ""free_keywords"": [], ""note"": """"}",64,2026-12-04T17:48:33
+usgs_0d0a40e91224,"{""v"": 1, ""keywords"": [""REGIONAL CLIMATE MODELS"", ""PRECIPITATION"", ""DYNAMICAL DOWNSCALING MODELS""], ""free_keywords"": [], ""note"": """"}",64,2026-12-04T17:48:33
+usgs_0bad12de9024,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER"", ""HYDROLOGIC AND TERRESTRIAL WATER CYCLE MODELS""], ""free_keywords"": [], ""note"": ""仅标题：土地覆盖图精度与小流域水文模型表现评估""}",35,2026-12-04T17:48:33
+usgs_0daaf7f8f953,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER CHANGE""], ""free_keywords"": [], ""note"": ""仅标题：宾夕法尼亚州土地利用/覆盖变化（2022 版）""}",29,2026-12-04T17:48:33
+usgs_09f6a1b9c33c,"{""v"": 1, ""keywords"": [""VEGETATION"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""bioclimatic envelope""], ""note"": ""基于生物气候包络的杨树潜在分布变化""}",70,2026-12-04T17:48:33
+usgs_0daa344d938d,"{""v"": 1, ""keywords"": [""MONTANE HABITATS"", ""HABITAT CONVERSION/FRAGMENTATION"", ""ALPINE/TUNDRA""], ""free_keywords"": [], ""note"": """"}",48,2026-12-04T17:48:33
+usgs_0635f7175645,"{""v"": 1, ""keywords"": [""TRACE ELEMENTS"", ""COASTAL""], ""free_keywords"": [""iron""], ""note"": ""阿拉斯加湾表层水铁浓度及其来源""}",59,2026-12-04T17:48:33
+usgs_b1cd49798bc7,"{""v"": 1, ""keywords"": [""PLANTS"", ""ENDANGERED SPECIES"", ""CONSERVATION""], ""free_keywords"": [], ""note"": """"}",56,2026-12-04T17:48:33
+usgs_c3e2f52bb858,"{""v"": 1, ""keywords"": [""SOCIAL BEHAVIOR"", ""LAND USE/LAND COVER""], ""free_keywords"": [""subsistence""], ""note"": ""北坡植被自给性采集利用区，主题落在土地利用与社会行为""}",58,2026-12-04T17:48:33
+usgs_0dc332a85694,"{""v"": 1, ""keywords"": [""COASTAL"", ""VEGETATION"", ""SALINITY""], ""free_keywords"": [], ""note"": ""仅标题：盐度梯度上的滨海植被与生态过渡带韧性""}",36,2026-12-04T17:48:33
+usgs_2588eb79b4ca,"{""v"": 1, ""keywords"": [""WETLANDS"", ""COASTAL""], ""free_keywords"": [], ""note"": ""仅标题：墨西哥湾岸沼泽类型界线（2010 年）""}",33,2026-12-04T17:48:33
+usgs_0f00da944acf,"{""v"": 1, ""keywords"": [""PRECIPITATION"", ""AIR TEMPERATURE"", ""EVAPOTRANSPIRATION"", ""WATERSHED/DRAINAGE BASIN""], ""free_keywords"": [], ""note"": """"}",74,2026-12-04T17:48:33
+usgs_09292410e982,"{""v"": 1, ""keywords"": [""SEA LEVEL"", ""INUNDATION"", ""COASTAL""], ""free_keywords"": [], ""note"": """"}",63,2026-12-04T17:48:33
+usgs_698bfcd3fbc9,"{""v"": 1, ""keywords"": [""LAKE LEVELS"", ""PERMAFROST"", ""ISOTOPES""], ""free_keywords"": [], ""note"": """"}",79,2026-12-04T17:48:33
+usgs_909a327d6bfe,"{""v"": 1, ""keywords"": [""SEDIMENTS"", ""PERMAFROST"", ""GLACIATION""], ""free_keywords"": [], ""note"": """"}",60,2026-12-04T17:48:33
+usgs_2e55b2766ca3,"{""v"": 1, ""keywords"": [""FIRE ECOLOGY"", ""FORESTS"", ""VEGETATION PRODUCTIVITY""], ""free_keywords"": [], ""note"": ""仅标题：北方林火后森林结构沿生产力梯度变化""}",32,2026-12-04T17:48:33
+usgs_296921b85a76,"{""v"": 1, ""keywords"": [""VEGETATION INDEX"", ""CROP TYPE""], ""free_keywords"": [], ""note"": ""仅标题：MODIS 植被指数时序用于作物分类""}",33,2026-12-04T17:48:33
+usgs_03906cbf1312,"{""v"": 1, ""keywords"": [""BATHYMETRY"", ""RIVERS/STREAMS""], ""free_keywords"": [], ""note"": ""断面测量与多光谱影像用于河床水深制图""}",70,2026-12-04T17:48:33
+usgs_175ee411f5c9,"{""v"": 1, ""keywords"": [""VEGETATION COVER"", ""SHRUBLAND/SCRUB""], ""free_keywords"": [], ""note"": ""怀俄明州三齿蒿覆盖度遥感产品，只有植被覆盖+灌丛两个概念""}",70,2026-12-04T17:48:33
+usgs_2037bcac90fd,"{""v"": 1, ""keywords"": [""SURFACE WATER""], ""free_keywords"": [""unmanned aircraft system"", ""non-contact sensing""], ""note"": ""无人机/非接触式水文观测数据集合，只有地表水一个主题""}",42,2026-12-04T17:48:33
+usgs_d362f6fdb527,"{""v"": 1, ""keywords"": [""LAND MANAGEMENT"", ""LAND USE/LAND COVER""], ""free_keywords"": [], ""note"": ""仅标题：阿拉斯加未开发 BLM 土地的 GIS 评价方法""}",31,2026-12-04T17:48:33
+usgs_12fd7a9cb299,"{""v"": 1, ""keywords"": [""CONSERVATION"", ""LAND MANAGEMENT""], ""free_keywords"": [], ""note"": ""仅标题，只有地名（军事作业区/国家野生动物保护区）""}",25,2026-12-04T17:48:33
+usgs_768c65c84a08,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER CHANGE"", ""CARBON CYCLE/CARBON BUDGET MODELS""], ""free_keywords"": [], ""note"": ""土地利用变化情景模拟与生态系统碳收支""}",65,2026-12-04T17:48:33
+usgs_7199e1d40721,"{""v"": 1, ""keywords"": [""RANGELAND"", ""VEGETATION COVER"", ""LAND MANAGEMENT""], ""free_keywords"": [], ""note"": """"}",69,2026-12-04T17:48:33
+usgs_2e3a5edb799e,"{""v"": 1, ""keywords"": [""VEGETATION"", ""FORESTS""], ""free_keywords"": [""herbicide"", ""right-of-way""], ""note"": ""仅标题：输电走廊植被管理及除草剂对非靶标植物的毒性""}",31,2026-12-04T17:48:33
+usgs_27f0519109dd,"{""v"": 1, ""keywords"": [""VEGETATION COVER"", ""LAND USE/LAND COVER CHANGE""], ""free_keywords"": [], ""note"": ""仅标题：内华达山脉 60 年植被变化""}",32,2026-12-04T17:48:33
+usgs_1b5aa99427eb,"{""v"": 1, ""keywords"": [""WATERSHED/DRAINAGE BASIN"", ""TERRAIN ELEVATION""], ""free_keywords"": [""drainage network""], ""note"": ""基于 lidar 的河网提取与 DEM 产品""}",59,2026-12-04T17:48:33
+usgs_35fb04b5dedc,"{""v"": 1, ""keywords"": [""EVAPOTRANSPIRATION"", ""WATER MANAGEMENT"", ""AGRICULTURAL LANDS""], ""free_keywords"": [], ""note"": """"}",71,2026-12-04T17:48:34
+usgs_19eeb1744b57,"{""v"": 1, ""keywords"": [""BEACHES""], ""free_keywords"": [""ground control point"", ""structure-from-motion""], ""note"": ""仅标题：海滩无人机航测的地面控制点坐标""}",62,2026-12-04T17:48:34
+usgs_2acc65b16034,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：某报告附录 A–I，无法判断主题""}",24,2026-12-04T17:48:34
+usgs_089bcd8abe27,"{""v"": 1, ""keywords"": [""SOIL MOISTURE""], ""free_keywords"": [], ""note"": ""仅标题，只有土壤湿度一个概念""}",26,2026-12-04T17:48:34
+usgs_0721453e97bb,"{""v"": 1, ""keywords"": [""FLOOD PLAIN"", ""BIOMASS"", ""RIVERS/STREAMS""], ""free_keywords"": [], ""note"": """"}",69,2026-12-04T17:48:34
+usgs_2ae35b4ea24b,"{""v"": 1, ""keywords"": [""PERMAFROST"", ""GROUND WATER""], ""free_keywords"": [], ""note"": ""研究计划说明，主题为冻土区水文过程""}",43,2026-12-04T17:48:34
+zenodo_28dd03c7d0ef,"{""v"": 1, ""keywords"": [""FUNGI"", ""BACTERIA/ARCHAEA"", ""GRASSLANDS"", ""SOILS""], ""free_keywords"": [], ""note"": ""仅标题：高寒草地恢复中土壤真菌/细菌多样性与生态系统多功能性""}",35,2026-12-04T17:48:34
+zenodo_14a323cb47f6,"{""v"": 1, ""keywords"": [""INSECTS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [], ""note"": ""单条标本记录，描述为 Darwin Core 字段""}",97,2026-12-04T17:48:34
+zenodo_288f6190cbfa,"{""v"": 1, ""keywords"": [""SOCIAL BEHAVIOR"", ""MARINE ECOSYSTEMS""], ""free_keywords"": [""citizen science"", ""biodiversity indicators""], ""note"": ""研讨会长报告，主题是公民科学数据支撑海洋生物多样性监测与政策""}",70,2026-12-04T17:48:34
+zenodo_05944e4eb381,"{""v"": 1, ""keywords"": [""PRECIPITATION"", ""STATISTICAL DOWNSCALING MODELS"", ""MACHINE LEARNING MODELS""], ""free_keywords"": [], ""note"": ""仅标题：机器学习降水降尺度，对流可分辨尺度的影响""}",33,2026-12-04T17:48:34
+zenodo_06ea7df74623,"{""v"": 1, ""keywords"": [""PRECIPITATION AMOUNT"", ""RAIN""], ""free_keywords"": [], ""note"": ""仅标题：格网化雨量计降水数据集评估""}",33,2026-12-04T17:48:34
+zenodo_2d8a8b12ce97,"{""v"": 1, ""keywords"": [""AIR TEMPERATURE"", ""SEA ICE"", ""COUPLED CLIMATE MODELS""], ""free_keywords"": [], ""note"": """"}",75,2026-12-04T17:48:34
+zenodo_020439b764ff,"{""v"": 1, ""keywords"": [""QUASI-BIENNIAL OSCILLATION"", ""SEA SURFACE TEMPERATURE"", ""CARBON DIOXIDE""], ""free_keywords"": [], ""note"": """"}",73,2026-12-04T17:48:34
+zenodo_1e791ddf656a,"{""v"": 1, ""keywords"": [""GLACIERS"", ""MACHINE LEARNING MODELS""], ""free_keywords"": [""glacier thickness change""], ""note"": ""仅标题：物理约束神经网络模拟山地冰川厚度变化""}",34,2026-12-04T17:48:34
+zenodo_0be8a58265c6,"{""v"": 1, ""keywords"": [""VEGETATION"", ""DROUGHTS"", ""FLOODS""], ""free_keywords"": [], ""note"": ""仅标题（代码包）：旱涝易发区植被-水分异步性""}",35,2026-12-04T17:48:34
+zenodo_1144c2201294,"{""v"": 1, ""keywords"": [""GLACIERS"", ""SALINITY"", ""TURBIDITY"", ""COASTAL""], ""free_keywords"": [], ""note"": """"}",64,2026-12-04T17:48:34
+zenodo_023959e64cc8,"{""v"": 1, ""keywords"": [""SEA ICE""], ""free_keywords"": [""floe fragmentation"", ""Sentinel-1 SAR""], ""note"": ""北极海冰破碎度指数反演，GCMD 无对应变量词""}",96,2026-12-04T17:48:34
+zenodo_fa02db096a49,"{""v"": 1, ""keywords"": [""WEEDS, NOXIOUS PLANTS OR INVASIVE PLANTS"", ""CROPLAND"", ""POPULATION DYNAMICS""], ""free_keywords"": [], ""note"": """"}",35,2026-12-04T17:48:34
+zenodo_75150253d4fa,"{""v"": 1, ""keywords"": [""INVASIVE SPECIES"", ""INSECTS"", ""POPULATION DYNAMICS""], ""free_keywords"": [], ""note"": """"}",101,2026-12-04T17:48:34
+zenodo_32c0fa8448a7,"{""v"": 1, ""keywords"": [""FLOODS"", ""AGRICULTURAL LANDS"", ""SOCIAL BEHAVIOR""], ""free_keywords"": [], ""note"": ""仅标题（代码）：洪水易发农业区社会经济脆弱性指数""}",32,2026-12-04T17:48:34
+zenodo_01e769765527,"{""v"": 1, ""keywords"": [""OCEAN CURRENTS""], ""free_keywords"": [""ADCP""], ""note"": ""仅标题：单点锚系 ADCP 逐时流速剖面""}",26,2026-12-04T17:48:34
+zenodo_122d41ad69a3,"{""v"": 1, ""keywords"": [""OCEAN CIRCULATION""], ""free_keywords"": [""exoplanet"", ""habitable zone""], ""note"": ""系外行星海洋环流模拟，GCMD 无行星科学对应词""}",90,2026-12-04T17:48:34
+zenodo_09ba0d4f34d8,"{""v"": 1, ""keywords"": [""NITRATE""], ""free_keywords"": [""ocean observatory""], ""note"": ""单一变量长时间序列：硝酸盐传感器数据""}",84,2026-12-04T17:48:34
+zenodo_a7e25031ff10,"{""v"": 1, ""keywords"": [""GLACIER MASS BALANCE/ICE SHEET MASS BALANCE""], ""free_keywords"": [""equilibrium-line altitude""], ""note"": ""冰川平衡线高度比值估算，GCMD 无 ELA 专指词""}",88,2026-12-04T17:48:34
+zenodo_81f9c88def7d,"{""v"": 1, ""keywords"": [""PALEOCLIMATE""], ""free_keywords"": [""proxy data"", ""data synthesis""], ""note"": ""研讨会报告，主题是古气候代用资料整编""}",77,2026-12-04T17:48:34
+zenodo_061e7b4928b7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""machining""], ""note"": ""车削加工温度场与切削力数据，非地球科学主题""}",28,2026-12-04T17:48:34
+zenodo_1fba5d70ed58,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题「循环控温方法」，无法判断主题""}",25,2026-12-04T17:48:34
+zenodo_21e00f11592c,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""archaeology"", ""artifact""], ""note"": ""考古器物三维模型记录，GCMD 无考古类词""}",80,2026-12-04T17:48:34
+zenodo_2f1cb1714ff6,"{""v"": 1, ""keywords"": [""MAGNETIC FIELD""], ""free_keywords"": [""impact crater"", ""Mercury""], ""note"": ""水星撞击坑磁化特征数据，GCMD 无行星地质词""}",81,2026-12-04T17:48:34
+zenodo_2b8e7b03f176,"{""v"": 1, ""keywords"": [""AIR TEMPERATURE""], ""free_keywords"": [""maximum temperature""], ""note"": ""中国逐日最高气温格网数据集，单一变量""}",90,2026-12-04T17:48:34
+zenodo_215c54863e4b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""trade facilitation""], ""note"": ""商会与尼日利亚商业增长的经济学研究，非地球科学主题""}",71,2026-12-04T17:48:34
+zenodo_207f3e1a6f49,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""军用激光应用综述海报，非地球科学主题""}",79,2026-12-04T17:48:34
+zenodo_1fc9020a984b,"{""v"": 1, ""keywords"": [""LAKES/RESERVOIRS"", ""WATER STORAGE""], ""free_keywords"": [""desalination""], ""note"": ""沙特六座水库的淡化水储存技术经济评估""}",80,2026-12-04T17:48:34
+zenodo_46888ed2783b,"{""v"": 1, ""keywords"": [""SOILS"", ""CROPLAND""], ""free_keywords"": [""bare soil"", ""hyperspectral imagery""], ""note"": ""裸土识别高光谱数据集，服务于精准农业""}",79,2026-12-04T17:48:34
+zenodo_5d9a6c7a9176,"{""v"": 1, ""keywords"": [""FUNGI""], ""free_keywords"": [""taxonomy"", ""termite association""], ""note"": ""新种描述，与白蚁巢共生，无其他可映射主题""}",73,2026-12-04T17:48:34
+zenodo_11cc1498de94,"{""v"": 1, ""keywords"": [""AGRICULTURE"", ""DROUGHTS""], ""free_keywords"": [""dryland farming""], ""note"": ""描述乱码不可读，仅据标题：印度旱地农业政策与计划""}",32,2026-12-04T17:48:34
+zenodo_23fec6b56a17,"{""v"": 1, ""keywords"": [""FUNGI"", ""SOILS"", ""VEGETATION""], ""free_keywords"": [], ""note"": ""描述乱码不可读，仅据标题：植被移除与土壤有机质下的真菌功能群""}",33,2026-12-04T17:48:34
+zenodo_0a8372d36f21,"{""v"": 1, ""keywords"": [""ISOTOPES"", ""SEDIMENTS""], ""free_keywords"": [""provenance"", ""ice-rafted debris""], ""note"": ""西南极冰下地质的 Pb 同位素与 Rb–Sr 年龄物源反演（代码包）""}",87,2026-12-04T17:48:34
+zenodo_02e268c222e8,"{""v"": 1, ""keywords"": [""CLOUD MICROPHYSICS""], ""free_keywords"": [""large-eddy simulation"", ""moist thermodynamics""], ""note"": ""LES 模式源码，主题是湿大气热力学与数值方法""}",80,2026-12-04T17:48:34
+zenodo_1bfc6e967a73,"{""v"": 1, ""keywords"": [""SOCIAL BEHAVIOR""], ""free_keywords"": [""rural innovation""], ""note"": ""苏格兰乡村创新政策研究，非地球科学主题，只落到社会行为""}",78,2026-12-04T17:48:34
+zenodo_0b3837dddd46,"{""v"": 1, ""keywords"": [""CONSERVATION"", ""SURFACE WATER"", ""GROUND WATER""], ""free_keywords"": [""ecosystem restoration""], ""note"": ""描述为波兰语乱码，据可辨词判断：奥胡斯生态修复的社会经济评估""}",91,2026-12-04T17:48:34
+zenodo_12e520d67b9d,"{""v"": 1, ""keywords"": [""FLOODS"", ""DRAINAGE"", ""SOILS""], ""free_keywords"": [""biopore""], ""note"": ""竹制生物孔排水降低内涝的社区推广""}",98,2026-12-04T17:48:34
