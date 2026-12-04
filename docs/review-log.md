@@ -33,3 +33,4 @@ git commit -m "..."
 | 2026-12-03 14:53 | T-B1 | RG2 | B | 1 个（pipeline/common.py） | `802258d3ae6f230e` | **通过** | 人工确认(2026-12-03)：①iter_records 用 record_id 字典序，开发期足够；②--selftest 不写 runs 表（_new_run_id register=False），实测 runs 行数 0；③norm_text 在 metrics 4.2 之后补一次空白压缩，'sea ice .' -> 'sea ice'，此条与 4.2 逐字实现有偏差，需 A 确认后回写 metrics 并同步 eval 口径（已提请 RG3）。实测 20000/17233 条、fixture 回落 50/44、6 个签名齐备 |
 | 2026-12-03 21:00 | T-C4 | RG2 | C | 2 个（service/app.py, service/templates/annotate.html） | `824edbe7789e5f21` | **通过** | agent 自查 26 项验收全过；用户 2026-12-03 授权代行，非人工审查，RG5 仍需他人复核 |
 | 2026-12-03 21:00 | T-C5 | RG2 | C | 1 个（eval/baseline.py） | `366c9f669b156358` | **通过** | agent 自查：300/7163 两档实跑、两次结果逐字节一致、切词与 m3_stat.py 对拍 80 条 0 差异；用户 2026-12-03 授权代行，非人工审查，RG5 仍需他人复核 |
+| 2026-12-04 09:23 | ISSUE-9,12 | RG2 | C | 2 个（.gitignore, scripts/review_gate.py） | `0938f4a0075275ce` | **通过** | agent 自查代行（用户授权）：8 个冻结契约全覆盖、白名单只放行 probe_50.json 与 candidate_vocab.csv，其余 output 仍忽略；非人工审查，RG5 待他人复核 |

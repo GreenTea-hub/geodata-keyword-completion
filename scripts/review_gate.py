@@ -51,11 +51,17 @@ OWNERSHIP = [
 ]
 
 # 受契约保护的文件：任何人不得单方面修改，改则必须走 RG3
+# 清单必须与 AGENTS.md 第 2 节「D1 冻结的 8 个文件」+ 两个共管文件逐项对齐；
+# 少一项就等于有一份冻结契约没有工具兜底（issue #9）。
 PROTECTED = {
     "db/schema.sql": "表结构，只有 C 能改（需群内知会）",
+    "data/fixture_50.json": "50 条样例契约，C 维护，改需 RG3",
     "docs/metrics.md": "指标口径唯一真相，只有 A 能改（需 RG3）",
-    "docs/decision-log.md": "决策记录，新增可，改冻结项需 RG3",
+    "assets/gcmd.json": "GCMD 25.3 词表，A 维护，改需 RG3",
     "assets/mapping.csv": "映射表，A 维护，格式变更需 RG3",
+    "docs/annotation-guide.md": "标注规范 v1，A 维护，改需 RG3",
+    "docs/decision-log.md": "决策记录，新增可，改冻结项需 RG3",
+    "docs/candidate-schema.md": "候选五元组与 evidence 结构，B 维护，改需 RG3",
     "AGENTS.md": "本约束，三人共管",
     "CONTRIBUTING.md": "协作流程，三人共管",
 }

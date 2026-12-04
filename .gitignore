@@ -13,6 +13,10 @@ derived/
 # 中间产物与日志
 output/*
 !output/.gitkeep
+# 两份必须入库的证据（issue #12）：B5 的 G2 门禁产物、B8 给 A7 的输入词表。
+# 其余 output/* 一律不入库（m1_full.jsonl 4 万行、m2_full.jsonl 71MB，见 AGENTS 铁律 3）
+!output/probe_50.json
+!output/candidate_vocab.csv
 logs/
 *.log
 run_*.jsonl
