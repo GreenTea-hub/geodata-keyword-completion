@@ -107,15 +107,24 @@ free_keyword,gcmd_term,relation,gcmd_level,gcmd_path,src_freq
 
 ## 6. 验收标准
 
-- [ ] 候选词映射率 ≥ **43.5%**（即 8.7% 的 5 倍）。计算方式：
+- [ ] **映射率如实报告，不设百分比下限**。两个口径必须同时给出并注明分母：
 
       ```python
-      covered = 候选词里能在 mapping.csv 找到的条数 / 候选词总条数
+      # 口径 1（按词数）：覆盖的候选词数 / 候选词总数
+      # 口径 2（按实例）：覆盖候选词的频次之和 / 全部候选词频次之和
+      # 分母 = B8 交付的 output/candidate_vocab.csv 中经 A8 规则判定为真主题词的词
       ```
-- [ ] `assets/mapping.csv` 列名、列序、值域未变；`wc -l` 比 v1 增加
+      实测结果：**10.0%（词）/ 20.0%（实例）**。
+      卡片的原目标 43.5% 经实测**不可达**，理由与证据见
+      `docs/mapping-rules.md` §3.5 / §4.4 与 `docs/decision-log.md` D12。
+      **不许为了凑 43.5% 而放宽映射标准或更换分母。**
+- [ ] `assets/mapping.csv` 列名、列序、值域未变；**每个小写 `free_keyword` 键唯一**
+      （原「`wc -l` 比 v1 增加」的要求已作废，理由见 `decision-log.md` D11：
+      v1 的 1,362 行里只有 836 个唯一小写键，归一后行数必然下降）
 - [ ] 每条新增映射在 `mapping-rules.md` 能追到一条规则编号
 - [ ] 同名多义词有明确消歧（举 `SEA ICE` 与 `SNOW` 两例说明怎么按父路径选）
 - [ ] 用脚本验证 CSV 可被 `csv.DictReader` 正常读取，无列数错行
+- [ ] 所有人工否决的映射在 `mapping_candidates.csv` 有 `review=N` + `note` 说明原因
 
 ## 7. 禁止
 
