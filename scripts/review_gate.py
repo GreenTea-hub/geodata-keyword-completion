@@ -59,6 +59,7 @@ PROTECTED = {
     "docs/metrics.md": "指标口径唯一真相，只有 A 能改（需 RG3）",
     "assets/gcmd.json": "GCMD 25.3 词表，A 维护，改需 RG3",
     "assets/mapping.csv": "映射表，A 维护，格式变更需 RG3",
+    "assets/audit-lexicon.json": "审计词表 199 条，A 维护，改需 RG3（会改变全部历史审计数字）",
     "docs/annotation-guide.md": "标注规范 v1，A 维护，改需 RG3",
     "docs/decision-log.md": "决策记录，新增可，改冻结项需 RG3",
     "docs/candidate-schema.md": "候选五元组与 evidence 结构，B 维护，改需 RG3",
