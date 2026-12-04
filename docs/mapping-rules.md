@@ -1,6 +1,6 @@
 # 映射规则 · 映射表 v2
 
-> **任务**：T-A7　**Owner**：A（谢嘉辉）　**状态**：规则与草案已产出，**未并入主表**
+> **任务**：T-A7　**Owner**：A（谢嘉辉）　**状态**：✅ **v2 已于 12-04 替换主表**（走 RG3，见 `decision-log.md` D13）
 > **上游**：`assets/gcmd.json`（GCMD 25.3）、`derived/kw.sqlite`
 > **下游**：`pipeline/merge.py`（B）按 `assets/mapping.csv` 做自由词→受控词替换
 
@@ -8,9 +8,12 @@
 
 ## 0. 一句话结论（先说最要紧的）
 
-**规则能自动做到 10.0%（按词数）/ 20.0%（按实例），做不到验收要求的 43.5%——
+**规则能自动做到 10.3%（按词数）/ 20.1%（按实例），做不到验收要求的 43.5%——
 而且不是工作量问题：4,165 个未映射词里，GCMD 真的有对应的只有约 489 个，
 全部人工做完，上限也只有 20.6%（详见 §4.4）。**
+
+> 12-04 换主表（D13）前的数字是 10.0% / 20.0%；换表并修掉种子归一化 bug 后
+> 为 10.3% / 20.1%，**结论方向不变**。旧数字在 git 历史与 review-log 里可查。
 
 真正的瓶颈不是脚本，是**本体粒度不匹配**：GCMD 是"细粒度变量"导向的词表，
 而本语料的高频词恰恰是"学科大类"。数据里出现最多的词——`climate change`×1,343、
@@ -29,19 +32,19 @@ B8 于 12-03 交付：5,762 行 CSV → 去重 **4,792 词 / 129,430 实例**。
 
 | 阶段 | 词数 | 占 4,629 | 实例 | 占 115,240 | 说明 |
 |---|---|---|---|---|---|
-| ① GCMD 精确命中（v1 已有的种子） | 423 | 9.1% | 20,157 | 17.5% | 一字不差，含大小写差异 |
-| ② + 形态学规则（M-002/M-003/M-004） | 440 | 9.5% | 21,470 | 18.6% | 无需人工判断，可直接入库 |
-| ③ + manual 队列**复核通过**的 82 条 | **464** | **10.0%** | **23,063** | **20.0%** | 56 条被否决（见 §4.2） |
-| **验收目标 43.5%** | 2,014 | 43.5% | — | — | 还需人工映射 **1,550 个词** |
+| ① GCMD 精确命中（种子，含 12-04 找回的 7 词） | 430 | 9.3% | 20,185 | 17.5% | 一字不差，含大小写差异 |
+| ② + 形态学规则（M-002/M-003/M-004） | 451 | 9.7% | 21,520 | 18.7% | 无需人工判断，可直接入库 |
+| ③ + manual 队列**复核通过**的 82 条 | **475** | **10.3%** | **23,113** | **20.1%** | 56 条被否决（见 §4.2） |
+| **验收目标 43.5%** | 2,014 | 43.5% | — | — | 还需人工映射 **1,539 个词** |
 
 > **两个口径都要报，且必须写明是哪个。**
-> 按词数 10.0% 难看但诚实；按实例加权 20.0% 才是 `metrics.md` 口径 A 要的数，
+> 按词数 10.3% 难看但诚实；按实例加权 20.1% 才是 `metrics.md` 口径 A 要的数，
 > 因为补全结果里受控词占比是按实例算的。
 > 报告里只写一个数字会被追问，两个都写并说明差异来源，反而显得清楚——
 > 差异说明**高频词已被覆盖，剩下的是长尾**。
 
 > **分母变更记录**：首版（12-03）用的是代理集「现有频次 ≥5 的 2,677 个自由词」，
-> 当时算出 15.5%。B8 交付后用真实候选集重算为 10.0%。
+> 当时算出 15.5%。B8 交付后用真实候选集重算为 10.0%（12-04 换主表后 10.3%）。
 > **15.5% 这个数字作废，不要再引用。** 代理集偏小且偏向高频词，高估了覆盖率。
 
 ---
@@ -50,20 +53,28 @@ B8 于 12-03 交付：5,762 行 CSV → 去重 **4,792 词 / 129,430 实例**。
 
 | 文件 | 是什么 | 谁写 | 能否直接进下游 |
 |---|---|---|---|
-| `assets/mapping.csv` | **主表**，v1 自动种子（约 1,362 行） | `scripts/build_assets.py`（C） | ✅ 是 |
-| `assets/mapping_v2_proposal.csv` | **v2 草案**，小写归一去重后的全量映射 | 本文件 + `build_mapping_v2.py` | ❌ 待批准后才替换主表 |
+| `assets/mapping.csv` | **主表**，v2：987 行 / 987 个唯一小写键（exact 827 + synonym 91 + manual 69） | `assets/build_mapping_v2.py`（A） | ✅ 是 |
+| `assets/mapping_v2_proposal.csv` | **v2 草案**，与主表**逐字节同内容**，保留作 diff 证据与回滚对照 | 同上 | ❌ 只是主表的镜像 |
 | `assets/mapping_candidates.csv` | **manual 复核队列**，`review` 列留空即未复核 | 同上 | ❌ 复核通过才并入 |
+
+> 12-04 之前这张表的第一行是「v1 自动种子 1,362 行，由 `scripts/build_assets.py` 写」。
+> 换表后**主表的生成者变成 A 的脚本**，`build_assets.py` 再写它等于把主表打回 v1。
+> 详见下面的执行顺序与 D13。
 
 ### ⚠️ 执行顺序（搞反会静默丢数据）
 
 ```bash
-python scripts/build_assets.py --src <数据包> --gcmd <GCMD.csv>   # 先：重建 v1 种子
-python assets/build_mapping_v2.py --db derived/kw.sqlite           # 后：叠加 v2
+python scripts/build_assets.py --src <数据包> --gcmd <GCMD.csv>   # 只在需要重建 gcmd.json/fixture 时跑
+python assets/build_mapping_v2.py --db derived/kw.sqlite \
+    --merge-reviewed --out assets/mapping.csv                     # 真正的产物
+python assets/verify_mapping.py                                   # 自检：行数/词表外 term/覆盖率/可复现
 ```
 
-`build_assets.py` 会**整文件覆盖** `assets/mapping.csv`。如果先跑 v2 再跑它，
-v2 的成果会被无声冲掉。这条已记入 `docs/decision-log.md` D10，需要 C 把
-`build_assets.py` 改成"不写 mapping.csv"或"写前检测人工追加行"。
+`build_assets.py` 会**整文件覆盖** `assets/mapping.csv`，而它只会写 v1 的 exact 种子。
+如果换表后有人跑它，987 行会被无声打回 1,362 行（丢了 91 条 synonym、
+69 条 manual、以及 12-04 找回的 61 条连字符词）。这条已记入 `decision-log.md` D10/D13，
+**需要 C 把 `build_assets.py` 改成"不写 mapping.csv"**——A 不能改 `scripts/`（CODEOWNERS）。
+在 C 改完之前，`assets/verify_mapping.py` 是唯一能提前发现这件事的检查。
 
 ---
 
@@ -287,8 +298,12 @@ colorado plateau,PLATEAU,manual,Variable_Level_2,...,44,M-012,N,地理专名，�
 
 ```
 v1 1,362 行（唯一小写键仅 836 个）
-   → 重算种子 + v2 规则  →  874 行（761 exact + 44 synonym + 69 manual）
+   → 重算种子 + v2 规则  →  987 行（827 exact + 91 synonym + 69 manual）
 ```
+
+（12-04 换表前这里是 874 行；修掉种子归一化 bug 后为 987 行。核对方式：v1 的 836 个键
+全部还在，另有 51 个键是 v1 从未映射过的（`CFC-11`、`snow-depth`、`soil_moisture` 等），
+其余差额来自 synonym 重判与 69 条 manual 入库。见 §8 v1.0 与 D13。）
 
 **建议**：以"小写归一后每个键一行"为准，把验收标准从"行数增加"改为
 "**映射键数增加 + 每键唯一**"。理由：下游 `merge.py` 做查表，重复的大小写变体
@@ -323,8 +338,11 @@ v1 1,362 行（唯一小写键仅 836 个）
 # 看统计（不写文件）
 python assets/build_mapping_v2.py --db derived/kw.sqlite --dry-run
 
-# 生成草案与复核队列
+# 生成草案与复核队列（不碰主表）
 python assets/build_mapping_v2.py --db derived/kw.sqlite
+
+# 12-04 起：生成主表（两参数必须同时给，只给 --merge-reviewed 会重写草案）
+python assets/build_mapping_v2.py --db derived/kw.sqlite --merge-reviewed --out assets/mapping.csv
 
 # 查单个词为什么被这样映射
 python assets/build_mapping_v2.py --explain "sea-ice"
@@ -332,7 +350,9 @@ python assets/build_mapping_v2.py --explain "Colorado Plateau"
 ```
 
 输出必须可复现：同一份 `derived/kw.sqlite` 连跑两次，`mapping_v2_proposal.csv`
-逐字节一致（种子由原始库重算，不依赖上一次的输出——这是脚本幂等的前提）。
+与 `mapping.csv` 逐字节一致（种子由原始库重算，不依赖上一次的输出——这是脚本幂等的前提）。
+12-04 实测：连跑两次 md5 均为 `75ba29068774cf58125f23a77520c312`。
+`assets/verify_mapping.py` 会把这条断言跑一遍（含"主表与草案是否仍同内容"）。
 
 ### 7.1 覆盖率怎么算出来的（C 用来对数）
 
@@ -366,9 +386,10 @@ def is_topic(w):
 
 topic = {w: f for w, f in cands.items() if is_topic(w)}
 
-# ③ 分子：v2 草案覆盖到哪些词，按阶段累加
+# ③ 分子：主表覆盖到哪些词，按阶段累加（读 mapping.csv，不是草案——
+#    读草案会在主表被覆盖后仍然显示"正常"）
 prop = {r['free_keyword'].strip().lower(): r['relation']
-        for r in csv.DictReader(open('assets/mapping_v2_proposal.csv', encoding='utf-8-sig'))}
+        for r in csv.DictReader(open('assets/mapping.csv', encoding='utf-8-sig'))}
 
 TN, TW = len(topic), sum(topic.values())
 for label, rels in [('① exact', {'exact'}),
@@ -379,10 +400,10 @@ for label, rels in [('① exact', {'exact'}),
     print(f'{label:<14}{len(hit):5d}/{TN} 词 {100*len(hit)/TN:5.1f}%   '
           f'{hw:6d}/{TW} 实例 {100*hw/TW:5.1f}%')
 
-# 期望输出（12-04 实测）：
-#   ① exact       423/4629 词  9.1%   20157/115240 实例 17.5%
-#   ② +synonym    440/4629 词  9.5%   21470/115240 实例 18.6%
-#   ③ +manual     464/4629 词 10.0%   23063/115240 实例 20.0%
+# 期望输出（12-04 换主表后实测）：
+#   ① exact       430/4629 词  9.3%   20185/115240 实例 17.5%
+#   ② +synonym    451/4629 词  9.7%   21520/115240 实例 18.7%
+#   ③ +manual     475/4629 词 10.3%   23113/115240 实例 20.1%
 ```
 
 **三条自检断言**（与 A8 的 `eval/audit_selftest.py` 同风格，**建议 C 并入 C9**）：
@@ -390,8 +411,8 @@ for label, rels in [('① exact', {'exact'}),
 | 断言 | 拦住什么 |
 |---|---|
 | `TN == 4629 and TW == 115240` | 读错候选表（列名 `free_keyword`/`freq`），或忘了小写去重（会得 5,762） |
-| ③ 阶段 = 464 词 / 23,063 实例 | `mapping.csv` 被 `build_assets.py` 覆写回 v1（缺失 manual 行，会掉到 423） |
-| ① 阶段实例占比 > 词数占比（17.5% > 9.1%） | 说明高频词确实集中在已映射部分；若不成立，说明频次列读错了 |
+| ③ 阶段 = 475 词 / 23,113 实例 | `mapping.csv` 被 `build_assets.py` 覆写回 v1（缺 manual 行会掉到 434，缺 synonym 会掉到 430） |
+| ① 阶段实例占比 > 词数占比（17.5% > 9.3%） | 说明高频词确实集中在已映射部分；若不成立，说明频次列读错了 |
 
 ---
 
@@ -402,6 +423,7 @@ for label, rels in [('① exact', {'exact'}),
 | v0.1 | 12-03 | 规则 M-000～M-012 + 草案 + 复核队列；覆盖率实测 12.4%（代理集） | T-A7 首版 |
 | v0.2 | 12-03 | 138 条 manual 队列逐条复核：**通过 82 / 否决 56**；覆盖率 12.4% → 15.5%（代理集） | RG2 有条件通过的条件 1 |
 | **v0.3** | **12-04** | **分母换成 B8 真实候选集：覆盖率为 10.0%（词）/ 20.0%（实例）；新增 §3.5 本体粒度错配、§4.4 43.5% 不可达证明；15.5% 作废** | **B8 于 12-03 交付候选词表，代理集口径失效** |
+| **v1.0** | **12-04** | **v2 替换主表（987 行 / 987 键）；修复种子归一化 bug（找回 61 行）；覆盖率 10.0% → 10.3%（词）/ 20.0% → 20.1%（实例）** | **RG3 三人流程批准换表；bug 导致 `CFC-11`/`snow-depth`/`soil_moisture` 等 61 个词在 v1 里静默丢失** |
 
 **改本文件或 `build_mapping_v2.py` 的规则，必须走 RG3**：任何规则变动都会改变
 `mapping.csv` 的内容，进而改变受控词命中率——那是报告里的核心数字之一。
@@ -413,3 +435,18 @@ for label, rels in [('① exact', {'exact'}),
 >
 > **这个案例本身就值得写进报告**：覆盖率对分母极其敏感，
 > 报数字时必须同时报"分子、分母、口径"。只说一个百分比等于没说。
+
+### v1.0 换表时改了什么（三件，别和其他动作混）
+
+1. **主表内容**：`mapping_v2_proposal.csv`（874 行）→ 修 bug 后的 987 行 → 覆盖 `mapping.csv`。
+   主表与草案现在是同一份内容，`mapping.csv` 的生成者从 C 的 `build_assets.py`
+   变成 A 的 `build_mapping_v2.py`。
+2. **种子归一化 bug**：`build_seed` 用 `re.sub(r"\s+", " ")` 当查找键，而 `by_key`
+   的键是 `norm_key`（连字符/斜杠压成空格）。两边不一致，`CFC-11`、`snow-depth`、
+   `soil_moisture`、`land use/land cover` 这类词**在 v1 里根本查不中**，
+   1,362 行里有 61 行本该有却没出现。修法：统一用 `norm_key` 查，
+   用"原始串是否与 GCMD 名逐字相等"判 exact/synonym（5 条因此从 exact 改判 synonym，
+   与 M-002 口径一致）。
+3. **验收含义不变**：43.5% 仍不可达（D12），换表只是把分子从 464 提到 475，
+   **不改变任何结论**。若有人拿"换表后涨了 0.3 个百分点"当成绩报，是错的——
+   这是修 bug 的副产品，不是映射能力的提升。
