@@ -1,0 +1,41 @@
+{
+  "n_records": 50,
+  "n_with_candidates": 50,
+  "coverage": 1.0,
+  "avg_candidates_per_record": 4.7,
+  "n_mapped": 43,
+  "mapped_rate": 0.183,
+  "by_method": {
+    "M1": 48,
+    "M2": 1470,
+    "M3": 331
+  },
+  "by_stratum": {
+    "has_desc": 1.0,
+    "title_only": 1.0
+  },
+  "coverage_by_method": {
+    "M1": {
+      "has_desc": 0.6364,
+      "title_only": 0.1071
+    },
+    "M2": {
+      "has_desc": 1.0,
+      "title_only": 0.9643
+    },
+    "M3": {
+      "has_desc": 1.0,
+      "title_only": 1.0
+    }
+  },
+  "stratum_n": {
+    "has_desc": 22,
+    "title_only": 28
+  },
+  "sort": "priority (-best_score, method_rank, -support, keyword)",
+  "title_only_policy": "m1_if_hit",
+  "reproducible": true,
+  "rows_sha256": "6cc2040b189a61a223de2199ea0d4654df5452638026f03d7ede36162a6eea06",
+  "run_id": "probe_20261203",
+  "generated_at": "2026-12-03T16:46:29"
+}
