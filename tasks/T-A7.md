@@ -14,6 +14,9 @@ out:
 
 **角色**：A　**日期**：D4–D6　**前置**：等 B8 的 `output/candidate_vocab.csv`
 
+> **状态（12-04）**：✅ 已完成。主表已由 v2 替换（987 行 / 987 键），走 RG3，
+> 见 `docs/decision-log.md` D13。自检用 `python assets/verify_mapping.py`（15 条断言）。
+
 ---
 
 ## 1. 你可以修改
@@ -114,7 +117,7 @@ free_keyword,gcmd_term,relation,gcmd_level,gcmd_path,src_freq
       # 口径 2（按实例）：覆盖候选词的频次之和 / 全部候选词频次之和
       # 分母 = B8 交付的 output/candidate_vocab.csv 中经 A8 规则判定为真主题词的词
       ```
-      实测结果：**10.0%（词）/ 20.0%（实例）**。
+      实测结果：**10.3%（词）/ 20.1%（实例）**（12-04 换主表后；换表前为 10.0%/20.0%）。
       卡片的原目标 43.5% 经实测**不可达**，理由与证据见
       `docs/mapping-rules.md` §3.5 / §4.4 与 `docs/decision-log.md` D12。
       **不许为了凑 43.5% 而放宽映射标准或更换分母。**

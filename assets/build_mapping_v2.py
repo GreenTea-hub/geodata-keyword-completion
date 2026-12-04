@@ -7,16 +7,32 @@
     只读写 assets/，不碰 pipeline/eval/db。
 
 与 scripts/build_assets.py 的关系（**重要**）：
-    build_assets.py 会**覆盖** assets/mapping.csv（它只产出 exact 种子）。
-    因此执行顺序必须是：
-        python scripts/build_assets.py ...      # 先重建 v1 种子
-        python assets/build_mapping_v2.py       # 再叠加 v2 规则映射
-    若顺序反了，v2 会被静默冲掉。这条已记入 docs/mapping-rules.md 与 decision-log D10。
+    build_assets.py 会**整文件覆盖** assets/mapping.csv（它只产出 exact 种子）。
+    12-04 换表后主表由本脚本生成，因此 build_assets.py 只能用来重建 gcmd.json /
+    fixture / data，**不能用来重建 mapping.csv**（一跑就把主表打回 1,362 行）。
+    确实需要从零重建时的顺序：
+        python scripts/build_assets.py ...                    # 只取它产出的其他资产
+        python assets/build_mapping_v2.py --db derived/kw.sqlite \
+            --merge-reviewed --out assets/mapping.csv         # 真正的映射主表
+    这条已记入 docs/mapping-rules.md §1 与 decision-log D10/D13；
+    `assets/verify_mapping.py` 会在被覆盖后立刻报错。
 
 用法：
-    python assets/build_mapping_v2.py --db derived/kw.sqlite            # 生成
+    python assets/build_mapping_v2.py --db derived/kw.sqlite            # 生成草案
     python assets/build_mapping_v2.py --db derived/kw.sqlite --dry-run  # 只看统计
     python assets/build_mapping_v2.py --explain "sea-ice"               # 看单个词被哪条规则命中
+
+替换主表（12-04 已执行，走 RG3，见 decision-log D13）：
+    python assets/build_mapping_v2.py --db derived/kw.sqlite \\
+        --merge-reviewed --out assets/mapping.csv
+    --merge-reviewed 把 mapping_candidates.csv 里 review=Y 的行并入；
+    --out 指向主表。两步必须一起给，**只给 --merge-reviewed 会重写草案**。
+
+12-04 修复（RG3 的一部分）：
+    build_seed 原来用 `re.sub(r"\\s+", " ")` 当查找键，而 by_key 的键是 norm_key
+    （连字符/斜杠压成空格）。两边不一致，导致 `CFC-11` / `snow-depth` /
+    `soil_moisture` 这类词在种子里查不中，v1 直接丢了 61 条可以精确映射的行。
+    现改为统一用 norm_key 查、用原始串是否与 GCMD 名逐字相等判 exact/synonym。
 """
 import argparse
 import csv
@@ -247,11 +263,13 @@ def load_candidates(db, min_freq):
 
 
 def build_seed(db):
-    """重算 v1 种子（exact + gcmd.json 自带的 9 条 synonym），不读现有 mapping.csv。
+    """重算种子（GCMD 精确命中 + gcmd.json 自带的 9 条 synonym），不读现有 mapping.csv。
 
     为什么不直接读 mapping.csv：那样脚本不幂等 —— 第二次运行时上一次的产出
     会被当成"已有种子"，新增恒为 0。重算种子后，输出只取决于原始库与词表。
-    等价性已校验：1,353 exact + 9 synonym = 1,362 行，与 build_assets.py 一致。
+    12-04 修复后为 1,423 行：v1 的 1,362 行**全部**在其中（0 丢失），
+    另含 61 行 v1 因归一化不一致漏掉的（CFC-11 / snow-depth / soil_moisture 等）。
+    与 build_assets.py 的 1,362 行不再相等 —— 差集就是 bug 的证据。
     """
     con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     cnt = Counter()
@@ -269,11 +287,17 @@ def build_seed(db):
     g, terms, by_key, by_stem, by_tok = load_gcmd()
     rows, seen = [], set()
     for word, freq in cnt.items():
-        # exact 的判据：仅大小写/多余空格不同。连字符差异（sea-ice）不算 exact，
-        # 交给 v2 的 M-002 判 synonym —— 否则 relation 语义就不可解释了。
-        k = re.sub(r"\s+", " ", word.strip().lower())
+        # 查找键必须与 by_key 的键同一套归一化（norm_key 会把 - / _ 压成空格）。
+        # 12-04 修复：原来这里用 `re.sub(r"\s+", " ")`，与 by_key 不匹配，
+        # 于是 CFC-11 / snow-depth / soil_moisture 这类词永远查不中，v1 静默丢了 61 行。
+        k = norm_key(word)
         if k in by_key:
             t, _amb = pick(terms, by_key, by_key[k])
+            # exact 的判据：仅大小写/多余空格不同。连字符差异（sea-ice、snow-depth）
+            # 记为 synonym —— 与 v2 的 M-002 同口径，否则同一对词在种子和规则里
+            # 会得到两种 relation。
+            rawk = re.sub(r"\s+", " ", word.strip().lower())
+            rel = "exact" if t["name"].lower() == rawk else "synonym"
             # 保留原始写法：v1 的 free_keyword 是原始大小写（如 Oceans），
             # 改成全小写会让下游按原串查找的实现失效。新增行才做小写归一。
             key = (word.strip(), t["name"])
@@ -281,7 +305,7 @@ def build_seed(db):
                 continue
             seen.add(key)
             rows.append({"free_keyword": word.strip(), "gcmd_term": t["name"],
-                         "relation": "exact", "gcmd_level": t["level"],
+                         "relation": rel, "gcmd_level": t["level"],
                          "gcmd_path": t["path_str"], "src_freq": str(freq)})
     for syn in g.get("synonyms", []):
         free, target = syn["free"].strip().lower(), syn["gcmd"].strip()
@@ -302,7 +326,13 @@ def main():
     ap.add_argument("--explain", help="打印单个词的命中详情")
     ap.add_argument("--merge-reviewed", action="store_true",
                     help="把 mapping_candidates.csv 中 review=Y 的行并入 mapping.csv")
+    ap.add_argument("--out", default=MAPPING_PATH,
+                    help="输出路径；换成 assets/mapping.csv 即替换主表（须同时给 --merge-reviewed，走 RG3）")
     a = ap.parse_args()
+
+    if os.path.abspath(a.out) == os.path.abspath(os.path.join(ROOT, "assets", "mapping.csv")) \
+            and not a.merge_reviewed:
+        sys.exit("[拒绝] 替换主表必须带 --merge-reviewed，否则 82 条已复核的 manual 行会丢")
 
     g, terms, by_key, by_stem, by_tok = load_gcmd()
 
@@ -394,13 +424,16 @@ def main():
 
     cols = ["free_keyword", "gcmd_term", "relation", "gcmd_level", "gcmd_path", "src_freq"]
     new_rows.sort(key=lambda r: (-int(r["src_freq"]), r["free_keyword"]))
-    with open(MAPPING_PATH, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
-        w.writeheader()
-        for r in v1:
-            w.writerow({c: r.get(c, "") for c in cols})
-        for r in new_rows:
-            w.writerow(r)
+    # 中间态（v1+synonym，不含 manual 复核行）只写草案路径。
+    # 若 --out 指向主表，绝不能先写这个中间态 —— 中途失败会留下缺 82 行的主表。
+    if os.path.abspath(a.out) == os.path.abspath(MAPPING_PATH):
+        with open(MAPPING_PATH, "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
+            w.writeheader()
+            for r in v1:
+                w.writerow({c: r.get(c, "") for c in cols})
+            for r in new_rows:
+                w.writerow(r)
 
     # 复核队列：保留已有的 review 标记，避免重跑冲掉人工进度
     old_review = {}
@@ -432,13 +465,14 @@ def main():
     uniq = {}
     for r in v1 + new_rows + reviewed:
         uniq.setdefault(r["free_keyword"].strip().lower(), r)   # 一个小写键一行
-    with open(MAPPING_PATH, "w", encoding="utf-8", newline="") as f:
+    out_path = os.path.abspath(a.out)
+    with open(out_path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         for k in sorted(uniq):
             r = uniq[k]
             w.writerow({**{c: r.get(c, "") for c in cols}, "free_keyword": k})
-    print(f"已写入 {MAPPING_PATH}：{len(uniq)} 行（小写归一去重；v1 {len(v1)} 行中 {len(v1)-len(uniq)+len(new_rows)} 条是大小写变体）")
+    print(f"已写入 {out_path}：{len(uniq)} 行（小写归一去重；v1 {len(v1)} 行中 {len(v1)-len(uniq)+len(new_rows)} 条是大小写变体）")
     print(f"复核队列 {REVIEW_PATH}：{len(review_rows)} 条 manual 待人工判定（review 列留空）")
 
 
