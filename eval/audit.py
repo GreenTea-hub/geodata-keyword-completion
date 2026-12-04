@@ -461,6 +461,8 @@ def record_run(con: sqlite3.Connection, run_id: str, argv: str) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="审计统计（T-C9）")
+    ap.add_argument("--rules", default=os.path.join(ROOT, "docs", "audit-rules.md"),
+                    help="规则文档路径（卡第 5 节的调用方式；词表以 audit-lexicon.json 为准）")
     ap.add_argument("--db", default=DEFAULT_DB)
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--detail-dir", default=DEFAULT_DETAIL)
@@ -473,6 +475,8 @@ def main() -> None:
 
     if not os.path.exists(a.db):
         sys.exit(f"[fail] 找不到派生库 {a.db}；先 python db/snapshot.py")
+    if not os.path.exists(a.rules):
+        sys.exit(f"[fail] 找不到规则文档 {a.rules}（--rules 指向 docs/audit-rules.md）")
 
     con = sqlite3.connect(a.db)
     con.row_factory = sqlite3.Row
