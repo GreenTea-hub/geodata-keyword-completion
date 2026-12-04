@@ -115,6 +115,19 @@
 
 ---
 
+## D9｜审计词表外置为 JSON，不写死在文档里
+
+- **选择**：`assets/audit-lexicon.json`（199 条）作为封闭词表的唯一真相；
+  `docs/audit-rules.md` 只保留判定逻辑、来源说明与人读镜像
+- **放弃**：卡片原定的"词表写进 `docs/audit-rules.md` 一处即可"
+- **代价**：多一个契约文件，多一层"文档与 JSON 必须一致"的校验成本（见 audit-rules §10）；
+  且该文件应进 RG3 保护名单，需要 C 改 `review_gate.py` 补上
+- **理由**：六类封闭词表共 199 条。让 C9 手抄进代码，错一条就是某个子类静默失效、
+  垃圾率被低估，**而且不会报错**。JSON 化后 C9 只写逻辑不碰数据，
+  同步错误由 `check_lexicon()` 在启动时直接崩出来
+- **回退条件**：若 C9 认为读 JSON 增加复现成本（多一个文件依赖），
+  可改为在 `eval/` 内生成 `AUDIT_LEXICON.py` 常量模块，但**源仍是这份 JSON**
+- **状态**：✅ 冻结（D7，RG2 有条件通过后落实）
 ## D10｜映射表 v2 先出草案，不直接改主表；且执行顺序不可颠倒
 
 - **选择**：v2 写入 `assets/mapping_v2_proposal.csv`（小写归一去重）+ `assets/mapping_candidates.csv`
