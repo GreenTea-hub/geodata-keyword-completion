@@ -48,3 +48,4 @@ git commit -m "..."
 | 2026-12-03 21:00 | T-C4 | RG2 | C | 2 个（service/app.py, service/templates/annotate.html） | `824edbe7789e5f21` | **通过** | agent 自查 26 项验收全过；用户 2026-12-03 授权代行，非人工审查，RG5 仍需他人复核 |
 | 2026-12-03 21:00 | T-C5 | RG2 | C | 1 个（eval/baseline.py） | `366c9f669b156358` | **通过** | agent 自查：300/7163 两档实跑、两次结果逐字节一致、切词与 m3_stat.py 对拍 80 条 0 差异；用户 2026-12-03 授权代行，非人工审查，RG5 仍需他人复核 |
 | 2026-12-04 09:23 | ISSUE-9,12 | RG2 | C | 2 个（.gitignore, scripts/review_gate.py） | `0938f4a0075275ce` | **通过** | agent 自查代行（用户授权）：8 个冻结契约全覆盖、白名单只放行 probe_50.json 与 candidate_vocab.csv，其余 output 仍忽略；非人工审查，RG5 待他人复核 |
+| 2026-12-04 09:40 | T-C9 | RG2 | C | 6 个（.gitignore, audit.py…） | `edc31949b5dae172` | **通过** | agent 自查代行（用户授权）：自检 31 项全过，全量口径与 A8 §7.1 逐项对齐（114160/32676/9960/401/六类分布全等），300 条两次运行逐字节一致；非人工审查，RG4/RG5 待 A 复核 |
