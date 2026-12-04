@@ -372,16 +372,42 @@ def audit_keywords():
     dimension = request.args.get("dimension", "source_adapter")
     if dimension not in AUDIT_DIMENSIONS:
         return fail(f"dimension 必须是 {'/'.join(AUDIT_DIMENSIONS)} 之一，当前 {dimension!r}")
-    # 占位实现：判定规则属 A8、统计属 C9。这里不自己定义「垃圾词」口径。
+
+    # 统计由 eval/audit.py（T-C9）写入 audit_stats；服务进程只读，不现算。
+    db = get_db()
+    rows = db.execute(
+        "SELECT bucket, metric, value, n, generated_at, run_id FROM audit_stats "
+        "WHERE dimension = ? ORDER BY bucket, metric",
+        (dimension,),
+    ).fetchall()
+
+    if not rows:
+        return jsonify({
+            "ok": True,
+            "dimension": dimension,
+            "status": "empty",
+            "available": False,
+            "rows": [],
+            "supported_dimensions": list(AUDIT_DIMENSIONS),
+            "note": "audit_stats 还没有数据。先跑：python eval/audit.py --db derived/kw.sqlite",
+        })
+
     return jsonify({
         "ok": True,
         "dimension": dimension,
-        "status": "placeholder",
-        "available": False,
-        "rows": [],
+        "status": "ready",
+        "available": True,
+        "n_rows": len(rows),
+        "generated_at": rows[0]["generated_at"],
+        "run_id": rows[0]["run_id"],
+        "rows": [
+            {"bucket": r["bucket"], "metric": r["metric"],
+             # value 列是 REAL；计数类整数在 JSON 里显示成 93383.0 很别扭，转回 int
+             "value": int(r["value"]) if float(r["value"]).is_integer() else r["value"],
+             "n": r["n"]}
+            for r in rows
+        ],
         "supported_dimensions": list(AUDIT_DIMENSIONS),
-        "note": "T-C4 占位：审计判定规则由 A8 给出，统计由 C9 写入 audit_stats，"
-                "本端点届时改为读 audit_stats，不在服务进程里现算。",
     })
 
 
