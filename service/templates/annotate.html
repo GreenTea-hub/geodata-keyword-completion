@@ -48,6 +48,11 @@
   .actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   button{background:var(--accent);color:#fff;border:0;border-radius:7px;padding:9px 16px;font-weight:600;cursor:pointer}
   button:disabled{opacity:.55;cursor:progress}
+  button.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:500}
+  button.ghost:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+  button.ghost:disabled{cursor:not-allowed;opacity:.45}
+  .revisit{background:#fdf3e2;border:1px solid #efdcb8;color:#7a4f00;border-radius:8px;
+    padding:8px 12px;font-size:12.5px;margin-bottom:14px}
   a{color:var(--accent);text-decoration:none}
   #status{font-size:12.5px;min-height:18px}
   .ok{color:var(--ok)} .bad{color:var(--bad)} .warn{color:var(--warn)}
@@ -92,6 +97,9 @@
     </section>
 
     <section class="card">
+      <div id="revisitBar" class="revisit" hidden>
+        正在重新编辑一条<b>已提交</b>的记录：提交会覆盖原标注，note 必须写明原因（标注规范第 3 节）。
+      </div>
       <label class="field">
         <span>keywords <em>受控词，全大写，3–8 个，按相关性降序；每行一个</em></span>
         <textarea id="keywords" rows="6" placeholder="SEA ICE&#10;ICE THICKNESS&#10;ARCTIC OCEAN"></textarea>
@@ -101,10 +109,11 @@
         <textarea id="freeKeywords" rows="2" placeholder="ice algae"></textarea>
       </label>
       <label class="field">
-        <span>note <em>keywords 少于 {{ min_keywords }} 个时必填；二次修改也写这里</em></span>
+        <span>note <em>keywords 少于 {{ min_keywords }} 个、或两类词都为空时必填；二次修改也写这里</em></span>
         <input type="text" id="note" placeholder="例如：仅标题 / 描述不可读 / 原标注有误：…">
       </label>
       <div class="actions">
+        <button id="backBtn" class="ghost" disabled>← 上一条</button>
         <button id="submitBtn">提交并取下一条</button>
         <span id="status"></span>
         <a id="traceLink" href="#" target="_blank" rel="noopener" hidden>查看这条的全链路 →</a>
@@ -136,7 +145,7 @@
         <li>不标 <code>EARTH SCIENCE</code>，不同时标父子节点</li>
         <li>不标格式词 / 机构名 / 时间段 / 内部标志位</li>
         <li>free_keywords ≤ {{ max_free }}，总数 ≤ {{ max_total }}</li>
-        <li>少于 3 个时，note 写明原因</li>
+        <li>少于 3 个、或两类词都为空时，note 写明原因</li>
       </ol>
       <div class="hint">提交后不悄悄改；要改就在 note 里留痕（标注规范第 3 节）。</div>
     </section>
@@ -147,13 +156,14 @@
 
 <script>
 const ANNOTATORS = {{ annotators|tojson }};
-const state = { record: null, startedAt: 0, busy: false };
+const state = { record: null, startedAt: 0, busy: false, history: [], revisit: false };
 
 const el = (id) => document.getElementById(id);
 const counter = el('counter'), meta = el('meta'), title = el('title'),
       desc = el('desc'), descWrap = el('descWrap'), descEmpty = el('descEmpty'),
       kwBox = el('keywords'), freeBox = el('freeKeywords'), noteBox = el('note'),
       statusEl = el('status'), submitBtn = el('submitBtn'), traceLink = el('traceLink'),
+      backBtn = el('backBtn'), revisitBar = el('revisitBar'),
       suggestToggle = el('suggestToggle'), suggestList = el('suggestList'),
       toastEl = el('toast'), annSel = el('annotator');
 
@@ -165,7 +175,8 @@ function toast(msg, ms = 2200) {
 }
 
 function splitTerms(text) {
-  return text.split(/[\n,，、;；]+/).map(s => s.trim()).filter(Boolean);
+  const out = text.split(/[\n,，、;；]+/).map(s => s.trim()).filter(Boolean);
+  return [...new Set(out)];   // 同一词重复输入只算一个，别白白撑满 8 个上限
 }
 
 async function api(path, opts) {
@@ -202,7 +213,13 @@ function renderProgress(p) {
 }
 
 async function refreshProgress() {
-  try { renderProgress(await api('/progress')); } catch (_) {}
+  try {
+    const p = await api('/progress');
+    renderProgress(p);
+    // 计数器以 /progress 为准：回退到已标记录时，/next 里的 done 是旧值
+    const me = (p.annotators || []).find(a => a.annotator === annSel.value);
+    if (me) counter.textContent = `${me.done} / ${me.total}`;
+  } catch (_) {}
 }
 
 function renderSuggestions(list) {
@@ -228,9 +245,16 @@ function renderSuggestions(list) {
   }
 }
 
-function renderRecord(r) {
+function updateBackBtn() {
+  backBtn.disabled = state.busy || state.history.length === 0;
+}
+
+function renderRecord(r, opts = {}) {
   state.record = r;
   state.startedAt = Date.now();
+  state.revisit = !!opts.revisit;
+  state.baseSeconds = opts.baseSeconds || 0;   // 重编辑时把原耗时带上，别把成本算丢
+  revisitBar.hidden = !state.revisit;
   if (!r || r.finished) {
     counter.textContent = `${r ? r.done : 0} / ${r ? r.total : 0}`;
     meta.innerHTML = '';
@@ -239,8 +263,10 @@ function renderRecord(r) {
     descEmpty.hidden = true;
     submitBtn.disabled = true;
     traceLink.hidden = true;
+    revisitBar.hidden = true;
     document.getElementById('recordCard').classList.add('empty');
     setStatus('已完成。换标注人或等下一批。', 'ok');
+    updateBackBtn();
     return;
   }
   document.getElementById('recordCard').classList.remove('empty');
@@ -269,16 +295,31 @@ function renderRecord(r) {
 
   traceLink.hidden = false;
   traceLink.href = '/record/' + encodeURIComponent(r.record_id);
-  kwBox.value = ''; freeBox.value = ''; noteBox.value = '';
+
+  // 回退查看时把已提交的标注填回来，方便改；新记录则清空
+  const p = opts.prefill;
+  kwBox.value = p && Array.isArray(p.keywords) ? p.keywords.join('\n') : '';
+  freeBox.value = p && Array.isArray(p.free_keywords) ? p.free_keywords.join('\n') : '';
+  noteBox.value = p && p.note ? String(p.note) : '';
+
   renderSuggestions(r.suggestions);
-  setStatus('');
+  if (!opts.keepStatus) setStatus('');
   kwBox.focus({ preventScroll: true });   // 取焦点但不把页面滚走，避免看不到正文
+  updateBackBtn();
 }
 
-async function loadNext() {
-  if (state.busy) return;
+async function loadNext(force = false) {
+  // force=true 供 submit 在持有 busy 锁时调用；否则会被自己的锁挡回去，页面不前进
+  if (state.busy && !force) return;
+  // 离开当前记录前先入栈，这样「上一条」能回到刚看过/刚交的那条
+  const cur = state.record;
+  if (cur && cur.record_id && !cur.finished) {
+    state.history.push(cur);
+    if (state.history.length > 50) state.history.shift();
+  }
   state.busy = true;
   submitBtn.disabled = true;
+  updateBackBtn();
   setStatus('载入中…', 'muted');
   try {
     const q = new URLSearchParams({ annotator: annSel.value, suggest: state.suggestOn ? '1' : '0' });
@@ -289,6 +330,36 @@ async function loadNext() {
   } finally {
     state.busy = false;
     submitBtn.disabled = !!(state.record && state.record.finished);
+    updateBackBtn();
+  }
+}
+
+async function goBack() {
+  if (state.busy || !state.history.length) return;
+  const prev = state.history.pop();
+  state.busy = true;
+  submitBtn.disabled = true;
+  updateBackBtn();
+  setStatus('载入上一条…', 'muted');
+  try {
+    const d = await api('/record/' + encodeURIComponent(prev.record_id));
+    const mine = (d.annotations || []).find(a => a.annotator === annSel.value);
+    renderRecord(prev, {
+      prefill: mine ? mine.label : null,
+      revisit: !!mine,
+      keepStatus: true,
+      baseSeconds: mine && mine.seconds ? mine.seconds : 0,
+    });
+    setStatus(mine ? '这条已经标过：改完重新提交会覆盖，note 要写原因'
+                   : '回到一条还没提交的记录', mine ? 'warn' : 'muted');
+    refreshProgress();
+  } catch (e) {
+    state.history.push(prev);
+    setStatus('回退失败：' + e.message, 'bad');
+  } finally {
+    state.busy = false;
+    submitBtn.disabled = !!(state.record && state.record.finished);
+    updateBackBtn();
   }
 }
 
@@ -301,8 +372,14 @@ async function submit() {
     note: noteBox.value.trim(),
   };
   // 客户端只做提示，真正的判定在服务端（T-C4：不合法返回 400 + 原因）
-  if (!label.keywords.length && !label.free_keywords.length) {
-    setStatus('至少填一个词。', 'bad');
+  // 规范第 7 节允许「两类词都为空」：仅标题/描述不可读时，note 写清原因即可
+  const hasWord = label.keywords.length || label.free_keywords.length;
+  if (!hasWord && !label.note) {
+    setStatus('两类词都为空时，note 必须写明原因（例如「仅标题」「描述不可读」）。', 'bad');
+    return;
+  }
+  if (state.revisit && !label.note) {
+    setStatus('重新提交已标记录时，note 要写原因（规范第 3 节：不要悄悄改）。', 'bad');
     return;
   }
   if (state.busy) return;
@@ -317,12 +394,14 @@ async function submit() {
         record_id: state.record.record_id,
         annotator: annSel.value,
         label,
-        seconds: Math.max(1, Math.round((Date.now() - state.startedAt) / 1000)),
+        seconds: Math.max(1, Math.round((Date.now() - state.startedAt) / 1000)) + (state.baseSeconds || 0),
       }),
     });
     setStatus(res.created ? '已保存（新建）' : '已覆盖上一次标注（同一条同一个人只留一行）', 'ok');
     toast(res.created ? '已保存' : '已覆盖保存');
-    await loadNext();
+    state.revisit = false;
+    revisitBar.hidden = true;
+    await loadNext(true);
   } catch (e) {
     const errs = (e.payload && e.payload.errors) || [];
     setStatus('被拒：' + e.message, 'bad');
@@ -336,6 +415,12 @@ async function submit() {
 // ---- 事件 ----
 annSel.addEventListener('change', () => {
   localStorage.setItem('kw.annotator', annSel.value);
+  // 换人就是换队列：当前记录、回退栈、重编辑标记全部作废，
+  // 否则 loadNext 会把上一个人的记录塞进新队列的回退栈
+  state.record = null;
+  state.history = [];
+  state.revisit = false;
+  revisitBar.hidden = true;
   loadNext();
 });
 suggestToggle.addEventListener('change', async () => {
@@ -345,13 +430,15 @@ suggestToggle.addEventListener('change', async () => {
   try {
     const q = new URLSearchParams({ annotator: annSel.value, suggest: state.suggestOn ? '1' : '0' });
     const d = await api('/next?' + q.toString());
-    if (d.record_id !== state.record.record_id) return;   // 队列变了，别覆盖当前卡片
+    // 队列变了（比如正在回看已标记录）就别覆盖当前卡片，同时把提示刷新掉
+    if (d.record_id !== state.record.record_id) { renderSuggestions([]); return; }
     renderSuggestions(d.suggestions || []);
   } catch (_) {
     renderSuggestions([]);
   }
 });
 submitBtn.addEventListener('click', submit);
+backBtn.addEventListener('click', goBack);
 document.addEventListener('keydown', (e) => {
   if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') submit();
 });
