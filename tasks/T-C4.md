@@ -92,7 +92,7 @@ ORDER BY seq;
 
 提交的 `label_json` 必须校验结构（`v` / `keywords` / `free_keywords`）：
 
-- `keywords` 全大写、3–8 个（少于 3 个要求 `note` 非空）
+- `keywords` 全大写、1–8 个（**0 个要求 `note` 非空**；1–2 个不需要解释，见 D14）
 - `free_keywords` ≤ 3
 - 总数 ≤ 10
 - 不合法返回 400 + 具体原因
