@@ -101,7 +101,7 @@
         正在重新编辑一条<b>已提交</b>的记录：提交会覆盖原标注，note 必须写明原因（标注规范第 3 节）。
       </div>
       <label class="field">
-        <span>keywords <em>受控词，全大写，3–8 个，按相关性降序；每行一个</em></span>
+        <span>keywords <em>受控词，全大写，{{ min_keywords }}–{{ max_keywords }} 个，按相关性降序；每行一个</em></span>
         <textarea id="keywords" rows="6" placeholder="SEA ICE&#10;ICE THICKNESS&#10;ARCTIC OCEAN"></textarea>
       </label>
       <label class="field">
@@ -109,7 +109,7 @@
         <textarea id="freeKeywords" rows="2" placeholder="ice algae"></textarea>
       </label>
       <label class="field">
-        <span>note <em>keywords 少于 {{ min_keywords }} 个、或两类词都为空时必填；二次修改也写这里</em></span>
+        <span>note <em>{% if min_keywords > 1 %}keywords 少于 {{ min_keywords }} 个时{% else %}keywords 和 free_keywords 都为空时{% endif %}必填；二次修改也写这里</em></span>
         <input type="text" id="note" placeholder="例如：仅标题 / 描述不可读 / 原标注有误：…">
       </label>
       <div class="actions">
@@ -141,11 +141,11 @@
     <section class="card rules">
       <h2>提交前 30 秒自查</h2>
       <ol>
-        <li>全大写，3–8 个，按相关性降序</li>
+        <li>全大写，{{ min_keywords }}–{{ max_keywords }} 个，按相关性降序</li>
         <li>不标 <code>EARTH SCIENCE</code>，不同时标父子节点</li>
         <li>不标格式词 / 机构名 / 时间段 / 内部标志位</li>
         <li>free_keywords ≤ {{ max_free }}，总数 ≤ {{ max_total }}</li>
-        <li>少于 3 个、或两类词都为空时，note 写明原因</li>
+        <li>{% if min_keywords > 1 %}少于 {{ min_keywords }} 个{% else %}两类词都为空时{% endif %}，note 写明原因</li>
       </ol>
       <div class="hint">提交后不悄悄改；要改就在 note 里留痕（标注规范第 3 节）。</div>
     </section>

@@ -1,6 +1,6 @@
-# 标注规范 v1
+# 标注规范 v1.1
 
-> Owner：A（谢嘉辉）｜冻结：D1
+> Owner：A（谢嘉辉）｜冻结：D1｜修订：12-07（RG3 / decision-log D15）
 > 所有标注者（XJH / WWT / QRF）必须**先读完再标第一条**。
 > 标注过程中的任何争议，若本文件已有裁定规则，直接按规则办，不要私下商量。
 
@@ -92,7 +92,7 @@ GCMD 官方词表全大写。统一大写可以避免 `Sea Ice` / `sea ice` / `S
 |---|---|---|
 | 主题词（研究对象、现象） | ✅ 必标 | `SEA ICE`、`PERMAFROST` |
 | 变量 / 参量 | ✅ 标 | `ICE THICKNESS`、`SEA SURFACE TEMPERATURE` |
-| 地理区域（作为限定） | ✅ 标，但排后面 | `ARCTIC OCEAN`、`ANTARCTICA` |
+| 地理区域（`North Sea`、`Dutch Continental Shelf`） | ❌ **不标** | GCMD Science Keywords 里根本没有地理名（见 §4.2） |
 | 时间段（`2010-2020`） | ❌ 不标 | 用时间检索，不是主题检索 |
 | 数据格式（`NetCDF`、`CSV`、`grid`） | ❌ 不标 | 格式不是主题 |
 | 机构名（`USGS`、`NASA`） | ❌ 不标 | 用来源检索，不是主题检索 |
@@ -102,6 +102,39 @@ GCMD 官方词表全大写。统一大写可以避免 `Sea Ice` / `sea ice` / `S
 > 上表后三行来自实测：现有关键词里 `grid` 出现 400 次、`USGS Science Data Catalog (SDC)`
 > 390 次、`Published_External` 1,126 次 —— 这些正是"误标注"的典型形态，
 > 我们的金标不能重复这个错误。
+
+### 4.1 不限分支：词表里有的都能标（12-07 修订，取消"三分支白名单"）
+
+早前的标注工具提示过「只认 `BIOSPHERE` / `OCEANS` / `BIOLOGICAL CLASSIFICATION`，
+其余扔掉」。**这条已废止，不是本规范的内容。**
+
+理由（三条，缺一条这条规则都站不住）：
+
+1. **它执行不了。** 语料里最常见的两个词——`VEGETATION COVER` 挂在
+   `CLIMATE INDICATORS > LAND SURFACE/AGRICULTURE INDICATORS` 下、
+   `TERRAIN ELEVATION` 挂在 `LAND SURFACE > TOPOGRAPHY` 下——**都在三分支之外**。
+   连提出这条规则的人自己都在违反它。
+2. **它会让 F1 惩罚正确输出。** 系统的映射表 `assets/mapping.csv`（987 行）跨全部分支，
+   包括 `SOLID EARTH`、`ATMOSPHERE`、`TERRESTRIAL HYDROSPHERE`。金标若缩到三分支，
+   系统正确输出 `GRAVITY`、`BOUNDARIES` 反而判错。
+3. **它和覆盖率口径冲突。** `docs/mapping-rules.md` 的 10.3%（词）/ 20.1%（实例）
+   是全词表算的，金标口径一旦不一致，报告里两个数字无法互相解释。
+
+**结论**：只要 `assets/gcmd.json` 里有、且符合 §4 相关性标准，**任何分支都可以标**。
+
+### 4.2 查路径，不要只看名字（错义陷阱）
+
+GCMD 里有大量"名字一样、子树不同"的词。**必须看 `path_str` 再决定。**
+
+| 词 | 看起来像 | 实际挂在 | 判决 |
+|---|---|---|---|
+| `DENSITY` | 生物密度 / 岩石密度 | `OCEANS > SALINITY/DENSITY` | 只有海水密度才标；重力数据应标 `GRAVITY` |
+| `BIOMASS` | 生物量 | `BIOSPHERE > VEGETATION` | 只有植被生物量才标 |
+| `MACROFAUNA` | 底栖动物 | `SOILS` | 只有土壤动物才标 |
+| `FAUNA` | 动物 | `CLIMATE INDICATORS > PALEOCLIMATE INDICATORS` | 只有古气候动物遗存才标 |
+| `ISLANDS` | 岛屿 | `BIOSPHERE > ECOSYSTEMS > TERRESTRIAL ECOSYSTEMS` | 是陆地生态系统类型，不是地理名 |
+
+**看路径的一秒钟，能省掉一次仲裁。** 标了错义的词比不标更糟：它会被映射管线当成正确结果统计进去。
 
 ---
 
@@ -120,6 +153,36 @@ GCMD 是 6 层结构：`Category > Topic > Term > Variable_Level_1 > 2 > 3`。
 
 **明确禁止**：标 `EARTH SCIENCE`。它是根节点，等于没标。
 （实测 STAC 源记录里有大量 `EARTH SCIENCE`，那是采集方的机械用法，不是好标注。）
+
+### 5.1 同概念取最具体一层（12-07 新增，可直接执行）
+
+两人对同一条数据标出父子关系的词时，**一律取子节点**，这是裁定规则，不用讨论：
+
+| 甲 | 乙 | 取 |
+|---|---|---|
+| `VEGETATION` | `VEGETATION COVER` | **`VEGETATION COVER`** |
+| `TOPOGRAPHY` | `TERRAIN ELEVATION` | **`TERRAIN ELEVATION`** |
+| `ECOSYSTEMS` | `SHRUBLAND/SCRUB` | **`SHRUBLAND/SCRUB`** |
+| `CETACEANS` | `TOOTHED WHALES` | **`TOOTHED WHALES`** |
+| `FISH` | `ANCHOVIES/HERRINGS` | **`ANCHOVIES/HERRINGS`** |
+
+**例外**：子节点只是这条数据的次要属性（采样方式、仪器型号、单个站点的物种）时，
+退回父节点。判断依据仍是 §4 的唯一标准——**能不能帮用户按主题找到它**。
+
+这条规则是 12-07 三组 Kappa 实测后加的：XJH–QRF 的 100 条双标里，
+有 6 组是纯粹的"父 vs 子"，两边都不算错，但没有规则就无法收敛。
+
+### 5.2 禁止只标 Topic 级（12-07 新增）
+
+`OCEANS`、`PALEOCLIMATE`、`AGRICULTURE`、`CRYOSPHERE` 这类**根节点下的第一层**
+不许单独作为 `keywords`：
+
+- 它们等价于"这数据跟海洋有关"，用户拿它检索等于没筛；
+- 一个 Topic 词占一个名额，却提供接近零的信息量，直接把精确率拉低。
+
+**只能用 Topic 的两种情况**（必须在 `note` 写明）：
+1. 词表里确实没有更细的对应项；
+2. 记录只有标题、且标题本身只到学科级（如 "Oceanographic data"）。
 
 ### 父子节点不重复
 
@@ -143,6 +206,41 @@ GCMD 是 6 层结构：`Category > Topic > Term > Variable_Level_1 > 2 > 3`。
 
 **自由词数量 ≤ 3**。超过 3 个说明你在用自由词凑数，回头重看受控词表。
 
+### 6.1 四类东西绝对不进自由词（12-07 新增）
+
+| 类型 | 反例 | 为什么不行 |
+|---|---|---|
+| 数据标识符 / 版本号 | `VD_2020_07`、`ssp585.2092`、`emodpace_mrecc` | 是文件名和编号，没人拿它按主题检索；写进去等于给召回判死刑 |
+| 模式 / 情景名 | `SSP5-8.5`、`CMIP6`、`RCP8.5` | 是实验设定，不是研究对象 |
+| 传感器 / 平台型号 | `Sentinel-1 SAR`、`MODIS`、`Landsat 8` | 观测手段；除非标题以它为主题（见 §4） |
+| 纯地名 | `North Sea`、`Dutch Continental Shelf` | 见 §4：词表没有地理名，区域靠 `spatial_bbox` |
+
+这四类词的共同特征：**换成受控词不会丢任何语义**（也就是没通过 §6 的第 3 条准入）。
+
+> 12-07 复核实测：三份标注共 383 条自由词，落在上表的是 2 条（`SSP5-8.5`、`Sentinel-1 SAR`）。
+> 数量少，但两条都进了 gold，而系统永远产不出它们——按 §4 的第 1 条标准直接删掉。
+
+### 6.2 反向错误：受控词被写进自由词（12-07 新增）
+
+比上表更常见、也更隐蔽的一类：**词表里明明有，却因为"它不在我以为的那几个分支里"被扔进了 `free_keywords`。**
+
+实测：383 条自由词里有 **55 条其实一字不差就是受控词**，其中 51 条来自同一个人——
+正是"三分支白名单"的直接后果。看它们的路径就明白了：
+
+| 自由词里写成 | 词表里的词条 | 实际路径 |
+|---|---|---|
+| `soil moisture` | `SOIL MOISTURE` | `CLIMATE INDICATORS > LAND SURFACE/AGRICULTURE INDICATORS` |
+| `dissolved oxygen` | `DISSOLVED OXYGEN` | `TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY` |
+| `glaciation` | `GLACIATION` | `PALEOCLIMATE > LAND RECORDS` |
+
+三个都**不在**三分支之内，所以被"白名单"误杀，只能退到 free。取消白名单后，它们该回到 `keywords`。
+
+**规则**：`free_keywords` 里的每个词都要先查一遍词表；查得到就**必须**大写移进 `keywords`。
+`free_keywords` 只放"查不到、但确实是行话"的词，不是"不确定放哪"的暂存区。
+
+> 这条错误的代价很具体：受控词放进 free 后，它不计入"受控词命中率"（`mapped=1`），
+> 却照样进 gold 的分母——等于让指标无谓变差。
+
 ---
 
 ## 7. 预先裁定规则（减少仲裁量）
@@ -157,6 +255,9 @@ GCMD 是 6 层结构：`Category > Topic > Term > Variable_Level_1 > 2 > 3`。
 | 描述被截断（末尾断句） | 正常标注，`note` 写"描述截断" |
 | 数据集跨多个学科 | 最多标 2 个学科的核心词，不要平铺 5 个学科 |
 | 中英文混排 | 一律用英文标（GCMD 是英文） |
+| **描述里有整段文献引用**（作者名 + `(年份)` + `pp.` / `rapportage` / `et al.`） | **整段跳过**，只按引用块之外的正文标 |
+| **描述是仪器/方法的通用说明**（重力、磁法、测震等重复模板） | 按标题里的**测量类型**标（如 `GRAVITY`、`MAGNETIC FIELD`），不要按"density of rocks"去标 `DENSITY` |
+| **非科研数据集**（市政路灯清单、城市规划图则、机构年度计划、融资介绍） | `keywords` 与 `free_keywords` 均留空，`note` 写"非科研数据集（类别）" |
 
 ---
 
@@ -165,8 +266,11 @@ GCMD 是 6 层结构：`Category > Topic > Term > Variable_Level_1 > 2 > 3`。
 - [ ] `keywords` 全部大写，1–8 个
 - [ ] 没有标 `EARTH SCIENCE`
 - [ ] 没有同时标父子节点
-- [ ] 没有格式词 / 机构名 / 时间段 / 内部标志位
-- [ ] `free_keywords` ≤ 3，且每条都符合三条件
+- [ ] 没有只标 Topic 级（`OCEANS`、`PALEOCLIMATE`、`AGRICULTURE` 这类，除非 §5.2 的两种例外）
+- [ ] 每个词的 `path_str` 都看过，没有"名字对、子树错"（`DENSITY`、`BIOMASS`、`FAUNA`、`ISLANDS`）
+- [ ] 没有格式词 / 机构名 / 地名 / 时间段 / 内部标志位
+- [ ] `free_keywords` ≤ 3，且每条都查过词表（查得到就必须进 `keywords`）
+- [ ] `free_keywords` 里没有标识符、模式名、传感器型号、纯地名
 - [ ] 按相关性降序（第一个词是最能代表这条数据的）
 - [ ] 若 0 个词，`note` 里写了原因
 
@@ -181,3 +285,31 @@ GCMD 是 6 层结构：`Category > Topic > Term > Variable_Level_1 > 2 > 3`。
 | < 0.60 | 停标，三人开一次 30 分钟对齐会，逐条过 10 个分歧样本，修订规范后重标 |
 
 **修订规范时同步更新本文件，并在文件末尾加修订记录。**
+
+### 12-07 实测（触发本次修订）
+
+三份标注进 main 后实测（判定域 = 全词表 2,777 个词名，每条记录 × 每个词二元判定）：
+
+| 组 | 交集 | Kappa | 一边标空 | 仅双方都有词时 |
+|---|---|---|---|---|
+| XJH–WWT | 100 | **0.434** | 42 条 | 0.645 |
+| XJH–QRF | 100 | **0.405** | 6 条 | 0.414 |
+| WWT–QRF | 100 | **0.280** | 53 条 | 0.420 |
+
+中位 0.405 / 最小 0.280 → 落 `< 0.60`，按上表处置：**停标 → 对齐会 → 修订本规范 → 只重标分歧部分**。
+处置结果：取消三分支白名单（§4.1）、新增粒度裁定（§5.1/§5.2）、新增 free 禁令与反向错误（§6.1/§6.2）、
+补两条预先裁定（§7）。重标范围按 `给B-待办清单.csv`（100 项 / 71 条记录）、
+`给C-待办清单.csv`（21 项 / 20 条记录）、`A-自己待改.csv`（10 项）执行，**不重标全量**。
+
+> **判定域必须是全词表，不能是"两人词的并集"。** 只在并集上算会得到
+> −0.245 / −0.585 / −0.326 这种负数——分母里没有"两人都不标"的格子，
+> 边际分布被彻底扭曲。这个数是错的，不许写进报告。
+
+---
+
+## 10. 修订记录
+
+| 版本 | 日期 | 改了什么 | 触发原因 |
+|---|---|---|---|
+| v1 | D1（12-03） | 首版冻结：1–8 个词、三态自由词、粒度与禁令 | 契约冻结 |
+| v1.1 | 12-07 | ① `keywords` 下限 3→1（D14）；② **取消"三分支白名单"**，改为全词表（§4.1）；③ 地理名一律不标（§4，实测词表无地理名）；④ 新增"查路径不要只看名字"错义陷阱表（§4.2）；⑤ 新增粒度裁定"同概念取最具体一层"与"禁止只标 Topic 级"（§5.1/§5.2）；⑥ **自由词四类禁令 + 受控词误入 free 的反向错误**（§6.1/§6.2）；⑦ 新增三条预先裁定（文献引用块 / 仪器通用说明 / 非科研数据集）；⑧ §8 自查表补 4 条 | 三组 Kappa 0.434 / 0.405 / 0.280，落 §9 的 `<0.60` 分支（RG3 / decision-log D15） |
