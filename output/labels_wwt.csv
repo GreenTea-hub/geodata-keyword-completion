@@ -45,7 +45,7 @@ dataone_10f1f0f16ee5,"{""v"": 1, ""keywords"": [""VEGETATION"", ""AIR TEMPERATUR
 dataone_2def4818d8df,"{""v"": 1, ""keywords"": [""CLIMATE ADAPTATION"", ""SOCIOECONOMICS""], ""free_keywords"": [], ""note"": ""口径修订后补标：原 0 词（三分支）""}",95,2026-12-07T15:50:01
 dataone_20274d7f3d3f,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""标题为纯标识符 ess-dive-691f7b51aa79ec8-20260810T225923644，描述为空，无主题信息""}",20,2026-12-04T16:53:12
 dataone_08f4aa808889,"{""v"": 1, ""keywords"": [""NITRATE"", ""CLOUD AMOUNT"", ""CLOUD FREQUENCY""], ""free_keywords"": [], ""note"": ""原 free cloud amount，移入 keywords；原 free cloud frequency，移入 keywords""}",70,2026-12-07T15:50:01
-dataone_22d745c0a5fb,"{""v"": 1, ""keywords"": [""PERMAFROST""], ""free_keywords"": [""geocryology""], ""note"": ""原 free permafrost/frozen ground 移入 keywords；PERMAFROST 是 FROZEN GROUND 子节点，按 §5.1 只留子""}",100,2026-12-07T15:50:01
+dataone_22d745c0a5fb,"{""v"": 1, ""keywords"": [""PERMAFROST"", ""FROZEN GROUND""], ""free_keywords"": [""geocryology""], ""note"": ""按 A 裁决（16:08）：FROZEN GROUND 与 PERMAFROST 在 CRYOSPHERE 路径下非父子（PERMAFROST 另挂 TERRESTRIAL HYDROSPHERE>SNOW/ICE），可并列；frozen ground 按清单搬入，撤销上一版只留 PERMAFROST 的处理""}",100,2026-12-07T16:09:45
 dataone_054bcabba86f,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE"", ""CONDUCTIVITY"", ""FJORDS"", ""GLACIER MELT""], ""free_keywords"": [""tidewater glacier""], ""note"": ""原 free glacier melt，移入 keywords""}",105,2026-12-07T15:50:01
 dataone_2bada6c45999,"{""v"": 1, ""keywords"": [""ICE SHEETS""], ""free_keywords"": [], ""note"": ""口径修订后补标：原 0 词（三分支）""}",85,2026-12-07T15:50:01
 dataone_1d763864e8d6,"{""v"": 1, ""keywords"": [""SNOW DEPTH"", ""SNOW DENSITY"", ""SNOW WATER EQUIVALENT""], ""free_keywords"": [], ""note"": ""原 free snow depth，移入 keywords；原 free snow density，移入 keywords；原 free snow water equivalent，移入 keywords""}",85,2026-12-07T15:50:01
@@ -192,7 +192,7 @@ gbif_044d440dc4dd,"{""v"": 1, ""keywords"": [""PLANTS"", ""SAVANNAS""], ""free_k
 gbif_1066a742fdc2,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA"", ""AMPLICON SEQUENCING""], ""free_keywords"": [""geothermal sediment""], ""note"": ""受控词不足 3 个；ISLANDS 命中的是采样地名，未采用""}",55,2026-12-04T17:08:06
 pangaea_066629d7460a,"{""v"": 1, ""keywords"": [""PLANKTON"", ""COASTAL"", ""NUTRIENTS""], ""free_keywords"": [], ""note"": ""仅标题：描述为空""}",40,2026-12-04T17:08:06
 pangaea_188e551c96e0,"{""v"": 1, ""keywords"": [""OXYGEN""], ""free_keywords"": [""jellyfish"", ""multiple stressors""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:08:06
-pangaea_0ef8af52c86a,"{""v"": 1, ""keywords"": [""VEGETATION"", ""MACROFOSSILS""], ""free_keywords"": [""megaflora""], ""note"": ""原 free paleoclimate，改为 MACROFOSSILS（PALEOCLIMATE 是 Topic 级，§5.2 不用）""}",55,2026-12-07T15:50:04
+pangaea_0ef8af52c86a,"{""v"": 1, ""keywords"": [""VEGETATION"", ""PALEOVEGETATION""], ""free_keywords"": [""megaflora""], ""note"": ""按 A 裁决（16:08）：MACROFOSSILS 属 PALEOCLIMATE>OCEAN/LAKE RECORDS，与塞尔维亚陆相大植物群不符；改用 PALEOVEGETATION（PALEOCLIMATE>LAND RECORDS）""}",55,2026-12-07T16:09:45
 pangaea_0cf5b697071b,"{""v"": 1, ""keywords"": [""DECAPODS""], ""free_keywords"": [""haemolymph"", ""thermal tolerance""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:08:06
 pangaea_122ac66e5a88,"{""v"": 1, ""keywords"": [""ISOTOPES""], ""free_keywords"": [], ""note"": ""口径修订后补标：原 0 词（三分支）；冰芯同位素记录""}",35,2026-12-07T15:50:04
 pangaea_2fa675077fa2,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""sulfur isotope"", ""ocean basement""], ""note"": ""仅标题：描述为空；只有 OCEANS 大类命中（Topic 级不可用）""}",35,2026-12-04T17:08:06
