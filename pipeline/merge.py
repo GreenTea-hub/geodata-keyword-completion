@@ -54,10 +54,12 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import sqlite3
 import sys
 from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
 
 from common import ROOT, new_run_id, norm_text
@@ -181,7 +183,8 @@ def load_mapping(conn: sqlite3.Connection, csv_path: Path) -> tuple[dict[str, tu
 # --------------------------------------------------------------------------- #
 # 入库
 # --------------------------------------------------------------------------- #
-def write_db(db: Path, merged: list[dict], mapping: dict, run_id: str) -> dict:
+def write_db(db: Path, merged: list[dict], mapping: dict, run_id: str,
+             run_note: str | None = None) -> dict:
     conn = sqlite3.connect(str(db))
     conn.execute("PRAGMA foreign_keys = ON")
     stats = {"deleted": 0, "inserted": 0, "mapped": 0}
@@ -210,9 +213,42 @@ def write_db(db: Path, merged: list[dict], mapping: dict, run_id: str) -> dict:
                 " (record_id, keyword_raw, keyword_gcmd, mapped, best_score, methods, run_id)"
                 " VALUES (?,?,?,?,?,?,?)", payload)
             stats["inserted"] = len(payload)
+
+        # 把本次 run 的"口径指纹"落到 runs.note：
+        # 映射表换了 / 排序换了 / 分层策略换了，都能在这里看出来，
+        # 不用去翻 PR 描述才知道 mapped_rate 为什么变。
+        if run_note:
+            try:
+                conn.execute(
+                    "INSERT OR IGNORE INTO runs (run_id, script, started_at, note)"
+                    " VALUES (?,?,?,?)",
+                    (run_id, "merge", datetime.now().isoformat(timespec="seconds"), run_note))
+                conn.execute("UPDATE runs SET note = ?,"
+                             " finished_at = coalesce(finished_at, ?) WHERE run_id = ?",
+                             (run_note, datetime.now().isoformat(timespec="seconds"), run_id))
+                conn.commit()
+            except sqlite3.Error as e:
+                # 记不到 note 不该让主流程失败（老快照可能没有 runs 表）
+                print(f"  [warn] runs.note 写入失败：{e}", file=sys.stderr)
     finally:
         conn.close()
     return stats
+
+
+def mapping_fingerprint(mapping: dict[str, tuple[str, str, str]]) -> str:
+    """映射表的指纹：对 (归一词, 受控词) 排序后取 sha256 前 12 位。
+
+    为什么要有它：映射表更新会让 mapped / mapped_rate 凭空上涨，
+    而产出表里没有任何字段能说明"这次用的是哪版映射表"。
+    把指纹写进 runs.note，任何人回看一次 run 都能判断数字能不能直接对比。
+    """
+    h = hashlib.sha256()
+    for k in sorted(mapping):
+        h.update(k.encode("utf-8"))
+        h.update(b"\x00")
+        h.update(str(mapping[k][0]).encode("utf-8"))
+        h.update(b"\x01")
+    return h.hexdigest()[:12]
 
 
 def load_title_only_ids(conn: sqlite3.Connection) -> set[str]:
@@ -278,7 +314,15 @@ def run(args: argparse.Namespace) -> int:
 
     merged = merge_rows(rows, args.topn, sort_mode=args.sort)
 
-    stats = write_db(db, merged, mapping, run_id)
+    # 口径指纹：mapping 换了会直接改变 mapped_rate，必须能被回看
+    mp_fp = mapping_fingerprint(mapping)
+    # "mapping 表（N 条）"= 来自库表；"mapping.csv（…回落）"= 来自 CSV
+    mp_name = "mapping_table" if mapping_src.startswith("mapping 表") \
+        else Path(args.mapping_csv).name
+    note = (f"mapping={mp_name} keys={len(mapping)} fp={mp_fp}"
+            f"; sort={args.sort}; title_only={args.title_only_policy}"
+            f"; inputs=" + ",".join(f"{k}:{v}" for k, v in sorted(per_file.items())))
+    stats = write_db(db, merged, mapping, run_id, run_note=note)
 
     records = {m["record_id"] for m in merged}
     per_rec = defaultdict(int)
@@ -302,6 +346,7 @@ def run(args: argparse.Namespace) -> int:
             print(f"  仅标题层策略={args.title_only_policy}：丢弃该层非 M1 候选 "
                   f"{dropped_stratum['rows']} 行（涉及 {len(dropped_stratum['records'])} 条记录）")
         print(f"  入库前清掉同记录旧行 {stats['deleted']} 行（schema 唯一键不含 run_id，见表说明）")
+        print(f"  映射表 {mapping_src}｜按键 {len(mapping)} 个｜指纹 {mp_fp}")
         print(f"  run_id = {run_id}")
     return 0
 

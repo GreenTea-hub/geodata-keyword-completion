@@ -1,0 +1,201 @@
+record_id,label_json,seconds,ts
+csw_8203b2134d23,"{""v"": 1, ""keywords"": [""BENTHIC"", ""BIOMASS"", ""COPEPODS"", ""DENSITY""], ""free_keywords"": [], ""note"": """"}",242,2026-12-04T16:17:23
+csw_03d88bdc0a5a,"{""v"": 1, ""keywords"": [""NORMALIZED DIFFERENCE VEGETATION INDEX (NDVI)""], ""free_keywords"": [""groundwater recharge"", ""soil""], ""note"": ""三分支口径：地下水、土壤相关受控词不在 BIOSPHERE/OCEANS/BIOLOGICAL CLASSIFICATION 内，改列自由词""}",100,2026-12-04T16:49:15
+csw_2d09b113c394,"{""v"": 1, ""keywords"": [""BENTHIC"", ""BIOMASS"", ""MUSSELS"", ""PARTICLE SIZE""], ""free_keywords"": [""sediment""], ""note"": ""三分支口径：SEDIMENTS 在 LAND SURFACE 分支，改列自由词""}",100,2026-12-04T16:49:15
+csw_11d4c2b5963d,"{""v"": 1, ""keywords"": [""FISHERIES"", ""ANCHOVIES/HERRINGS""], ""free_keywords"": [""fish trade""], ""note"": ""三分支口径：社会经济维度无对应受控词，改列自由词；受控词不足 3 个""}",85,2026-12-04T16:49:15
+csw_158a0bc93acb,"{""v"": 1, ""keywords"": [""SEA LEVEL RISE"", ""STORM SURGE"", ""COASTAL""], ""free_keywords"": [""human settlements"", ""infrastructure""], ""note"": ""三分支口径：居民点与基础设施在 HUMAN DIMENSIONS 分支，改列自由词""}",85,2026-12-04T16:49:15
+csw_09445da4259a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""glaciation"", ""upwelling"", ""coal""], ""note"": ""三分支口径：古气候/固体地球分支无可用受控词，只能填自由词""}",100,2026-12-04T16:49:15
+csw_1edadfb28b3a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""gravity survey"", ""gravity anomaly""], ""note"": ""三分支口径：重力属 SOLID EARTH 分支，无可用受控词，改列自由词""}",60,2026-12-04T16:49:15
+csw_178633f4ecf2,"{""v"": 1, ""keywords"": [""ICE DEPTH/THICKNESS""], ""free_keywords"": [""ice sheet"", ""glacier measurement""], ""note"": ""仅标题""}",60,2026-12-04T16:49:15
+csw_0d66a4e477f4,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE"", ""SALINITY"", ""HYDROGRAPHY""], ""free_keywords"": [""dissolved oxygen""], ""note"": ""三分支口径：DISSOLVED OXYGEN 在 TERRESTRIAL HYDROSPHERE 分支，改列自由词""}",85,2026-12-04T16:49:15
+csw_349c85f1e98e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""administrative boundary""], ""note"": ""法规界定的区域边界；三分支口径内无受控词，改列自由词""}",55,2026-12-04T16:49:15
+csw_57d80031ae77,"{""v"": 1, ""keywords"": [""WIND SPEED""], ""free_keywords"": [""severe storm"", ""tropical cyclone"", ""wind risk""], ""note"": ""三分支口径：风暴与气旋在 HUMAN DIMENSIONS/ATMOSPHERE 分支，改列自由词；受控词不足 3 个""}",85,2026-12-04T16:49:15
+csw_37bd97593d28,"{""v"": 1, ""keywords"": [""AQUACULTURE"", ""FISH""], ""free_keywords"": [], ""note"": ""EMODnet 人类活动专题的淡水养殖场点位数据，词表只能支撑 AQUACULTURE / FISH 两个""}",75,2026-12-04T16:36:55
+csw_15b945da4a07,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""标题为纯编号 VD_2020_07，描述为空，无任何主题信息可判""}",20,2026-12-04T16:36:55
+csw_15aa4a3dde41,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""标题为内部代码 emodpace_mrecc，描述为空，无任何主题信息可判""}",20,2026-12-04T16:36:55
+csw_0a853dda3b5b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""volcano"", ""geochemistry"", ""major element""], ""note"": ""仅标题""}",60,2026-12-04T16:49:15
+csw_3c1839ac798e,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE"", ""SALINITY"", ""CONDUCTIVITY"", ""HYDROGRAPHY""], ""free_keywords"": [], ""note"": """"}",70,2026-12-04T16:36:55
+csw_fc7aaad2873a,"{""v"": 1, ""keywords"": [""OCEAN CURRENTS"", ""WATER TEMPERATURE"", ""SALINITY"", ""WATER PRESSURE""], ""free_keywords"": [], ""note"": """"}",100,2026-12-04T16:36:56
+csw_17343a71bfa8,"{""v"": 1, ""keywords"": [""SEA LEVEL"", ""TIDES""], ""free_keywords"": [], ""note"": ""单站验潮海平面观测，词表在该主题下只能支撑 SEA LEVEL / TIDES 两个""}",55,2026-12-04T16:36:56
+csw_15b8edc358ab,"{""v"": 1, ""keywords"": [""BATHYMETRY"", ""BACKSCATTER"", ""SEAFLOOR TOPOGRAPHY""], ""free_keywords"": [], ""note"": """"}",80,2026-12-04T16:36:56
+csw_ac0db4a1859c,"{""v"": 1, ""keywords"": [""ISOTOPES""], ""free_keywords"": [""strontium isotope"", ""regolith"", ""sediment""], ""note"": ""三分支口径：地球化学与沉积物在 SOLID EARTH/LAND SURFACE 分支，改列自由词；受控词不足 3 个""}",85,2026-12-04T16:49:15
+csw_b68d51566c32,"{""v"": 1, ""keywords"": [""HYDROCARBONS""], ""free_keywords"": [""petroleum"", ""source rock""], ""note"": ""三分支口径：油气与地球化学在 SOLID EARTH 分支，改列自由词；受控词不足 3 个""}",85,2026-12-04T16:49:15
+csw_08a6593925e3,"{""v"": 1, ""keywords"": [""STRATIGRAPHIC SEQUENCE""], ""free_keywords"": [""nannofossil"", ""biostratigraphy"", ""carbonate""], ""note"": ""三分支口径：微体化石与沉积物在 PALEOCLIMATE/LAND SURFACE 分支，改列自由词；受控词不足 3 个""}",90,2026-12-04T16:49:15
+csw_063d1435b4ca,"{""v"": 1, ""keywords"": [""HYDROGRAPHY"", ""VEGETATION""], ""free_keywords"": [""contour"", ""topographic map""], ""note"": ""地形图制图产品；三分支口径内只有水系与植被两个受控词，高程改列自由词""}",75,2026-12-04T16:49:16
+csw_adf61e45b295,"{""v"": 1, ""keywords"": [""OCEAN CURRENTS""], ""free_keywords"": [], ""note"": ""描述仅一句 HFR data as recorded in Manfredonia；HFR 指高频地波雷达海流观测，只够支撑 1 个词""}",50,2026-12-04T16:38:51
+csw_0afae8e33195,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""gravity survey"", ""gravity anomaly""], ""note"": ""三分支口径：重力属 SOLID EARTH 分支，无可用受控词，改列自由词""}",60,2026-12-04T16:49:16
+csw_0c0f971f47d2,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""aquifer"", ""groundwater recharge"", ""water balance""], ""note"": ""三分支口径：含水层在 TERRESTRIAL HYDROSPHERE 分支，无可用受控词，改列自由词""}",85,2026-12-04T16:49:16
+csw_d30252d0207e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""uranium"", ""radiometric""], ""note"": ""三分支口径：放射性元素在 SOLID EARTH 分支，无可用受控词，改列自由词""}",70,2026-12-04T16:49:16
+csw_bc6a1b1d50f5,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""lead isotope"", ""regolith"", ""soil""], ""note"": ""三分支口径：同位素与土壤在 SOLID EARTH/LAND SURFACE 分支，无可用受控词，改列自由词""}",85,2026-12-04T16:49:16
+csw_a6a17ddb9cb5,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""terrestrial dose rate"", ""potassium"", ""thorium""], ""note"": ""三分支口径：放射性元素在 SOLID EARTH 分支，无可用受控词，改列自由词""}",75,2026-12-04T16:49:16
+csw_05a0c4733042,"{""v"": 1, ""keywords"": [""SALINITY""], ""free_keywords"": [""groundwater"", ""airborne electromagnetic""], ""note"": ""三分支口径：地下水在 TERRESTRIAL HYDROSPHERE 分支，改列自由词；受控词不足 3 个""}",80,2026-12-04T16:49:16
+csw_2a93fa633780,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""airborne electromagnetic"", ""mineral exploration""], ""note"": ""三分支口径：矿产与航电属 SOLID EARTH 分支，无可用受控词，改列自由词""}",80,2026-12-04T16:50:07
+csw_bfaa9486d13b,"{""v"": 1, ""keywords"": [""TRACE METALS"", ""NUTRIENTS"", ""LAGOONS"", ""COASTAL""], ""free_keywords"": [""microplastic"", ""contaminant""], ""note"": """"}",110,2026-12-04T16:50:07
+csw_1b2344d8642e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""elevation"", ""digital elevation model""], ""note"": ""三分支口径：高程属 LAND SURFACE 分支，无可用受控词，改列自由词""}",65,2026-12-04T16:50:07
+csw_207ea27518b7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""basalt"", ""palaeovalley""], ""note"": ""三分支口径：玄武岩基底面属 SOLID EARTH/LAND SURFACE 分支，无可用受控词，改列自由词""}",85,2026-12-04T16:50:07
+csw_220b5bfa9912,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater"", ""remote community""], ""note"": ""三分支口径：地下水属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词，改列自由词""}",70,2026-12-04T16:50:07
+dataone_08ae3ae689e3,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空，标题只说明是潜水记录文档，无主题信息""}",40,2026-12-04T16:50:07
+dataone_1eec5351442e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空，标题只说明是潜水记录文档，无主题信息""}",40,2026-12-04T16:50:07
+dataone_001c2b36786d,"{""v"": 1, ""keywords"": [""PLANTS"", ""VEGETATION SPECIES""], ""free_keywords"": [""vascular plant""], ""note"": ""三分支口径：VEGETATION 是 VEGETATION SPECIES 的父节点，按只留子节点处理；受控词不足 3 个""}",60,2026-12-04T16:50:08
+dataone_008c4e3782ad,"{""v"": 1, ""keywords"": [""DOMINANT SPECIES"", ""ROADSIDE""], ""free_keywords"": [""vegetation condition"", ""remnant native vegetation""], ""note"": ""三分支口径：VEGETATION 是 DOMINANT SPECIES 的父节点，只留子节点；受控词不足 3 个""}",85,2026-12-04T16:50:08
+dataone_16407f790eed,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""borehole temperature"", ""ocean drilling""], ""note"": ""仅标题：描述为空；三分支口径内无可用受控词""}",55,2026-12-04T16:50:08
+dataone_141481df9dca,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""carbon""], ""note"": ""仅标题：描述为空，标题只有 carbon 与项目代号""}",40,2026-12-04T16:53:11
+dataone_0706d7ea8426,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""precipitation rate"", ""solid precipitation"", ""x-band radar""], ""note"": ""三分支口径：降水与雷达属 ATMOSPHERE/SPECTRAL ENGINEERING 分支，无可用受控词，改列自由词""}",85,2026-12-04T16:53:11
+dataone_10f1f0f16ee5,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""air temperature"", ""precipitation"", ""cloudiness""], ""note"": ""三分支口径：气温/降水/云量属 ATMOSPHERE 分支，改列自由词；受控词不足 3 个""}",75,2026-12-04T16:53:11
+dataone_2def4818d8df,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""climate risk"", ""agricultural production"", ""adaptive capacity""], ""note"": ""三分支口径：气候风险与农业属 ATMOSPHERE/AGRICULTURE 分支，无可用受控词；FISH 只出现在部门名里，未采用""}",95,2026-12-04T16:53:11
+dataone_20274d7f3d3f,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""标题为纯标识符 ess-dive-691f7b51aa79ec8-20260810T225923644，描述为空，无主题信息""}",20,2026-12-04T16:53:12
+dataone_08f4aa808889,"{""v"": 1, ""keywords"": [""NITRATE""], ""free_keywords"": [""cloud amount"", ""cloud frequency""], ""note"": ""三分支口径：云量属 ATMOSPHERE 分支，改列自由词；受控词不足 3 个""}",70,2026-12-04T16:53:12
+dataone_22d745c0a5fb,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""permafrost"", ""frozen ground"", ""geocryology""], ""note"": ""三分支口径：冻土与多年冻土属 CRYOSPHERE 分支，无可用受控词，改列自由词""}",100,2026-12-04T16:53:12
+dataone_054bcabba86f,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE"", ""CONDUCTIVITY"", ""FJORDS""], ""free_keywords"": [""tidewater glacier"", ""glacier melt""], ""note"": ""三分支口径：SALINITY 在 CLIMATE INDICATORS 分支，改用 OCEANS 分支的 CONDUCTIVITY；冰川属 CRYOSPHERE，改列自由词""}",105,2026-12-04T16:53:12
+dataone_2bada6c45999,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""ice mask"", ""greenland ice sheet""], ""note"": ""三分支口径：冰盖属 CRYOSPHERE 分支，无可用受控词，改列自由词""}",85,2026-12-04T16:53:12
+dataone_1d763864e8d6,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""snow depth"", ""snow density"", ""snow water equivalent""], ""note"": ""三分支口径：积雪变量属 CRYOSPHERE/ATMOSPHERE 分支，无可用受控词；DENSITY 词条指海水密度，同名不同义，未采用""}",85,2026-12-04T16:53:12
+dataone_dbf5cdcf0ffd,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；体育场馆的城市地理，不是地学科研数据集""}",45,2026-12-04T16:55:11
+dataone_01105ea2a9a1,"{""v"": 1, ""keywords"": [""GENOMICS""], ""free_keywords"": [""tick-borne pathogen"", ""zoonotic disease""], ""note"": ""受控词不足 3 个；描述为空，仅标题可支撑""}",70,2026-12-04T16:55:11
+dataone_2d4fc39f0df6,"{""v"": 1, ""keywords"": [""PASTURE"", ""URBAN LANDS""], ""free_keywords"": [""anthropogenic biome"", ""land use"", ""land cover""], ""note"": ""受控词不足 3 个；ANTHROPOGENIC/HUMAN INFLUENCED ECOSYSTEMS 是二者的父节点，按只留子处理""}",105,2026-12-04T16:55:11
+dataone_52327f9d18c9,"{""v"": 1, ""keywords"": [""FORESTS""], ""free_keywords"": [""land use"", ""agricultural statistics""], ""note"": ""三分支口径：农业与人口统计属 AGRICULTURE/HUMAN DIMENSIONS 分支；受控词不足 3 个""}",70,2026-12-04T16:55:11
+dataone_107db3dfbc46,"{""v"": 1, ""keywords"": [""CETACEANS""], ""free_keywords"": [""bottlenose whale""], ""note"": ""仅标题：描述为空""}",45,2026-12-04T16:55:11
+dataone_23619c28ae8c,"{""v"": 1, ""keywords"": [""CETACEANS""], ""free_keywords"": [""Dall's porpoise""], ""note"": ""仅标题：描述为空""}",45,2026-12-04T16:55:11
+dataone_079a2e9bb29e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil moisture"", ""soil depth""], ""note"": ""三分支口径：土壤湿度/深度属 CLIMATE INDICATORS/AGRICULTURE 分支，无可用受控词""}",75,2026-12-04T16:55:11
+dataone_12e438e67644,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""soil moisture"", ""snow bed""], ""note"": ""三分支口径：土壤湿度属 CLIMATE INDICATORS 分支，改列自由词；受控词不足 3 个""}",75,2026-12-04T16:55:11
+dataone_b67bb38fd744,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""sediment mobilization"", ""wildfire""], ""note"": ""仅标题：描述为空；沉积物与野火属 LAND SURFACE/HUMAN DIMENSIONS 分支""}",50,2026-12-04T16:55:11
+dataone_e8143f0465f2,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""sediment description"", ""grab sample""], ""note"": ""仅标题：描述为空；沉积物属 LAND SURFACE 分支，无可用受控词""}",55,2026-12-04T16:55:12
+dataone_1fcb07180aa1,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""paleotemperature"", ""ice core"", ""permafrost""], ""note"": ""三分支口径：古温度与冰芯属 PALEOCLIMATE/CRYOSPHERE 分支，无可用受控词""}",80,2026-12-04T16:57:30
+dataone_d266c95c30c7,"{""v"": 1, ""keywords"": [""FORAMINIFERS"", ""BENTHIC"", ""WATER MASSES"", ""ALKALINITY"", ""NUTRIENTS""], ""free_keywords"": [], ""note"": """"}",110,2026-12-04T16:57:30
+dataone_0c65a5aed8b7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；六世纪拉丁文本标注语料，不是地学数据集""}",35,2026-12-04T16:57:30
+dataone_2318ecddacf0,"{""v"": 1, ""keywords"": [""BACKSCATTER""], ""free_keywords"": [""multibeam"", ""seafloor mapping""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",50,2026-12-04T16:57:30
+dataone_166441859930,"{""v"": 1, ""keywords"": [""BACKSCATTER"", ""BATHYMETRY""], ""free_keywords"": [""sidescan sonar"", ""swath bathymetry""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",50,2026-12-04T16:57:30
+dataone_347677cadf0a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""land cover"", ""landsat imagery"", ""soil moisture""], ""note"": ""三分支口径：土壤湿度属 CLIMATE INDICATORS 分支，无可用受控词""}",65,2026-12-04T16:57:30
+dataone_1af19195eb5a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil moisture"", ""soil temperature"", ""dielectric constant""], ""note"": ""三分支口径：土壤温湿属 CLIMATE INDICATORS/AGRICULTURE 分支，无可用受控词""}",70,2026-12-04T16:57:30
+dataone_909ae13a0a0f,"{""v"": 1, ""keywords"": [""VEGETATION COVER""], ""free_keywords"": [""ground cover"", ""point intercept""], ""note"": ""受控词不足 3 个；VEGETATION 是 VEGETATION COVER 的父节点，按只留子处理""}",75,2026-12-04T16:57:31
+dataone_17d370ee299d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""land cover"", ""reserve boundary""], ""note"": ""历史地图扫描件；土壤与土地覆盖属 AGRICULTURE/LAND SURFACE 分支，无可用受控词""}",65,2026-12-04T16:57:31
+dataone_232bf38c0de1,"{""v"": 1, ""keywords"": [""FORESTS""], ""free_keywords"": [""urban forest"", ""tree health""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",45,2026-12-04T16:57:31
+dataone_2d4419004a7a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；有机化学合成数据，不是地学数据集""}",35,2026-12-04T16:57:31
+dataone_1b501325dbf8,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""carbon abatement"", ""climate economy model""], ""note"": ""气候经济学建模数据；CARBON 词条指土壤碳，同名不同义，未采用""}",70,2026-12-04T16:57:31
+dataone_11f334c3085e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil moisture"", ""soil temperature""], ""note"": ""三分支口径：土壤温湿属 CLIMATE INDICATORS 分支，无可用受控词""}",60,2026-12-04T16:57:31
+dataone_237f080d25b7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""river catchment""], ""note"": ""仅标题：描述为空；流域属 LAND SURFACE 分支，无可用受控词""}",40,2026-12-04T16:57:31
+dataone_0bcadaeeedd8,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""soil temperature"", ""soil heat flux"", ""soil moisture""], ""note"": ""三分支口径：土壤温湿与热通量属 CLIMATE INDICATORS/ATMOSPHERE 分支，改列自由词；受控词不足 3 个""}",80,2026-12-04T16:57:31
+dataone_02ec2a02b1dc,"{""v"": 1, ""keywords"": [""ECOSYSTEMS""], ""free_keywords"": [""stream chemistry"", ""biogeochemistry"", ""lake""], ""note"": ""三分支口径：河流属 LAND SURFACE 分支，改列自由词；受控词不足 3 个""}",75,2026-12-04T16:57:31
+dcat_128f59891b13,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""vegetation analysis""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T16:57:31
+dcat_0fbd1f83950f,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""species record"", ""sediment survey""], ""note"": ""三分支口径：沉积物属 LAND SURFACE 分支，无可用受控词""}",60,2026-12-04T16:57:31
+dcat_19e67615ec86,"{""v"": 1, ""keywords"": [""FORESTS"", ""PARK""], ""free_keywords"": [""nature conservation"", ""regional park""], ""note"": ""受控词不足 3 个；URBAN LANDS 是 PARK 的父节点，按只留子处理""}",80,2026-12-04T16:57:31
+dcat_2729f8de6dd2,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""mountain tourism"", ""climate adaptation""], ""note"": ""仅标题：描述为空；旅游属 HUMAN DIMENSIONS 分支，无可用受控词""}",45,2026-12-04T16:57:31
+dcat_1e5ca617ea99,"{""v"": 1, ""keywords"": [""FORESTS""], ""free_keywords"": [""bark beetle"", ""forest disturbance""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",45,2026-12-04T16:58:39
+dcat_2189432094ae,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""precipitation"", ""weather model""], ""note"": ""三分支口径：降水属 ATMOSPHERE 分支，无可用受控词""}",55,2026-12-04T16:58:39
+dcat_2384b86ff848,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""climate normal"", ""station observation""], ""note"": ""三分支口径：气候平均值属 ATMOSPHERE 分支，无可用受控词""}",65,2026-12-04T16:58:39
+dcat_0fcabe6124e4,"{""v"": 1, ""keywords"": [""EVAPORATION""], ""free_keywords"": [""precipitation"", ""climate scenario""], ""note"": ""三分支口径：降水属 ATMOSPHERE 分支，改列自由词；受控词不足 3 个""}",65,2026-12-04T16:58:39
+dcat_06b4ff92c75e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""habitat preference"", ""bird distribution""], ""note"": ""仅标题：描述为空；PARK 命中的是国家公园地名，不是土地利用意义上的 PARK，未采用""}",50,2026-12-04T16:58:39
+dcat_29cc7f765d31,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""glacier"", ""permafrost"", ""hydroclimate""], ""note"": ""仅标题：描述为空；冰冻圈属 CRYOSPHERE 分支，无可用受控词""}",45,2026-12-04T16:58:39
+dcat_69069cd2627c,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""land cover"", ""agricultural area""], ""note"": ""三分支口径：土地利用/覆盖属 LAND SURFACE 分支，无可用受控词""}",50,2026-12-04T16:58:40
+dcat_0722d75e464a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述只有重复标题，规划图幅封面页，无主题信息""}",35,2026-12-04T16:58:40
+dcat_0f1acfbcacb7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""permafrost"", ""thermal stabilisation""], ""note"": ""三分支口径：多年冻土属 CRYOSPHERE 分支，无可用受控词""}",75,2026-12-04T16:58:40
+dcat_1a17afbf0718,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""INSPIRE 城市规划法定图则服务，非地学观测数据集，无主题词可标""}",40,2026-12-04T16:58:40
+dcat_542016529cb9,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""市政路灯清单，非地学科研数据集，无主题词可标""}",30,2026-12-04T16:58:40
+dcat_c9c19afcafcc,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""城市规划法定图则服务，非地学观测数据集，无主题词可标""}",35,2026-12-04T16:58:40
+dcat_105c2d06b761,"{""v"": 1, ""keywords"": [""WAVE HEIGHT"", ""SEA STATE""], ""free_keywords"": [""wave forecast""], ""note"": ""受控词不足 3 个；数值波浪预报产品，只标输出变量""}",65,2026-12-04T16:58:40
+dcat_113a8dd660a9,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""acenaphthene"", ""seawater contaminant""], ""note"": ""三分支口径：海水污染物属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",45,2026-12-04T16:58:40
+dcat_2ca866b343bf,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""设施监察机构年度工作计划，非地学数据集，无主题词可标""}",30,2026-12-04T16:58:40
+dcat_3e4f650d0594,"{""v"": 1, ""keywords"": [""POLLEN""], ""free_keywords"": [""vegetation history"", ""pollen analysis""], ""note"": ""受控词不足 3 个；VEGETATION 是 POLLEN 的父节点，按只留子处理""}",70,2026-12-04T16:58:40
+dcat_0f6da2e5976e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""pteridophyte"", ""flora""], ""note"": ""仅标题：描述为空；植物区系属 BIOLOGICAL CLASSIFICATION，词表无对应受控词""}",45,2026-12-04T16:58:40
+dcat_11a00c7ae314,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""permafrost"", ""alpine""], ""note"": ""仅标题：描述为空；多年冻土属 CRYOSPHERE 分支，无可用受控词""}",45,2026-12-04T16:58:40
+dcat_3057f819d85e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""vertical velocity"", ""grib""], ""note"": ""三分支口径：垂直速度属 ATMOSPHERE 分支，无可用受控词""}",50,2026-12-04T16:58:40
+dcat_0f7ef9b5c4a8,"{""v"": 1, ""keywords"": [""BENTHIC"", ""FISH"", ""ISLANDS""], ""free_keywords"": [""mobile invertebrate""], ""note"": ""受控词不足 3 个；MARINE ECOSYSTEMS 是 BENTHIC 的父节点，按只留子处理""}",85,2026-12-04T16:58:40
+dcat_129a3e0045aa,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""precipitation"", ""radar rainfall""], ""note"": ""三分支口径：降水与雷达属 ATMOSPHERE/SPECTRAL ENGINEERING 分支，无可用受控词""}",65,2026-12-04T17:00:46
+dcat_a9d17c51ae29,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；标题是面积计算表名，无主题信息""}",30,2026-12-04T17:00:46
+dcat_7375a11b5913,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil moisture"", ""neutron probe""], ""note"": ""三分支口径：土壤湿度属 CLIMATE INDICATORS 分支，无可用受控词""}",70,2026-12-04T17:00:47
+dcat_e647c83b7c19,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""城乡规划图则的面状约束要素，非地学观测数据集，无主题词可标""}",40,2026-12-04T17:00:47
+dcat_200d307ce23d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""land use change"", ""national park""], ""note"": ""仅标题：描述为空；PARK 命中的是国家公园地名，未采用""}",45,2026-12-04T17:00:47
+dcat_06c2b1eb3d44,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""vegetation analysis""], ""note"": ""仅标题：描述为空；项目内部数据采集报告，无可用受控词""}",35,2026-12-04T17:00:47
+dcat_2c19069967ca,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""topography""], ""note"": ""三分支口径：地形属 LAND SURFACE 分支，无可用受控词""}",45,2026-12-04T17:00:47
+dcat_2acfa7c834c9,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""bacteria"", ""infrared spectroscopy""], ""note"": ""方法学实验数据（红外光谱检测水中细菌），非地学观测，无可用受控词""}",40,2026-12-04T17:00:47
+dcat_2415809fc412,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""cliff vegetation""], ""note"": ""受控词不足 3 个""}",55,2026-12-04T17:00:47
+dcat_38e14cb5c04b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater level""], ""note"": ""三分支口径：地下水位属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",40,2026-12-04T17:00:47
+dcat_030e622edd7a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""natural monument"", ""protected area""], ""note"": ""自然纪念物名录（树木、泉、瀑布、岩层等），PLANTS 只覆盖其中一类，未采用""}",70,2026-12-04T17:00:47
+dryad_1e78e7323c18,"{""v"": 1, ""keywords"": [""FUNGI"", ""BACTERIA/ARCHAEA"", ""OPERATIONAL TAXONOMIC UNIT (OTU)"", ""VEGETATION COVER""], ""free_keywords"": [], ""note"": """"}",95,2026-12-04T17:00:47
+dryad_0ad5d0c8747f,"{""v"": 1, ""keywords"": [""AMPHIPODS""], ""free_keywords"": [""trophic position"", ""amino acid isotope""], ""note"": ""受控词不足 3 个""}",80,2026-12-04T17:00:47
+dryad_13d763a5838c,"{""v"": 1, ""keywords"": [""CONIFERS"", ""FORESTS""], ""free_keywords"": [""genetic diversity""], ""note"": ""受控词不足 3 个""}",80,2026-12-04T17:00:47
+dryad_028bfa7d0b6e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""risk perception"", ""wildfire""], ""note"": ""三分支口径：野火属 HUMAN DIMENSIONS 分支，无可用受控词；本数据是公众问卷""}",65,2026-12-04T17:00:47
+dryad_2016cd1533bb,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""seabird"", ""phenotypic change""], ""note"": ""三分支口径内无可用受控词（标题中的物种与性状变化词表未覆盖）""}",70,2026-12-04T17:00:47
+dryad_24370abd0822,"{""v"": 1, ""keywords"": [""PLANTS"", ""BIOMASS""], ""free_keywords"": [""legume"", ""freezing tolerance""], ""note"": ""受控词不足 3 个""}",80,2026-12-04T17:00:48
+dryad_167be18a311a,"{""v"": 1, ""keywords"": [""VIRUSES"", ""MICROBIOME"", ""DNA"", ""FUNGI""], ""free_keywords"": [], ""note"": """"}",110,2026-12-04T17:00:48
+dryad_b28edfff2e95,"{""v"": 1, ""keywords"": [""DESERTS"", ""PLANTS""], ""free_keywords"": [""shrubland"", ""post-fire recovery""], ""note"": ""受控词不足 3 个；ECOSYSTEMS 是 DESERTS 的父节点，按只留子处理""}",80,2026-12-04T17:00:48
+dryad_fee4181443c7,"{""v"": 1, ""keywords"": [""URBAN LANDS""], ""free_keywords"": [""population viability"", ""songbird""], ""note"": ""受控词不足 3 个""}",75,2026-12-04T17:00:48
+dryad_2b6a1d360326,"{""v"": 1, ""keywords"": [""BENTHIC"", ""COASTAL"", ""REEF""], ""free_keywords"": [], ""note"": """"}",95,2026-12-04T17:04:09
+dryad_178c9cdaa950,"{""v"": 1, ""keywords"": [""SEA TURTLES"", ""ISLANDS""], ""free_keywords"": [""body size decline""], ""note"": ""受控词不足 3 个；TURTLES 是 SEA TURTLES 的父节点，按只留子处理""}",80,2026-12-04T17:04:09
+dryad_1a5c761b6d07,"{""v"": 1, ""keywords"": [""ISLANDS""], ""free_keywords"": [""phylogeography"", ""toad""], ""note"": ""受控词不足 3 个""}",75,2026-12-04T17:04:09
+dryad_3d6dc9ef6329,"{""v"": 1, ""keywords"": [""SEA SURFACE TEMPERATURE ANOMALY""], ""free_keywords"": [""tropical cyclone"", ""sediment core"", ""storm frequency""], ""note"": ""受控词不足 3 个；海温异常是古风暴重建所用的驱动变量，其余概念在三分支外""}",100,2026-12-04T17:04:09
+dryad_358658fe52d0,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""parasite infectivity"", ""daphnia""], ""note"": ""三分支口径内无可用受控词（宿主-寄生虫主题词表未覆盖）""}",70,2026-12-04T17:04:09
+dryad_254a5ecb7ac4,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""body cooling"", ""thermal comfort""], ""note"": ""人体工效学实验数据，非地学观测；温湿度词条属 ATMOSPHERE 分支，未采用""}",60,2026-12-04T17:04:09
+dryad_285c88f21792,"{""v"": 1, ""keywords"": [""DNA"", ""PLANTS""], ""free_keywords"": [""genetic diversity"", ""rare species""], ""note"": ""受控词不足 3 个""}",75,2026-12-04T17:04:09
+dryad_1c140c3d08b3,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""microplastic"", ""soil function""], ""note"": ""三分支口径：土壤与粮食安全属 AGRICULTURE/HUMAN DIMENSIONS 分支，无可用受控词""}",70,2026-12-04T17:04:09
+dryad_3d3d286a8d15,"{""v"": 1, ""keywords"": [""INSECTS"", ""POLLEN"", ""PROTEIN""], ""free_keywords"": [], ""note"": """"}",75,2026-12-04T17:04:09
+dryad_22259ee63293,"{""v"": 1, ""keywords"": [""BIOMASS""], ""free_keywords"": [""grazing"", ""wildlife population""], ""note"": ""原标注有误：BIOMASS 已是 VEGETATION 的子节点，按只留子去掉 VEGETATION；受控词不足 3 个""}",75,2026-12-04T17:04:16
+dryad_1a393d3e7810,"{""v"": 1, ""keywords"": [""GRASSLANDS"", ""PLANTS"", ""ARTHROPODS""], ""free_keywords"": [], ""note"": """"}",80,2026-12-04T17:04:09
+dryad_0bdd1cb57527,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""incubation behaviour"", ""songbird""], ""note"": ""三分支口径内无可用受控词；环境温度词条不在三分支内""}",65,2026-12-04T17:04:10
+dryad_3282c6bbfd18,"{""v"": 1, ""keywords"": [""FISH""], ""free_keywords"": [""river discharge"", ""stock recruitment""], ""note"": ""受控词不足 3 个；流速/径流属 TERRESTRIAL HYDROSPHERE 分支，改列自由词""}",75,2026-12-04T17:04:10
+dryad_3f9f2d15bd3c,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""hydrologic model"", ""precipitation""], ""note"": ""三分支口径：水文模型与降水属 TERRESTRIAL HYDROSPHERE/ATMOSPHERE 分支，无可用受控词""}",80,2026-12-04T17:04:10
+csw_82a600ad1cfe,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""ocean climatology"", ""chemical data""], ""note"": ""EMODnet 化学数据地图服务；OCEANS 是 Topic 级不可用，其余无命中""}",40,2026-12-04T17:04:10
+csw_c83387a5bae3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:04:10
+csw_830aabc17d0d,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:04:10
+csw_565ef66823ec,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述只有 Web Map Service for EMODNET Project，无主题信息""}",30,2026-12-04T17:04:10
+csw_ec7e0c1fe97d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述与标题重复，无主题信息""}",30,2026-12-04T17:04:10
+csw_b18bcc64bfd3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [""marine data""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:04:10
+csw_11d53af8d360,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；EMODnet 化学 CDI 服务入口，无主题信息""}",35,2026-12-04T17:04:59
+csw_3ef4ed894987,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""marine chemistry""], ""note"": ""EMODnet 化学数据服务；MARINE 词条指湿地生态系统，与数据集不符，未采用""}",45,2026-12-04T17:05:00
+csw_2888d7fd7506,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [""marine data""], ""note"": ""受控词不足 3 个；MARINE 词条指湿地生态系统，与数据集不符，未采用""}",45,2026-12-04T17:05:00
+dcat_0099982405e6,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；牲畜档案管理数据，非地学数据集""}",30,2026-12-04T17:05:00
+dcat_20b2ae57de48,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；牲畜分布统计，属 AGRICULTURE 分支，无可用受控词""}",30,2026-12-04T17:05:00
+dcat_2aa5065b1bbb,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空，标题是规划变更编号，无主题信息""}",25,2026-12-04T17:05:00
+dcat_0fd0c5cc04c0,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空，标题是规划变更编号，无主题信息""}",25,2026-12-04T17:05:00
+dcat_051882d3b65a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；市政合同登记，非地学数据集""}",25,2026-12-04T17:05:00
+dcat_086bceb2e508,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""protected area"", ""water protection""], ""note"": ""仅标题：描述为空；保护区属 HUMAN DIMENSIONS 分支，无可用受控词""}",30,2026-12-04T17:05:00
+dcat_11d88db687ae,"{""v"": 1, ""keywords"": [""WATER TEMPERATURE""], ""free_keywords"": [""bathing water""], ""note"": ""受控词不足 3 个；城市海滨浴场表层水温监测""}",45,2026-12-04T17:05:00
+dcat_6319870f43cb,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；城市公交客运统计，非地学数据集""}",25,2026-12-04T17:05:00
+dcat_a62421469a97,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；公交 NETEX 数据，非地学数据集""}",25,2026-12-04T17:05:00
+dcat_01d1c57529ce,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater level""], ""note"": ""仅标题：描述为空；地下水位属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",30,2026-12-04T17:05:00
+dcat_0965260f8b90,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater level""], ""note"": ""仅标题：描述为空；地下水位属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",30,2026-12-04T17:05:00
+dcat_2ac85ab9420b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""weather forecast"", ""ocean forecast"", ""tide""], ""note"": ""气象与海洋预报服务；DUNES 词条是沙丘地貌，与预报服务无关，未采用""}",50,2026-12-04T17:05:00
+dcat_3cc260ec1fa4,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""acenaphthene"", ""sediment""], ""note"": ""仅标题：描述为空；沉积物属 LAND SURFACE 分支，无可用受控词""}",35,2026-12-04T17:05:01
+dcat_82cf4c72d658,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""pore water"", ""sediment water content""], ""note"": ""仅标题：描述为空；沉积物属 LAND SURFACE 分支，无可用受控词""}",35,2026-12-04T17:05:01
+dcat_1bc080ba12be,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；社区数字中心名录，非地学数据集""}",25,2026-12-04T17:05:01
+dcat_208e05da2c78,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；赛马场设施数据，非地学数据集""}",25,2026-12-04T17:05:01
+dcat_1e12c58e2625,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；汉堡州进口统计，非地学数据集""}",25,2026-12-04T17:05:01
+dcat_0e4782f275f3,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""administrative boundary""], ""note"": ""行政区划边界属 HUMAN DIMENSIONS 分支，三分支口径内无可用受控词""}",40,2026-12-04T17:06:36
+dcat_80c97e02838c,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""wind farm""], ""note"": ""仅标题：描述为空；风电场地块属 HUMAN DIMENSIONS 分支，无可用受控词""}",30,2026-12-04T17:06:36
+dcat_3f1a2f11f17e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil body"", ""soil map""], ""note"": ""INSPIRE 土壤图幅数据；土壤属 AGRICULTURE/LAND SURFACE 分支，无可用受控词""}",40,2026-12-04T17:06:36
+dcat_05d565fa1755,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；零售业营业额统计，非地学数据集""}",25,2026-12-04T17:06:36
+dcat_1291d9622778,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；交通网络主题的下载服务入口，无主题信息""}",25,2026-12-04T17:06:36
+dcat_487850e33a97,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater monitoring""], ""note"": ""仅标题：描述为空；地下水属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",30,2026-12-04T17:06:36
+dcat_16aa5d927514,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater level""], ""note"": ""仅标题：描述为空；地下水位属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",30,2026-12-04T17:06:36
+gbif_1568694fc091,"{""v"": 1, ""keywords"": [""ISLANDS""], ""free_keywords"": [""new species"", ""goby""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:06:36
+gbif_19ce32c64d6b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""new species"", ""braconid wasp""], ""note"": ""仅标题：描述为空；分类学新种记述，词表无对应类群受控词""}",40,2026-12-04T17:06:36
+gbif_2e77b414bab9,"{""v"": 1, ""keywords"": [""COASTAL""], ""free_keywords"": [""white shark"", ""seasonal movement""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:06:36
+gbif_2b5aa9e56ffc,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""herbarium"", ""plant specimen""], ""note"": ""仅标题：描述为空；COASTAL 命中的是校名里的 Coastal Carolina，未采用""}",30,2026-12-04T17:06:36
+gbif_1f3f462e4539,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""flora"", ""botanical observation""], ""note"": ""植物区系观测记录，词表无对应受控词（PLANTS 只到类群一级，不足以代表观测数据）""}",50,2026-12-04T17:06:36
+gbif_0b71187c0fb9,"{""v"": 1, ""keywords"": [""BENTHIC"", ""VEGETATION"", ""SPECIES DISTRIBUTION"", ""FJORDS""], ""free_keywords"": [], ""note"": """"}",60,2026-12-04T17:06:45
+gbif_25cf52707454,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""bee"", ""species list""], ""note"": ""仅标题：描述为空；本地蜂类名录，词表无对应类群受控词""}",40,2026-12-04T17:06:45
+gbif_0552f842f791,"{""v"": 1, ""keywords"": [""VEGETATION"", ""PLANTS""], ""free_keywords"": [""vegetation survey""], ""note"": ""受控词不足 3 个""}",55,2026-12-04T17:06:45
+gbif_149cb0a8e87e,"{""v"": 1, ""keywords"": [""COASTAL"", ""AQUATIC ECOSYSTEMS""], ""free_keywords"": [""blue carbon"", ""habitat restoration""], ""note"": ""受控词不足 3 个；ECOSYSTEMS 是 AQUATIC ECOSYSTEMS 的父节点，按只留子处理""}",60,2026-12-04T17:06:45
+gbif_3775122aa1f3,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""mammal survey"", ""quarry""], ""note"": ""采石场项目的哺乳动物跟踪调查，词表无对应受控词""}",40,2026-12-04T17:06:45
+gbif_1aca429e247c,"{""v"": 1, ""keywords"": [""MAMMALS"", ""POLLEN""], ""free_keywords"": [""oligocene fossil""], ""note"": ""受控词不足 3 个；MACROFOSSILS 属 PALEOCLIMATE 分支，未采用""}",55,2026-12-04T17:06:45
+gbif_274ef84ec213,"{""v"": 1, ""keywords"": [""SEALS/SEA LIONS/WALRUSES"", ""BIOMASS""], ""free_keywords"": [""pack ice""], ""note"": ""受控词不足 3 个；PACK ICE 属 CRYOSPHERE 分支，改列自由词""}",60,2026-12-04T17:06:46
+gbif_12f86822536d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""new species"", ""lanternfish""], ""note"": ""仅标题：描述为空；只有 OCEANS 大类命中（Topic 级不可用），改列自由词""}",35,2026-12-04T17:06:46
+gbif_05cce9d05ecf,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""manta ray"", ""satellite telemetry""], ""note"": ""仅标题：描述为空；海洋蝠鲼卫星标记，词表无对应受控词""}",35,2026-12-04T17:08:05
+gbif_293d258fb706,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""mammal survey"", ""protected species""], ""note"": ""保护区哺乳动物调查，词表无对应受控词""}",45,2026-12-04T17:08:05
+gbif_0adfd4b01a42,"{""v"": 1, ""keywords"": [""FUNGI""], ""free_keywords"": [""herbarium"", ""nothofagus forest""], ""note"": ""受控词不足 3 个""}",40,2026-12-04T17:08:05
+gbif_2f71fcf0c8d0,"{""v"": 1, ""keywords"": [""PLANTS""], ""free_keywords"": [""rare plant"", ""red list""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:08:05
+gbif_01e3b0acd354,"{""v"": 1, ""keywords"": [""BIRDS""], ""free_keywords"": [""nest box"", ""citizen science""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:08:06
+gbif_1b34306c58b0,"{""v"": 1, ""keywords"": [""FRESHWATER ECOSYSTEMS"", ""INSECTS""], ""free_keywords"": [""macroinvertebrate"", ""algae""], ""note"": ""受控词不足 3 个；ECOSYSTEMS 是 FRESHWATER ECOSYSTEMS 的父节点，按只留子处理""}",55,2026-12-04T17:08:06
+gbif_338d3473fd93,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""chrysophyte"", ""taxonomy""], ""note"": ""仅标题：描述为空；单种重新描述的分类学数据，词表无对应受控词""}",40,2026-12-04T17:08:06
+gbif_1a47eb592af9,"{""v"": 1, ""keywords"": [""MUTUALISM""], ""free_keywords"": [""treehopper"", ""nymphal morphology""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:08:06
+gbif_0b61c96d5645,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""butterfly"", ""host plant""], ""note"": ""仅标题：描述为空；PLANTS 只对应寄主植物记录，非研究对象，未采用""}",40,2026-12-04T17:08:06
+gbif_044d440dc4dd,"{""v"": 1, ""keywords"": [""PLANTS"", ""SAVANNAS""], ""free_keywords"": [""taxonomic revision"", ""asteraceae""], ""note"": ""受控词不足 3 个；GRASSLANDS 是 SAVANNA 的父节点，改用同级的 SAVANNAS""}",55,2026-12-04T17:08:06
+gbif_1066a742fdc2,"{""v"": 1, ""keywords"": [""BACTERIA/ARCHAEA"", ""AMPLICON SEQUENCING""], ""free_keywords"": [""geothermal sediment""], ""note"": ""受控词不足 3 个；ISLANDS 命中的是采样地名，未采用""}",55,2026-12-04T17:08:06
+pangaea_066629d7460a,"{""v"": 1, ""keywords"": [""PLANKTON"", ""COASTAL"", ""NUTRIENTS""], ""free_keywords"": [], ""note"": ""仅标题：描述为空""}",40,2026-12-04T17:08:06
+pangaea_188e551c96e0,"{""v"": 1, ""keywords"": [""OXYGEN""], ""free_keywords"": [""jellyfish"", ""multiple stressors""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:08:06
+pangaea_0ef8af52c86a,"{""v"": 1, ""keywords"": [""VEGETATION""], ""free_keywords"": [""paleoclimate"", ""megaflora""], ""note"": ""受控词不足 3 个；PALEOCLIMATE 是 Topic 级不可用""}",55,2026-12-04T17:08:06
+pangaea_0cf5b697071b,"{""v"": 1, ""keywords"": [""DECAPODS""], ""free_keywords"": [""haemolymph"", ""thermal tolerance""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:08:06
+pangaea_122ac66e5a88,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""ice core"", ""stable isotope""], ""note"": ""仅标题：描述为空；ISOTOPES 词条在 CRYOSPHERE 分支，三分支口径内不可用""}",35,2026-12-04T17:08:06
+pangaea_2fa675077fa2,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""sulfur isotope"", ""ocean basement""], ""note"": ""仅标题：描述为空；只有 OCEANS 大类命中（Topic 级不可用）""}",35,2026-12-04T17:08:06
+pangaea_46b6d52145b9,"{""v"": 1, ""keywords"": [""CARBONATE""], ""free_keywords"": [""ocean acidification"", ""dissolved organic matter""], ""note"": ""仅标题：描述为空；OCEAN ACIDIFICATION 属 CLIMATE INDICATORS 分支，改列自由词""}",40,2026-12-04T17:08:06
+pangaea_178d117f7236,"{""v"": 1, ""keywords"": [""PENGUINS""], ""free_keywords"": [""foraging"", ""satellite telemetry""], ""note"": ""受控词不足 3 个；BIRDS 是 PENGUINS 的父节点，按只留子处理""}",45,2026-12-04T17:08:07
+pangaea_3b568b459651,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""sediment core"", ""facies""], ""note"": ""MARINE 词条指湿地生态系统，与深海岩芯不符；沉积物属 LAND SURFACE 分支""}",55,2026-12-04T17:08:07
