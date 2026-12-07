@@ -42,8 +42,8 @@ EXPECTED_SAMPLES = 300            # 抽样清单条数（只做提示，不阻�
 ANNOTATORS = ("XJH", "WWT", "QRF")
 AUDIT_DIMENSIONS = ("overall", "source_adapter", "data_type")
 
-MAX_KEYWORDS = 8                  # annotation-guide 第 2 节：keywords 3–8 个
-MIN_KEYWORDS = 3
+MAX_KEYWORDS = 8                  # annotation-guide 第 2 节：上限 8 个
+MIN_KEYWORDS = 1                  # 2026-12-07 项目决定：最少 1 个（guide 仍写 3，待 A 走 RG3 同步）
 MAX_FREE = 3                      # free_keywords ≤ 3
 MAX_TOTAL = 10                    # keywords + free_keywords ≤ 10
 LABEL_VERSION = 1
@@ -126,10 +126,13 @@ def validate_label(label) -> tuple[list[str], dict | None]:
     if len(clean_kw) > MAX_KEYWORDS:
         errors.append(f"keywords 最多 {MAX_KEYWORDS} 个，当前 {len(clean_kw)} 个")
     if len(clean_kw) < MIN_KEYWORDS and not clean_note:
-        errors.append(
-            f"keywords 少于 {MIN_KEYWORDS} 个（当前 {len(clean_kw)} 个）时，"
-            f"note 必须写明原因（例如「仅标题」「描述不可读」）"
-        )
+        if MIN_KEYWORDS <= 1:
+            errors.append("keywords 为空时，note 必须写明原因（例如「仅标题」「描述不可读」）")
+        else:
+            errors.append(
+                f"keywords 少于 {MIN_KEYWORDS} 个（当前 {len(clean_kw)} 个）时，"
+                f"note 必须写明原因（例如「仅标题」「描述不可读」）"
+            )
     if len(clean_free) > MAX_FREE:
         errors.append(f"free_keywords 最多 {MAX_FREE} 个，当前 {len(clean_free)} 个")
     if len(clean_kw) + len(clean_free) > MAX_TOTAL:
