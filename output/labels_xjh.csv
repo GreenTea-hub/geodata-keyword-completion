@@ -1,11 +1,11 @@
 record_id,label_json,seconds,ts
-csw_8203b2134d23,"{""v"":1,""keywords"":[""BENTHIC"",""BIOMASS"",""COPEPODS"",""DENSITY""],""free_keywords"":[],""note"":""""}",415,2026-12-04T15:51:05
+csw_8203b2134d23,"{""v"":1,""keywords"":[""BENTHIC"",""COPEPODS""],""free_keywords"":[],""note"":""口径修订(v1.1)：DENSITY 是海水密度、BIOMASS 挂 VEGETATION，均属错义（§4.2）""}",415,2026-12-04T15:51:05
 csw_03d88bdc0a5a,"{""v"":1,""keywords"":[""NORMALIZED DIFFERENCE VEGETATION INDEX (NDVI)""],""free_keywords"":[],""note"":""原标注有误：NDVI 改为词表全称；VEGETATION 是 VEGETATION INDEX 的父节点，NDVI 又是 VEGETATION INDEX 的子节点，只留 NDVI（2026-12-07 机械问题复核）""}",70,2026-12-07T10:06:40
 csw_2d09b113c394,"{""v"":1,""keywords"":[""BENTHIC"",""BIOMASS"",""MUSSELS"",""PARTICLE SIZE""],""free_keywords"":[],""note"":""原标注有误：删父节点 ECOSYSTEMS（BENTHIC 已在其下）（2026-12-07 机械问题复核）""}",81,2026-12-07T10:06:40
-csw_11d4c2b5963d,"{""v"":1,""keywords"":[""FISH"",""MARINE""],""free_keywords"":[],""note"":""没有三个关键词""}",40,2026-12-04T15:54:35
+csw_11d4c2b5963d,"{""v"":1,""keywords"":[""ANCHOVIES/HERRINGS""],""free_keywords"":[],""note"":""口径修订(v1.1)：MARINE 在 TERRESTRIAL ECOSYSTEMS > WETLANDS 下，属错义（§4.2）；原 note：口径修订(v1.1)：题名即 herring，取子节点（§5.1）；原 note：没有三个关键词""}",40,2026-12-04T15:54:35
 csw_158a0bc93acb,"{""v"":1,""keywords"":[""COASTAL"",""SEA LEVEL"",""STORM SURGE""],""free_keywords"":[],""note"":""""}",67,2026-12-04T15:55:46
 csw_09445da4259a,"{""v"":1,""keywords"":[""ABYSSAL""],""free_keywords"":[],""note"":""没有三个关键词""}",27,2026-12-04T15:56:15
-csw_1edadfb28b3a,"{""v"":1,""keywords"":[""DENSITY""],""free_keywords"":[],""note"":""没有三个关键词""}",27,2026-12-04T15:56:46
+csw_1edadfb28b3a,"{""v"":1,""keywords"":[""GRAVITY""],""free_keywords"":[],""note"":""口径修订(v1.1)：重力点数据，DENSITY 是海水密度，应 GRAVITY（§4.2）；原 note：没有三个关键词""}",27,2026-12-04T15:56:46
 csw_178633f4ecf2,"{""v"":1,""keywords"":[""GLACIER THICKNESS/ICE SHEET THICKNESS""],""free_keywords"":[],""note"":""没有三个关键词；原标注有误：拼写错误 ICE THINKNESS；南极冰盖厚度对应 GLACIER THICKNESS/ICE SHEET THICKNESS（2026-12-07 机械问题复核）""}",55,2026-12-07T10:06:40
 csw_0d66a4e477f4,"{""v"":1,""keywords"":[""CONDUCTIVITY"",""OXYGEN""],""free_keywords"":[],""note"":""没有三个关键词""}",27,2026-12-04T15:58:13
 csw_349c85f1e98e,"{""v"":1,""keywords"":[""INFRASTRUCTURE"",""POPULATION"",""BOUNDARIES""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：没有关键词）""}",426,2026-12-07T10:00:36
@@ -18,12 +18,12 @@ csw_3c1839ac798e,"{""v"":1,""keywords"":[""CONDUCTIVITY"",""MARINE""],""free_key
 csw_fc7aaad2873a,"{""v"":1,""keywords"":[""ABSOLUTE SALINITY""],""free_keywords"":[],""note"":""less than 3""}",45,2026-12-04T16:10:35
 csw_17343a71bfa8,"{""v"":1,""keywords"":[""COASTAL"",""SEA LEVEL"",""TIDES""],""free_keywords"":[],""note"":""""}",27,2026-12-04T16:11:01
 csw_15b8edc358ab,"{""v"":1,""keywords"":[""BACKSCATTER"",""BATHYMETRY"",""COASTAL"",""MARINE"",""PARK""],""free_keywords"":[],""note"":""""}",36,2026-12-04T16:11:38
-csw_ac0db4a1859c,"{""v"":1,""keywords"":[""DENSITY""],""free_keywords"":[],""note"":""less than 3""}",32,2026-12-04T16:12:10
+csw_ac0db4a1859c,"{""v"":1,""keywords"":[""ISOTOPE RATIOS""],""free_keywords"":[],""note"":""口径修订(v1.1)：锶同位素比值，应 ISOTOPE RATIOS（SOLID EARTH > GEOCHEMISTRY）；原 note：口径修订(v1.1)：描述讲锶同位素，无密度变量；DENSITY 属错义（§4.2）；原 note：less than 3""}",32,2026-12-04T16:12:10
 csw_b68d51566c32,"{""v"":1,""keywords"":[""CARBON DIOXIDE"",""CARBON SEQUESTRATION"",""HYDROCARBONS""],""free_keywords"":[],""note"":""""}",88,2026-12-04T16:13:38
 csw_08a6593925e3,"{""v"":1,""keywords"":[""CARBONATE"",""MARINE"",""PARK"",""PELAGIC""],""free_keywords"":[],""note"":""""}",44,2026-12-04T16:14:22
 csw_063d1435b4ca,"{""v"":1,""keywords"":[""HYDROGRAPHY"",""VEGETATION""],""free_keywords"":[],""note"":""less than 3""}",40,2026-12-04T16:15:02
 csw_adf61e45b295,"{""v"":1,""keywords"":[""SURFACE CURRENTS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",18,2026-12-07T10:00:36
-csw_0afae8e33195,"{""v"":1,""keywords"":[""DENSITY""],""free_keywords"":[],""note"":""less than 3""}",23,2026-12-04T16:15:43
+csw_0afae8e33195,"{""v"":1,""keywords"":[""GRAVITY""],""free_keywords"":[],""note"":""口径修订(v1.1)：重力点数据，应 GRAVITY（§4.2）；原 note：less than 3""}",23,2026-12-04T16:15:43
 csw_0c0f971f47d2,"{""v"":1,""keywords"":[""VEGETATION""],""free_keywords"":[],""note"":""less than 3""}",29,2026-12-04T16:16:13
 csw_d30252d0207e,"{""v"":1,""keywords"":[""GAMMA RAY"",""POTASSIUM"",""ELEMENTS"",""GEODETICS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",31,2026-12-07T10:00:36
 csw_bc6a1b1d50f5,"{""v"":1,""keywords"":[""ISOTOPE RATIOS"",""LEAD"",""SOILS"",""SEDIMENTS"",""FLOOD PLAIN"",""WEATHERING""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",83,2026-12-07T10:00:36
@@ -37,7 +37,7 @@ csw_220b5bfa9912,"{""v"":1,""keywords"":[""GROUND WATER"",""WATER RESOURCES"",""
 dataone_08ae3ae689e3,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——无描述；Dive Documentation 未给出学科对象（原 note：仅标题）""}",29,2026-12-07T10:00:36
 dataone_1eec5351442e,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——无描述；Dive Documentation 未给出学科对象（原 note：仅标题）""}",17,2026-12-07T10:00:36
 dataone_001c2b36786d,"{""v"":1,""keywords"":[""PLANTS"",""VEGETATION SPECIES""],""free_keywords"":[],""note"":""原标注有误：删父节点 VEGETATION（VEGETATION SPECIES 已在其下）（2026-12-07 机械问题复核）""}",23,2026-12-07T10:06:40
-dataone_008c4e3782ad,"{""v"":1,""keywords"":[""DENSITY"",""DOMINANT SPECIES"",""ROADSIDE""],""free_keywords"":[],""note"":""原标注有误：删父节点 VEGETATION（DOMINANT SPECIES 已在其下）（2026-12-07 机械问题复核）""}",42,2026-12-07T10:06:40
+dataone_008c4e3782ad,"{""v"":1,""keywords"":[""DOMINANT SPECIES"",""ROADSIDE"",""VEGETATION DENSITY""],""free_keywords"":[],""note"":""口径修订(v1.1)：路边植被密度，DENSITY 是海水密度，应 VEGETATION DENSITY（§4.2）；原 note：原标注有误：删父节点 VEGETATION（DOMINANT SPECIES 已在其下）（2026-12-07 机械问题复核）""}",42,2026-12-07T10:06:40
 dataone_16407f790eed,"{""v"":1,""keywords"":[""BOREHOLES"",""GEOTHERMAL TEMPERATURE""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",20,2026-12-07T10:00:36
 dataone_141481df9dca,"{""v"":1,""keywords"":[""CARBON""],""free_keywords"":[],""note"":""仅标题""}",24,2026-12-04T16:25:18
 dataone_0706d7ea8426,"{""v"":1,""keywords"":[""PRECIPITATION RATE"",""SOLID PRECIPITATION"",""RADAR""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",33,2026-12-07T10:00:36
@@ -48,7 +48,7 @@ dataone_08f4aa808889,"{""v"":1,""keywords"":[""CLOUD AMOUNT"",""NITRATE""],""fre
 dataone_22d745c0a5fb,"{""v"":1,""keywords"":[""PERMAFROST"",""FROZEN GROUND""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",27,2026-12-07T10:00:36
 dataone_054bcabba86f,"{""v"":1,""keywords"":[""CONDUCTIVITY"",""FJORDS"",""FRONTS"",""MEAN SEA LEVEL"",""WATER TEMPERATURE""],""free_keywords"":[],""note"":""原标注有误：删父节点 SEA LEVEL（MEAN SEA LEVEL 已在其下）（2026-12-07 机械问题复核）""}",88,2026-12-07T10:06:40
 dataone_2bada6c45999,"{""v"":1,""keywords"":[""LAND/OCEAN/ICE MASK"",""ICE SHEETS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",31,2026-12-07T10:00:36
-dataone_1d763864e8d6,"{""v"":1,""keywords"":[""DENSITY""],""free_keywords"":[],""note"":""less than 3""}",24,2026-12-04T16:29:43
+dataone_1d763864e8d6,"{""v"":1,""keywords"":[""SNOW DENSITY""],""free_keywords"":[],""note"":""口径修订(v1.1)：观测含 snow density，应 SNOW DENSITY（§4.2）；原 note：less than 3""}",24,2026-12-04T16:29:43
 dataone_dbf5cdcf0ffd,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——非科研数据集（体育场馆城市地理）（原 note：仅标题）""}",5,2026-12-07T10:00:36
 dataone_01105ea2a9a1,"{""v"":1,""keywords"":[""GENOMICS""],""free_keywords"":[],""note"":""less than 3""}",15,2026-12-04T17:57:20
 dataone_2d4fc39f0df6,"{""v"":1,""keywords"":[""PASTURE"",""URBAN LANDS""],""free_keywords"":[],""note"":""原标注有误：删父节点 ECOSYSTEMS（PASTURE、URBAN LANDS 均已在其下）（2026-12-07 机械问题复核）""}",26,2026-12-07T10:06:40
@@ -109,7 +109,7 @@ pangaea_1598b5479cbd,"{""v"":1,""keywords"":[""ACOUSTIC SCATTERING"",""HYDROGRAP
 pangaea_0542c6bb22aa,"{""v"":1,""keywords"":[""FLUORESCENCE""],""free_keywords"":[],""note"":""less than 3""}",14,2026-12-04T18:11:42
 pangaea_1c5d1b6f70e9,"{""v"":1,""keywords"":[""BROWN ALGAE"",""OCEAN ACIDIFICATION""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",9,2026-12-07T10:00:36
 pangaea_190e8f4b94e5,"{""v"":1,""keywords"":[""VEGETATION""],""free_keywords"":[],""note"":""less than 3""}",16,2026-12-04T18:12:07
-pangaea_288eff8009e8,"{""v"":1,""keywords"":[""ICE CORE RECORDS"",""GLACIERS"",""TOPOGRAPHY""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",14,2026-12-07T10:00:36
+pangaea_288eff8009e8,"{""v"":1,""keywords"":[""ICE CORE RECORDS"",""GLACIERS"",""TERRAIN ELEVATION""],""free_keywords"":[],""note"":""口径修订(v1.1)：父子同概念取子（§5.1）；原 note：补标：原标 0 词（原 note：描述不可读）""}",14,2026-12-07T10:00:36
 stac_1b9fd0c5fbe0,"{""v"":1,""keywords"":[""MAXIMUM/MINIMUM TEMPERATURE"",""PRECIPITATION"",""EMISSIONS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",15,2026-12-07T10:00:36
 stac_15dc02c63ba6,"{""v"":1,""keywords"":[""SEA ICE"",""MICROWAVE""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",19,2026-12-07T10:00:36
 stac_22b52a7991d4,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——图集类产品，仅描述社区监测活动，无具体变量（原 note：描述不可读）""}",15,2026-12-07T10:00:36
@@ -148,7 +148,7 @@ usgs_909a327d6bfe,"{""v"":1,""keywords"":[""PALEOCLIMATE RECONSTRUCTIONS"",""PER
 usgs_2e55b2766ca3,"{""v"":1,""keywords"":[""FORESTS""],""free_keywords"":[],""note"":""less than 3""}",13,2026-12-04T18:20:19
 usgs_296921b85a76,"{""v"":1,""keywords"":[""VEGETATION INDEX""],""free_keywords"":[],""note"":""less than 3；原标注有误：删父节点 VEGETATION（VEGETATION INDEX 已在其下）（2026-12-07 机械问题复核）""}",22,2026-12-07T10:06:40
 usgs_03906cbf1312,"{""v"":1,""keywords"":[""RIVER"",""BATHYMETRY"",""WATERSHED/DRAINAGE BASIN""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",17,2026-12-07T10:00:36
-usgs_175ee411f5c9,"{""v"":1,""keywords"":[""ECOSYSTEMS""],""free_keywords"":[],""note"":""less than 3""}",13,2026-12-04T18:21:11
+usgs_175ee411f5c9,"{""v"":1,""keywords"":[""SHRUBLAND/SCRUB""],""free_keywords"":[],""note"":""口径修订(v1.1)：父子同概念取子（§5.1）；原 note：less than 3""}",13,2026-12-04T18:21:11
 usgs_2037bcac90fd,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——ScienceBase 社区主页，仅泛述水文数据，无具体变量（原 note：描述不可读）""}",10,2026-12-07T10:00:36
 usgs_d362f6fdb527,"{""v"":1,""keywords"":[""LAND USE/LAND COVER""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",8,2026-12-07T10:00:36
 usgs_12fd7a9cb299,"{""v"":1,""keywords"":[],""free_keywords"":[],""note"":""补标复核：仍 0 词——标题为地名缩写 Galena MOA / Nowitna NWR、无描述（原 note：仅标题）""}",6,2026-12-07T10:00:36
@@ -167,7 +167,7 @@ zenodo_28dd03c7d0ef,"{""v"":1,""keywords"":[""FUNGI"",""GRASSLANDS""],""free_key
 zenodo_14a323cb47f6,"{""v"":1,""keywords"":[""INSECTS""],""free_keywords"":[],""note"":""less than 3""}",15,2026-12-04T18:25:15
 zenodo_288f6190cbfa,"{""v"":1,""keywords"":[""MARINE ECOSYSTEMS""],""free_keywords"":[],""note"":""原标注有误：删父节点 ECOSYSTEMS；MARINE 是湿地类型、与 MARINE ECOSYSTEMS 重复，删（2026-12-07 机械问题复核）""}",23,2026-12-07T10:06:40
 zenodo_05944e4eb381,"{""v"":1,""keywords"":[""PRECIPITATION"",""MACHINE LEARNING MODELS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",10,2026-12-07T10:00:36
-zenodo_06ea7df74623,"{""v"":1,""keywords"":[""DENSITY""],""free_keywords"":[],""note"":""less than 3""}",11,2026-12-04T18:26:00
+zenodo_06ea7df74623,"{""v"":1,""keywords"":[""PRECIPITATION""],""free_keywords"":[],""note"":""口径修订(v1.1)：描述为空，标题明写 precipitation datasets（§7 仅标题）；原 note：口径修订(v1.1)：描述为空，DENSITY 无依据（§4.2）；原 note：less than 3""}",11,2026-12-04T18:26:00
 zenodo_2d8a8b12ce97,"{""v"":1,""keywords"":[""SEA ICE"",""TELECONNECTIONS"",""AIR TEMPERATURE""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：描述不可读）""}",13,2026-12-07T10:00:36
 zenodo_020439b764ff,"{""v"":1,""keywords"":[""CARBON DIOXIDE"",""SEA SURFACE TEMPERATURE""],""free_keywords"":[],""note"":""less than 3""}",26,2026-12-04T18:26:39
 zenodo_1e791ddf656a,"{""v"":1,""keywords"":[""GLACIERS"",""GLACIER THICKNESS/ICE SHEET THICKNESS"",""MOUNTAINS"",""NEURAL NETWORKS""],""free_keywords"":[],""note"":""补标：原标 0 词（原 note：仅标题）""}",10,2026-12-07T10:00:36
