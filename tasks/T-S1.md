@@ -90,7 +90,7 @@ pangaea_xxx,"{""v"":1,""keywords"":[""SEA ICE"",""ICE THICKNESS""],""free_keywor
 - [ ] 三份 CSV 都存在，各 200 行
 - [ ] 合起来覆盖 300 个不同的 `record_id`，每人恰好 200 条
 - [ ] 每条记录恰好被**两个人**标过（`GROUP BY record_id HAVING COUNT(*)=2`）
-- [ ] 抽查 20 行：`keywords` 全大写、3–8 个、没有 `EARTH SCIENCE`
+- [ ] 抽查 20 行：`keywords` 全大写、1–8 个（12-07 起下限由 3 改为 1，见 D14）、没有 `EARTH SCIENCE`
 - [ ] `note` 为空的记录占多数（说明大部分不需要特别说明）
 - [ ] 每人的平均标注耗时记录在 PR 里（用于分析标注成本）
 
