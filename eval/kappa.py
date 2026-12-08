@@ -95,20 +95,21 @@ def load_labels(path: str) -> dict[str, dict]:
     return out
 
 
-def _sets(rec: dict, keywords_only: bool) -> set[str]:
-    return set(rec["kw"]) if keywords_only else set(rec["kw"]) | set(rec["free"])
+def _sets(rec: dict, use_free: bool = False) -> set[str]:
+    """主口径只用 keywords；free 只进敏感性口径（D17）。"""
+    return set(rec["kw"]) | (set(rec["free"]) if use_free else set())
 
 
-def kappa_pair(recs_a: dict, recs_b: dict, vocab: list[str], keywords_only: bool = False) -> dict:
-    """在公共记录上算 Cohen's Kappa。"""
+def kappa_pair(recs_a: dict, recs_b: dict, domain, use_free: bool = False) -> dict:
+    """在公共记录上算 Cohen's Kappa。domain 是判定词域（主口径 = 全词表）。"""
     ids = sorted(set(recs_a) & set(recs_b))
     n = len(ids)
-    v = len(vocab)
-    vocab_set = set(vocab)
+    d = set(domain)
+    v = len(d)
     both1 = both0 = a1b0 = a0b1 = 0
     for rid in ids:
-        sa = _sets(recs_a[rid], keywords_only) & vocab_set
-        sb = _sets(recs_b[rid], keywords_only) & vocab_set
+        sa = _sets(recs_a[rid], use_free) & d
+        sb = _sets(recs_b[rid], use_free) & d
         inter = len(sa & sb)
         union = len(sa | sb)
         both1 += inter
@@ -123,6 +124,21 @@ def kappa_pair(recs_a: dict, recs_b: dict, vocab: list[str], keywords_only: bool
     kappa = (po - pe) / (1 - pe) if abs(1 - pe) > 1e-12 else 0.0
     return {"n_records": n, "po": round(po, 6), "kappa": round(kappa, 4),
             "pa": round(pa, 6), "pb": round(pb, 6), "units": total}
+
+
+def jaccard_mean(recs_a: dict, recs_b: dict) -> float:
+    """逐条 Jaccard 的均值（人能读懂的"平均重合多少"）。
+
+    两边都空时记 1.0 —— 该条两人判断一致，不该把分母丢掉。
+    """
+    vals = []
+    for rid in sorted(set(recs_a) & set(recs_b)):
+        sa, sb = _sets(recs_a[rid]), _sets(recs_b[rid])
+        if not sa and not sb:
+            vals.append(1.0)
+            continue
+        vals.append(len(sa & sb) / len(sa | sb))
+    return round(sum(vals) / len(vals), 4) if vals else 0.0
 
 
 def _is_ancestor(a: str, b: str, paths: dict[str, list[str]]) -> bool:
@@ -153,14 +169,17 @@ def classify(only_a: set[str], only_b: set[str], sa: set[str], sb: set[str],
 
 def build(recs: dict[str, dict], vocab: list[str], paths: dict[str, list[str]],
           divergence_rows: list[dict]) -> dict:
-    pairs = []
+    # 敏感性口径的词域：全词表 ∪ 所有出现过的自由词（自由词按定义不在 GCMD 里，必须扩域才有列）
+    free_domain = set(vocab) | {w for r in recs.values() for rec in r.values() for w in rec["free"]}
+    pairs, sens_pairs = [], []
     for a, b in combinations(sorted(recs), 2):
         res = kappa_pair(recs[a], recs[b], vocab)
+        res["agreement"] = jaccard_mean(recs[a], recs[b])
         ids = sorted(set(recs[a]) & set(recs[b]))
         disagree = []
         for rid in ids:
-            sa = _sets(recs[a][rid], False)
-            sb = _sets(recs[b][rid], False)
+            sa = _sets(recs[a][rid])
+            sb = _sets(recs[b][rid])
             if sa == sb:
                 continue
             only_a, only_b = sa - sb, sb - sa
@@ -177,20 +196,33 @@ def build(recs: dict[str, dict], vocab: list[str], paths: dict[str, list[str]],
                 "只在一侧出现的词": "; ".join(sorted(only_a | only_b)),
                 "类型": t,
             })
-        res.update({"a": a, "b": b, "n": res["n_records"], "agreement": res["po"],
-                    "disagree": disagree})
+        res.update({"a": a, "b": b, "n": res["n_records"], "disagree": disagree})
         pairs.append(res)
+        s = kappa_pair(recs[a], recs[b], free_domain, use_free=True)
+        sens_pairs.append({"a": a, "b": b, "kappa": s["kappa"], "po": s["po"]})
     kappas = sorted(p["kappa"] for p in pairs)
+    sens_k = sorted(p["kappa"] for p in sens_pairs)
     med = kappas[len(kappas) // 2] if len(kappas) % 2 else \
         round((kappas[len(kappas) // 2 - 1] + kappas[len(kappas) // 2]) / 2, 4)
     return {
         "vocab_size": len(vocab),
+        "label_set": "keywords (controlled only)",
+        "normalization": "lower + [^a-z0-9\\s/] -> space + collapse-ws",
         "granularity": GRANULARITY,
         "threshold": THRESHOLD,
         "pairs": pairs,
         "median": med,
         "min": min(kappas),
         "passed": min(kappas) >= THRESHOLD,
+        "sensitivity": {
+            "including_free": {
+                "label_set": "keywords ∪ free_keywords",
+                "vocab_size": len(free_domain),
+                "pairs": sens_pairs,
+                "median": sens_k[len(sens_k) // 2],
+                "min": min(sens_k),
+            }
+        },
         "fleiss": None,
         "fleiss_reason": FLEISS_REASON,
     }
@@ -231,11 +263,6 @@ def main() -> None:
 
     rows: list[dict] = []
     result = build(recs, vocab, paths, rows)
-    result["sensitivity"] = {
-        "keywords_only": {p["a"] + "|" + p["b"]: p["kappa"] for p in
-                          (dict(kappa_pair(recs[x], recs[y], vocab, True), a=x, b=y)
-                           for x, y in combinations(sorted(recs), 2))}
-    }
 
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as f:
