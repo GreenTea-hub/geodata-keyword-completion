@@ -36,8 +36,8 @@ dryad_3f9f2d15bd3c,"{""v"": 1, ""keywords"": [""PRECIPITATION"", ""SURFACE WATER
 csw_82a600ad1cfe,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""地图服务，只说明是海洋化学气候态数据""}",24,2026-12-04T17:48:31
 csw_c83387a5bae3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，WCS 服务，只支撑水深一个主题""}",24,2026-12-04T17:48:31
 csw_830aabc17d0d,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，WFS 服务，只支撑水深一个主题""}",25,2026-12-04T17:48:31
-csw_565ef66823ec,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""口径修订后改：仅标题：EMODnet 地图服务，无法判断数据主题，只能上溯到海洋（WMS 服务端点，原始关键词只有 WFS/WMS/GEOSERVER，无学科信息）""}",29,2026-12-04T17:48:31
-csw_ec7e0c1fe97d,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""口径修订后改：仅标题：HCMR 要素服务，无学科主题信息（WFS 服务端点，原始关键词只有 WFS/WMS/GEOSERVER，无学科信息）""}",27,2026-12-04T17:48:31
+csw_565ef66823ec,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""Topic 级保留（§5.2 例外）：词表无更具体子节点可用""}",29,2026-12-04T17:48:31
+csw_ec7e0c1fe97d,"{""v"": 1, ""keywords"": [""OCEANS""], ""free_keywords"": [], ""note"": ""Topic 级保留（§5.2 例外）：词表无更具体子节点可用""}",27,2026-12-04T17:48:31
 csw_b18bcc64bfd3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题，海洋水深要素服务""}",30,2026-12-04T17:48:31
 csw_11d53af8d360,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""仅标题，海洋化学 CDI 要素服务""}",28,2026-12-04T17:48:31
 csw_3ef4ed894987,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [], ""note"": ""海洋化学观测要素服务，按 P36 词表分层""}",38,2026-12-04T17:48:31
@@ -181,7 +181,7 @@ zenodo_01e769765527,"{""v"": 1, ""keywords"": [""OCEAN CURRENTS""], ""free_keywo
 zenodo_122d41ad69a3,"{""v"": 1, ""keywords"": [""OCEAN CIRCULATION""], ""free_keywords"": [""exoplanet"", ""habitable zone""], ""note"": ""系外行星海洋环流模拟，GCMD 无行星科学对应词""}",90,2026-12-04T17:48:34
 zenodo_09ba0d4f34d8,"{""v"": 1, ""keywords"": [""NITRATE""], ""free_keywords"": [""ocean observatory""], ""note"": ""单一变量长时间序列：硝酸盐传感器数据""}",84,2026-12-04T17:48:34
 zenodo_a7e25031ff10,"{""v"": 1, ""keywords"": [""GLACIER MASS BALANCE/ICE SHEET MASS BALANCE""], ""free_keywords"": [""equilibrium-line altitude""], ""note"": ""冰川平衡线高度比值估算，GCMD 无 ELA 专指词""}",88,2026-12-04T17:48:34
-zenodo_81f9c88def7d,"{""v"": 1, ""keywords"": [""PALEOCLIMATE""], ""free_keywords"": [""proxy data"", ""data synthesis""], ""note"": ""口径修订后改：研讨会报告，主题是古气候代用资料整编（词表无 PROXY 相关子节点，研讨会报告只到古气候）""}",77,2026-12-04T17:48:34
+zenodo_81f9c88def7d,"{""v"": 1, ""keywords"": [""PALEOCLIMATE""], ""free_keywords"": [""proxy data"", ""data synthesis""], ""note"": ""Topic 级保留（§5.2 例外）：词表无更具体子节点可用""}",77,2026-12-04T17:48:34
 zenodo_061e7b4928b7,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""machining""], ""note"": ""车削加工温度场与切削力数据，非地球科学主题""}",28,2026-12-04T17:48:34
 zenodo_1fba5d70ed58,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题「循环控温方法」，无法判断主题""}",25,2026-12-04T17:48:34
 zenodo_21e00f11592c,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""archaeology"", ""artifact""], ""note"": ""考古器物三维模型记录，GCMD 无考古类词""}",80,2026-12-04T17:48:34
