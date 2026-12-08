@@ -5,15 +5,15 @@
   "pairs": [
     {
       "n_records": 100,
-      "po": 0.999398,
-      "kappa": 0.4374,
+      "po": 0.999441,
+      "kappa": 0.4779,
       "pa": 0.000699,
       "pb": 0.000371,
       "units": 277500,
       "a": "QRF",
       "b": "WWT",
       "n": 100,
-      "agreement": 0.999398,
+      "agreement": 0.999441,
       "disagree": [
         {
           "record_id": "csw_11d53af8d360",
@@ -352,15 +352,13 @@
         },
         {
           "record_id": "dryad_0ad5d0c8747f",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "animals/invertebrates",
             "stable isotopes",
             "trophic dynamics"
           ],
           "b_only": [
             "amino acid isotope",
-            "amphipods",
             "trophic position"
           ]
         },
@@ -396,15 +394,13 @@
         },
         {
           "record_id": "dryad_178c9cdaa950",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "population dynamics",
-            "reptiles"
+            "population dynamics"
           ],
           "b_only": [
             "body size decline",
-            "islands",
-            "sea turtles"
+            "islands"
           ]
         },
         {
@@ -555,13 +551,11 @@
         },
         {
           "record_id": "dryad_3d6dc9ef6329",
-          "type": "granularity",
+          "type": "different_subtree",
           "a_only": [
-            "paleoclimate",
-            "sea surface temperature"
+            "sediments"
           ],
           "b_only": [
-            "sea surface temperature anomaly",
             "sediment core",
             "storm frequency"
           ]
@@ -775,14 +769,12 @@
         },
         {
           "record_id": "gbif_1b34306c58b0",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "animals/invertebrates",
             "rivers/streams"
           ],
           "b_only": [
             "algae",
-            "insects",
             "macroinvertebrate"
           ]
         },
@@ -891,12 +883,9 @@
         },
         {
           "record_id": "pangaea_0cf5b697071b",
-          "type": "granularity",
-          "a_only": [
-            "crustaceans"
-          ],
+          "type": "other",
+          "a_only": [],
           "b_only": [
-            "decapods",
             "thermal tolerance"
           ]
         },
@@ -925,15 +914,13 @@
         },
         {
           "record_id": "pangaea_178d117f7236",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "birds",
             "sea ice",
             "species distribution"
           ],
           "b_only": [
             "foraging",
-            "penguins",
             "satellite telemetry"
           ]
         },
@@ -981,15 +968,15 @@
     },
     {
       "n_records": 100,
-      "po": 0.9992,
-      "kappa": 0.4123,
+      "po": 0.999229,
+      "kappa": 0.4335,
       "pa": 0.000728,
       "pb": 0.000634,
       "units": 277500,
       "a": "QRF",
       "b": "XJH",
       "n": 100,
-      "agreement": 0.9992,
+      "agreement": 0.999229,
       "disagree": [
         {
           "record_id": "pangaea_0542c6bb22aa",
@@ -1174,8 +1161,7 @@
           "type": "one_empty",
           "a_only": [
             "coupled climate models",
-            "earth system model",
-            "ssp5 8 5"
+            "earth system model"
           ],
           "b_only": []
         },
@@ -1323,15 +1309,12 @@
         },
         {
           "record_id": "usgs_0daa344d938d",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "alpine/tundra",
             "habitat conversion/fragmentation",
             "montane habitats"
           ],
-          "b_only": [
-            "subalpine"
-          ]
+          "b_only": []
         },
         {
           "record_id": "usgs_0dc332a85694",
@@ -1359,16 +1342,6 @@
             "land management"
           ],
           "b_only": []
-        },
-        {
-          "record_id": "usgs_1681235dbba2",
-          "type": "granularity",
-          "a_only": [
-            "climate change responses"
-          ],
-          "b_only": [
-            "climate adaptation"
-          ]
         },
         {
           "record_id": "usgs_1727821103fd",
@@ -1480,16 +1453,6 @@
           ],
           "b_only": [
             "vegetation"
-          ]
-        },
-        {
-          "record_id": "usgs_2ae35b4ea24b",
-          "type": "granularity",
-          "a_only": [
-            "ground water"
-          ],
-          "b_only": [
-            "subsurface flow"
           ]
         },
         {
@@ -1651,8 +1614,7 @@
           "type": "granularity",
           "a_only": [
             "floe fragmentation",
-            "sea ice",
-            "sentinel 1 sar"
+            "sea ice"
           ],
           "b_only": [
             "ice deformation"
@@ -1761,7 +1723,7 @@
           "record_id": "zenodo_11cc1498de94",
           "type": "one_empty",
           "a_only": [
-            "agriculture",
+            "cropping systems",
             "droughts",
             "dryland farming"
           ],
@@ -1816,15 +1778,13 @@
         },
         {
           "record_id": "zenodo_1e791ddf656a",
-          "type": "granularity",
+          "type": "other",
           "a_only": [
-            "glacier thickness change",
-            "machine learning models"
+            "glacier thickness change"
           ],
           "b_only": [
             "glacier thickness/ice sheet thickness",
-            "mountains",
-            "neural networks"
+            "mountains"
           ]
         },
         {
@@ -2854,15 +2814,15 @@
       ]
     }
   ],
-  "median": 0.4374,
-  "min": 0.4123,
+  "median": 0.4779,
+  "min": 0.4335,
   "passed": false,
   "fleiss": null,
   "fleiss_reason": "轮转双标设计（1-100 XJH+WWT / 101-200 WWT+QRF / 201-300 XJH+QRF），三人全标重叠 0 条，Fleiss 不可算",
   "sensitivity": {
     "keywords_only": {
-      "QRF|WWT": 0.4322,
-      "QRF|XJH": 0.4156,
+      "QRF|WWT": 0.4779,
+      "QRF|XJH": 0.4335,
       "WWT|XJH": 0.5845
     }
   }
