@@ -216,6 +216,38 @@ def next_record():
     db = get_db()
     done, total = annotator_queue_stats(db, annotator)
 
+    # 跳到指定记录（回改已标的条目）：?q=12 按 seq，?q=csw_xxx 按 record_id。
+    # 只允许跳自己队列里的记录 —— 否则会把标注写到别人负责的区间，导出时又被过滤掉，
+    # 标了等于白标。跳转不排除已标注记录（/annotate 本来就是 upsert）。
+    want = (request.args.get("q") or "").strip()
+    if want:
+        sql = ("SELECT p.seq, p.record_id, p.annotators, p.title, p.description, "
+               "       p.source_adapter, p.data_type, p.has_description "
+               f"FROM v_pending p WHERE {annotator_filter_sql()}")
+        if want.isdigit():
+            row = db.execute(sql + " AND p.seq = ?", (annotator, int(want))).fetchone()
+        else:
+            row = db.execute(sql + " AND p.record_id = ?", (annotator, want)).fetchone()
+        if row is None:
+            return fail(f"你的队列里没有这条：{want}", status=404)
+        return jsonify({
+            "ok": True,
+            "finished": False,
+            "seq": row["seq"],
+            "record_id": row["record_id"],
+            "title": row["title"] or "",
+            "description": row["description"] or "",
+            "source_adapter": row["source_adapter"],
+            "data_type": row["data_type"],
+            "has_description": row["has_description"],
+            "annotators": row["annotators"],
+            "suggest_enabled": suggest,
+            "suggestions": suggestions_for(db, row["record_id"]) if suggest else [],
+            "done": done,
+            "total": total,
+            "jumped": True,
+        })
+
     row = db.execute(
         "SELECT p.seq, p.record_id, p.annotators, p.title, p.description, "
         "       p.source_adapter, p.data_type, p.has_description "

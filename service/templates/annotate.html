@@ -79,6 +79,10 @@
   <div class="brand">关键词补全 · 标注台<span class="tag">T-C4</span></div>
   <div class="who">
     <span class="counter" id="counter">— / —</span>
+    <label>跳到
+      <input type="text" id="jumpBox" placeholder="序号 或 record_id"
+             style="width:150px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;font:inherit">
+    </label>
     <label>标注人
       <select id="annotator">
         {% for a in annotators %}<option value="{{ a }}">{{ a }}</option>{% endfor %}
@@ -163,7 +167,7 @@ const counter = el('counter'), meta = el('meta'), title = el('title'),
       desc = el('desc'), descWrap = el('descWrap'), descEmpty = el('descEmpty'),
       kwBox = el('keywords'), freeBox = el('freeKeywords'), noteBox = el('note'),
       statusEl = el('status'), submitBtn = el('submitBtn'), traceLink = el('traceLink'),
-      backBtn = el('backBtn'), revisitBar = el('revisitBar'),
+      backBtn = el('backBtn'), revisitBar = el('revisitBar'), jumpBox = el('jumpBox'),
       suggestToggle = el('suggestToggle'), suggestList = el('suggestList'),
       toastEl = el('toast'), annSel = el('annotator');
 
@@ -438,6 +442,42 @@ suggestToggle.addEventListener('change', async () => {
   }
 });
 submitBtn.addEventListener('click', submit);
+// 跳到指定记录（seq 或 record_id）：回改已标条目用。跳过去会带出上次的标注。
+async function jumpTo() {
+  const q = jumpBox.value.trim();
+  if (!q || state.busy) return;
+  // 先入栈，跳过去之后「上一条」还能回来
+  const cur = state.record;
+  if (cur && cur.record_id && !cur.finished) {
+    state.history.push(cur);
+    if (state.history.length > 50) state.history.shift();
+  }
+  state.busy = true;
+  submitBtn.disabled = true;
+  updateBackBtn();
+  setStatus('跳转中…', 'muted');
+  try {
+    const d = await api('/next?' + new URLSearchParams({ annotator: annSel.value, q }).toString());
+    const rec = await api('/record/' + encodeURIComponent(d.record_id));
+    const mine = (rec.annotations || []).find(a => a.annotator === annSel.value);
+    renderRecord(d, {
+      prefill: mine ? mine.label : null,
+      revisit: !!mine,
+      keepStatus: true,
+      baseSeconds: mine && mine.seconds ? mine.seconds : 0,
+    });
+    setStatus(mine ? `已跳到 seq ${d.seq}（已标过，改完重新提交）` : `已跳到 seq ${d.seq}`,
+              mine ? 'warn' : 'ok');
+    jumpBox.value = '';
+  } catch (e) {
+    setStatus('跳转失败：' + e.message, 'bad');
+  } finally {
+    state.busy = false;
+    submitBtn.disabled = !!(state.record && state.record.finished);
+    updateBackBtn();
+  }
+}
+jumpBox.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); jumpTo(); } });
 backBtn.addEventListener('click', goBack);
 document.addEventListener('keydown', (e) => {
   if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') submit();
