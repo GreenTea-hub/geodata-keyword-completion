@@ -421,7 +421,13 @@ def main() -> None:
     con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
 
     gcmd = build_gcmd(a.gcmd, os.path.join(a.root, "assets", "gcmd.json"))
-    build_mapping(con, gcmd, os.path.join(a.root, "assets", "mapping.csv"))
+    # mapping.csv 已归 A7 维护（v2，987 行 + 表头）。这里再写一次会把它静默退回 v1 的 1,362 行，
+    # 而且不报错（D10/D13）。已有文件就跳过；要重建请用 assets/build_mapping_v2.py。
+    mapping_path = os.path.join(a.root, "assets", "mapping.csv")
+    if os.path.exists(mapping_path):
+        log("[skip] assets/mapping.csv 已存在（A7 维护），build_assets 不覆盖")
+    else:
+        build_mapping(con, gcmd, mapping_path)
     build_fixture(con, os.path.join(a.root, "data", "fixture_50.json"))
     build_sample(con, os.path.join(a.root, "data", "sample_300.csv"))
     con.close()
