@@ -1,0 +1,266 @@
+record_id,谁,标了什么,另一边标了什么,只在一侧出现的词,类型
+csw_11d53af8d360,QRF|WWT,ocean chemistry,,ocean chemistry,one_empty
+csw_2888d7fd7506,QRF|WWT,bathymetry,bathymetry; marine data,marine data,other
+csw_3ef4ed894987,QRF|WWT,ocean chemistry,marine chemistry; ocean chemistry,marine chemistry,other
+csw_565ef66823ec,QRF|WWT,oceans,,oceans,one_empty
+csw_82a600ad1cfe,QRF|WWT,ocean chemistry,chemical data; ocean chemistry; ocean climatology,chemical data; ocean climatology,other
+csw_b18bcc64bfd3,QRF|WWT,bathymetry,bathymetry; marine data,marine data,other
+csw_ec7e0c1fe97d,QRF|WWT,oceans,,oceans,one_empty
+dcat_0099982405e6,QRF|WWT,animal science; cattle/sheep,,animal science; cattle/sheep,one_empty
+dcat_01d1c57529ce,QRF|WWT,water table,groundwater level,groundwater level; water table,other
+dcat_030e622edd7a,QRF|WWT,conservation; land management; natural monuments,natural monument; protected area,conservation; land management; natural monument; natural monuments; protected area,other
+dcat_05d565fa1755,QRF|WWT,economic resources,,economic resources,one_empty
+dcat_06c2b1eb3d44,QRF|WWT,vegetation,vegetation analysis,vegetation; vegetation analysis,other
+dcat_086bceb2e508,QRF|WWT,conservation; water management,protected area; water protection,conservation; protected area; water management; water protection,other
+dcat_0965260f8b90,QRF|WWT,water table,groundwater level,groundwater level; water table,other
+dcat_11d88db687ae,QRF|WWT,coastal; water temperature,bathing water; water temperature,bathing water; coastal,other
+dcat_1291d9622778,QRF|WWT,transportation,,transportation,one_empty
+dcat_129a3e0045aa,QRF|WWT,precipitation amount; rain,precipitation; radar rainfall,precipitation; precipitation amount; radar rainfall; rain,granularity
+dcat_16aa5d927514,QRF|WWT,water table,groundwater level,groundwater level; water table,other
+dcat_1e12c58e2625,QRF|WWT,economic resources,,economic resources,one_empty
+dcat_200d307ce23d,QRF|WWT,land use/land cover change; vegetation cover,land use change; national park,land use change; land use/land cover change; national park; vegetation cover,other
+dcat_208e05da2c78,QRF|WWT,land use/land cover; racecourse,,land use/land cover; racecourse,one_empty
+dcat_20b2ae57de48,QRF|WWT,animal science; cattle/sheep,,animal science; cattle/sheep,one_empty
+dcat_2415809fc412,QRF|WWT,sea cliffs; vegetation,cliff vegetation; vegetation,cliff vegetation; sea cliffs,other
+dcat_2ac85ab9420b,QRF|WWT,water temperature; wave height; weather forecast,ocean forecast; tides; weather forecast,ocean forecast; tides; water temperature; wave height,other
+dcat_2acfa7c834c9,QRF|WWT,bacteria/archaea; mid infrared spectroscopy; ultrasound,bacteria; infrared spectroscopy,bacteria; bacteria/archaea; infrared spectroscopy; mid infrared spectroscopy; ultrasound,other
+dcat_3cc260ec1fa4,QRF|WWT,acenaphthene; contaminants; sediments,acenaphthene; sediment,contaminants; sediment; sediments,other
+dcat_3f1a2f11f17e,QRF|WWT,soil classification,soil body; soil classification; soil map,soil body; soil map,other
+dcat_487850e33a97,QRF|WWT,ground water,groundwater monitoring,ground water; groundwater monitoring,other
+dcat_6319870f43cb,QRF|WWT,transportation; urban areas,,transportation; urban areas,one_empty
+dcat_7375a11b5913,QRF|WWT,soil moisture,neutron probe; soil moisture,neutron probe,other
+dcat_80c97e02838c,QRF|WWT,renewable energy infrastructure; wind farm,wind farm,renewable energy infrastructure,other
+dcat_82cf4c72d658,QRF|WWT,pore water content; sediments,pore water; sediment water content,pore water; pore water content; sediment water content; sediments,other
+dcat_a62421469a97,QRF|WWT,transportation; urban areas,,transportation; urban areas,one_empty
+dcat_e647c83b7c19,QRF|WWT,land management; land use/land cover,,land management; land use/land cover,one_empty
+dryad_028bfa7d0b6e,QRF|WWT,social behavior; wildfires,wildfires,social behavior,other
+dryad_0ad5d0c8747f,QRF|WWT,animals/invertebrates; stable isotopes; trophic dynamics,amino acid isotope; amphipods; trophic position,amino acid isotope; amphipods; animals/invertebrates; stable isotopes; trophic dynamics; trophic position,granularity
+dryad_0bdd1cb57527,QRF|WWT,air temperature; animal phenological changes; birds,birds,air temperature; animal phenological changes,other
+dryad_13d763a5838c,QRF|WWT,conifers; forests; population genetics/genomics,conifers; forests; genetic diversity,genetic diversity; population genetics/genomics,other
+dryad_167be18a311a,QRF|WWT,microbiome; soils; viruses,dna; fungi; microbiome; viruses,dna; fungi; soils,different_subtree
+dryad_178c9cdaa950,QRF|WWT,population dynamics; reptiles,body size decline; islands; sea turtles,body size decline; islands; population dynamics; reptiles; sea turtles,granularity
+dryad_1a393d3e7810,QRF|WWT,arthropods; droughts; grasslands; nitrogen,arthropods; grasslands; plants,droughts; nitrogen; plants,different_subtree
+dryad_1a5c761b6d07,QRF|WWT,amphibians; population genetics/genomics,islands; phylogeography; toad,amphibians; islands; phylogeography; population genetics/genomics; toad,different_subtree
+dryad_1c140c3d08b3,QRF|WWT,land use/land cover; microplastic; plastic mulch; soils,soils,land use/land cover; microplastic; plastic mulch,other
+dryad_1e78e7323c18,QRF|WWT,bacteria/archaea; fungi; soils; vegetation cover,bacteria/archaea; fungi; operational taxonomic unit otu; vegetation cover,operational taxonomic unit otu; soils,different_subtree
+dryad_2016cd1533bb,QRF|WWT,animal phenological changes; birds,birds,animal phenological changes,other
+dryad_22259ee63293,QRF|WWT,endangered species; mammals; precipitation,biomass; grazing; wildlife population,biomass; endangered species; grazing; mammals; precipitation; wildlife population,different_subtree
+dryad_24370abd0822,QRF|WWT,freeze/frost; plants; snow cover,biomass; freezing tolerance; legume; plants,biomass; freeze/frost; freezing tolerance; legume; snow cover,different_subtree
+dryad_254a5ecb7ac4,QRF|WWT,manual dexterity; public health; thermal comfort,body cooling; thermal comfort,body cooling; manual dexterity; public health,other
+dryad_285c88f21792,QRF|WWT,forests; plants; population genetics/genomics,dna; genetic diversity; plants; rare species,dna; forests; genetic diversity; population genetics/genomics; rare species,different_subtree
+dryad_2b6a1d360326,QRF|WWT,benthic; coastal; community dynamics,benthic; coastal; reef,community dynamics; reef,other
+dryad_3282c6bbfd18,QRF|WWT,discharge/flow; fish; rivers/streams,fish; river discharge; stock recruitment,discharge/flow; river discharge; rivers/streams; stock recruitment,other
+dryad_358658fe52d0,QRF|WWT,animals/invertebrates; bacteria/archaea; parasitism,parasitism,animals/invertebrates; bacteria/archaea,other
+dryad_3d3d286a8d15,QRF|WWT,insects; land use/land cover; pollinator species,insects; pollen; protein,land use/land cover; pollen; pollinator species; protein,different_subtree
+dryad_3d6dc9ef6329,QRF|WWT,paleoclimate; sea surface temperature; tropical cyclones,sea surface temperature anomaly; sediment core; storm frequency; tropical cyclones,paleoclimate; sea surface temperature; sea surface temperature anomaly; sediment core; storm frequency,granularity
+dryad_3f9f2d15bd3c,QRF|WWT,ground water; precipitation; surface water; watershed/drainage basin,hydrologic model; precipitation,ground water; hydrologic model; surface water; watershed/drainage basin,other
+dryad_b28edfff2e95,QRF|WWT,deserts; fire ecology; vegetation cover,deserts; plants; post fire recovery; shrubland,fire ecology; plants; post fire recovery; shrubland; vegetation cover,different_subtree
+dryad_fee4181443c7,QRF|WWT,birds; endangered species; population dynamics; urban lands,population viability; songbird; urban lands,birds; endangered species; population dynamics; population viability; songbird,other
+gbif_01e3b0acd354,QRF|WWT,birds; species distribution,birds; citizen science; nest box,citizen science; nest box; species distribution,other
+gbif_044d440dc4dd,QRF|WWT,grasslands; plants; taxonomy,asteraceae; plants; savannas; taxonomic revision,asteraceae; grasslands; savannas; taxonomic revision; taxonomy,other
+gbif_0552f842f791,QRF|WWT,conservation; vegetation cover; vegetation species,plants; vegetation species; vegetation survey,conservation; plants; vegetation cover; vegetation survey,different_subtree
+gbif_05cce9d05ecf,QRF|WWT,coastal; fish; species migration,manta ray; satellite telemetry,coastal; fish; manta ray; satellite telemetry; species migration,other
+gbif_0adfd4b01a42,QRF|WWT,forests; fungi; herbarium,fungi; herbarium; nothofagus forest,forests; nothofagus forest,other
+gbif_0b61c96d5645,QRF|WWT,insects; plants,butterfly; host plant,butterfly; host plant; insects; plants,other
+gbif_0b71187c0fb9,QRF|WWT,benthic; macroalgae seaweeds; species distribution,benthic; fjords; species distribution; vegetation,fjords; macroalgae seaweeds; vegetation,different_subtree
+gbif_1066a742fdc2,QRF|WWT,bacteria/archaea; geothermal temperature; sediments,amplicon sequencing; bacteria/archaea; geothermal sediment,amplicon sequencing; geothermal sediment; geothermal temperature; sediments,different_subtree
+gbif_12f86822536d,QRF|WWT,fish; taxonomy,lanternfish; new species,fish; lanternfish; new species; taxonomy,other
+gbif_149cb0a8e87e,QRF|WWT,carbon sequestration; coastal; seagrass,aquatic ecosystems; blue carbon; coastal; habitat restoration,aquatic ecosystems; blue carbon; carbon sequestration; habitat restoration; seagrass,different_subtree
+gbif_1568694fc091,QRF|WWT,fish; taxonomy,goby; islands; new species,fish; goby; islands; new species; taxonomy,different_subtree
+gbif_19ce32c64d6b,QRF|WWT,insects; taxonomy,braconid wasp; new species,braconid wasp; insects; new species; taxonomy,other
+gbif_1a47eb592af9,QRF|WWT,insects; taxonomy,mutualism; nymphal morphology; treehopper,insects; mutualism; nymphal morphology; taxonomy; treehopper,different_subtree
+gbif_1aca429e247c,QRF|WWT,macrofossils; mammals; paleontology,mammals; oligocene fossil; pollen,macrofossils; oligocene fossil; paleontology; pollen,different_subtree
+gbif_1b34306c58b0,QRF|WWT,animals/invertebrates; lake/pond; rivers/streams,algae; insects; lake/pond; macroinvertebrate,algae; animals/invertebrates; insects; macroinvertebrate; rivers/streams,granularity
+gbif_1f3f462e4539,QRF|WWT,fungi; plants,botanical observation; flora; fungi; plants,botanical observation; flora,other
+gbif_25cf52707454,QRF|WWT,conservation; insects; pollinator species,insects; pollinator species,conservation,other
+gbif_274ef84ec213,QRF|WWT,marine mammals; sea ice; species distribution,pack ice; seals/sea lions/walruses,marine mammals; pack ice; sea ice; seals/sea lions/walruses; species distribution,granularity
+gbif_293d258fb706,QRF|WWT,conservation; mammals; species distribution,mammal survey; mammals; protected species; species distribution,conservation; mammal survey; protected species,other
+gbif_2b5aa9e56ffc,QRF|WWT,herbarium; plants,herbarium; plant specimen,plant specimen; plants,other
+gbif_2e77b414bab9,QRF|WWT,coastal; fish; species migration,coastal; seasonal movement; white shark,fish; seasonal movement; species migration; white shark,other
+gbif_2f71fcf0c8d0,QRF|WWT,conservation; endangered species; plants,plants; rare plant; red list,conservation; endangered species; rare plant; red list,other
+gbif_338d3473fd93,QRF|WWT,lake/pond; phytoplankton; taxonomy,phytoplankton,lake/pond; taxonomy,other
+gbif_3775122aa1f3,QRF|WWT,mammals; species distribution,mammal survey; mammals; quarry; species distribution,mammal survey; quarry,other
+pangaea_066629d7460a,QRF|WWT,coastal; ocean acidification; plankton,coastal; nutrients; plankton,nutrients; ocean acidification,different_subtree
+pangaea_0cf5b697071b,QRF|WWT,crustaceans; haemolymph,decapods; haemolymph; thermal tolerance,crustaceans; decapods; thermal tolerance,granularity
+pangaea_0ef8af52c86a,QRF|WWT,coexistence approach; macrofossils; vegetation,megaflora; paleovegetation; vegetation,coexistence approach; macrofossils; megaflora; paleovegetation,other
+pangaea_122ac66e5a88,QRF|WWT,ice core records; stable isotopes,isotopes,ice core records; isotopes; stable isotopes,granularity
+pangaea_178d117f7236,QRF|WWT,birds; sea ice; species distribution,foraging; penguins; satellite telemetry,birds; foraging; penguins; satellite telemetry; sea ice; species distribution,granularity
+pangaea_188e551c96e0,QRF|WWT,dissolved oxygen; jellyfishes; ocean acidification,jellyfish; multiple stressors; oxygen,dissolved oxygen; jellyfish; jellyfishes; multiple stressors; ocean acidification; oxygen,different_subtree
+pangaea_2fa675077fa2,QRF|WWT,isotopes; oceanic basement; sulfur isotopes,ocean basement; sulfur isotope,isotopes; ocean basement; oceanic basement; sulfur isotope; sulfur isotopes,other
+pangaea_3b568b459651,QRF|WWT,glaciation; sediments; stratigraphic sequence,facies; sediment core,facies; glaciation; sediment core; sediments; stratigraphic sequence,different_subtree
+pangaea_0542c6bb22aa,QRF|XJH,grain size; sediments; x ray fluorescence,fluorescence,fluorescence; grain size; sediments; x ray fluorescence,different_subtree
+pangaea_1598b5479cbd,QRF|XJH,animals/invertebrates; species distribution; upwelling/downwelling,acoustic scattering; hydrography,acoustic scattering; animals/invertebrates; hydrography; species distribution; upwelling/downwelling,different_subtree
+pangaea_190e8f4b94e5,QRF|XJH,microfossils; pollen,vegetation,microfossils; pollen; vegetation,granularity
+pangaea_1c5d1b6f70e9,QRF|XJH,brown algae; ocean acidification; water temperature,brown algae; ocean acidification,water temperature,other
+pangaea_1d1801de7919,QRF|XJH,evapotranspiration; soil moisture,evapotranspiration; soil moisture; soils,soils,other
+pangaea_1f32a2b2ff13,QRF|XJH,coexistence approach; macrofossils; microfossils; pollen,macrofossils; paleoclimate reconstructions; sediments,coexistence approach; microfossils; paleoclimate reconstructions; pollen; sediments,different_subtree
+pangaea_288eff8009e8,QRF|XJH,glaciers; ice velocity; terrain elevation,glaciers; ice core records; terrain elevation,ice core records; ice velocity,different_subtree
+pangaea_2fe34e8dea09,QRF|XJH,sediments,sediment core; sediments,sediment core,other
+pangaea_436fa1c44a89,QRF|XJH,charcoal; pollen,fire history; pollen,charcoal; fire history,other
+pangaea_dd79f6385ac0,QRF|XJH,bacteria/archaea; benthic; sediments,benthic; coastal,bacteria/archaea; coastal; sediments,different_subtree
+pangaea_f75c96d68124,QRF|XJH,biological records; planktonic foraminifera; sediments; upwelling/downwelling,benthic; foraminifers; plankton,benthic; biological records; foraminifers; plankton; planktonic foraminifera; sediments; upwelling/downwelling,different_subtree
+stac_066227ea540c,QRF|XJH,mammals; species distribution; species distribution model,mammals; species distribution,species distribution model,other
+stac_09de5a6428dc,QRF|XJH,mammals; species distribution; species distribution model,mammals; species distribution,species distribution model,other
+stac_154f4ce2515f,QRF|XJH,mammals; species distribution; species distribution model,mammals; species distribution,species distribution model,other
+stac_15dc02c63ba6,QRF|XJH,sea ice concentration,microwave; sea ice,microwave; sea ice; sea ice concentration,different_subtree
+stac_1b9fd0c5fbe0,QRF|XJH,air temperature; coupled climate models; statistical downscaling models,emissions; maximum/minimum temperature; precipitation,air temperature; coupled climate models; emissions; maximum/minimum temperature; precipitation; statistical downscaling models,different_subtree
+stac_22b52a7991d4,QRF|XJH,community based monitoring; social behavior; traditional knowledge,,community based monitoring; social behavior; traditional knowledge,one_empty
+stac_360868a7d1c7,QRF|XJH,coupled climate models; earth system model; ssp5 8 5,,coupled climate models; earth system model; ssp5 8 5,one_empty
+stac_3b221411c626,QRF|XJH,mammals; species distribution; species distribution model,mammals; species distribution,species distribution model,other
+stac_8635bea025ab,QRF|XJH,air temperature; bioclimatic variable,air temperature,bioclimatic variable,other
+stac_bf623fe9293a,QRF|XJH,social behavior; subsistence harvest; traditional knowledge,coastal; fish,coastal; fish; social behavior; subsistence harvest; traditional knowledge,different_subtree
+stac_dbd089c4dfcc,QRF|XJH,air temperature; bioclimatic variable,air temperature,bioclimatic variable,other
+stac_fa7ec728c9c6,QRF|XJH,air temperature; bioclimatic variable,air temperature,bioclimatic variable,other
+usgs_03906cbf1312,QRF|XJH,bathymetry; rivers/streams,bathymetry; river; watershed/drainage basin,river; rivers/streams; watershed/drainage basin,different_subtree
+usgs_0635f7175645,QRF|XJH,coastal; iron; trace elements,eddies; nitrate; phytoplankton,coastal; eddies; iron; nitrate; phytoplankton; trace elements,different_subtree
+usgs_07115c629bc0,QRF|XJH,length of growing season; vegetation productivity,ecosystems; vegetation productivity,ecosystems; length of growing season,different_subtree
+usgs_0721453e97bb,QRF|XJH,biomass; flood plain; rivers/streams,biomass; runoff; water quality,flood plain; rivers/streams; runoff; water quality,different_subtree
+usgs_089bcd8abe27,QRF|XJH,soil moisture,soil moisture; soils,soils,other
+usgs_09292410e982,QRF|XJH,coastal; inundation; sea level,park; sea level; tides,coastal; inundation; park; tides,different_subtree
+usgs_09f6a1b9c33c,QRF|XJH,bioclimatic envelope; species distribution; vegetation,species distribution; species distribution models; vegetation,bioclimatic envelope; species distribution models,other
+usgs_0bad12de9024,QRF|XJH,hydrologic and terrestrial water cycle models; land use/land cover,hydrologic and terrestrial water cycle models; land use/land cover; stream,stream,other
+usgs_0d0a40e91224,QRF|XJH,dynamical downscaling models; precipitation; regional climate models,convection,convection; dynamical downscaling models; precipitation; regional climate models,different_subtree
+usgs_0daa344d938d,QRF|XJH,alpine/tundra; habitat conversion/fragmentation; montane habitats,subalpine,alpine/tundra; habitat conversion/fragmentation; montane habitats; subalpine,granularity
+usgs_0dc332a85694,QRF|XJH,coastal; salinity; vegetation,coastal; vegetation,salinity,other
+usgs_0f00da944acf,QRF|XJH,air temperature; evapotranspiration; precipitation; watershed/drainage basin,evapotranspiration; precipitation; runoff; watershed/drainage basin,air temperature; runoff,different_subtree
+usgs_12fd7a9cb299,QRF|XJH,conservation; land management,,conservation; land management,one_empty
+usgs_1681235dbba2,QRF|XJH,climate change responses; land management,climate adaptation; land management,climate adaptation; climate change responses,granularity
+usgs_1727821103fd,QRF|XJH,carbon dioxide; dissolved organic carbon; soils; vegetation,organic carbon; vegetation,carbon dioxide; dissolved organic carbon; organic carbon; soils,different_subtree
+usgs_175ee411f5c9,QRF|XJH,shrubland/scrub; vegetation cover,shrubland/scrub,vegetation cover,other
+usgs_19eeb1744b57,QRF|XJH,beaches; ground control point; structure from motion,beaches; park,ground control point; park; structure from motion,other
+usgs_1b5aa99427eb,QRF|XJH,drainage network; terrain elevation; watershed/drainage basin,drainage; lidar; terrain elevation,drainage; drainage network; lidar; watershed/drainage basin,different_subtree
+usgs_1cdda6c5e6a5,QRF|XJH,climate change responses; droughts; land management,droughts; land management,climate change responses,other
+usgs_2037bcac90fd,QRF|XJH,non contact sensing; surface water; unmanned aircraft system,,non contact sensing; surface water; unmanned aircraft system,one_empty
+usgs_2588eb79b4ca,QRF|XJH,coastal; wetlands,marsh; wetlands,coastal; marsh,different_subtree
+usgs_27f0519109dd,QRF|XJH,land use/land cover change; vegetation cover,vegetation,land use/land cover change; vegetation; vegetation cover,granularity
+usgs_283db06a895e,QRF|XJH,bacteria/archaea; nitrogen; vegetation cover,vegetation,bacteria/archaea; nitrogen; vegetation; vegetation cover,granularity
+usgs_296921b85a76,QRF|XJH,crop type; vegetation index,vegetation index,crop type,other
+usgs_2a8f9ef865bd,QRF|XJH,vegetation cover,vegetation,vegetation; vegetation cover,granularity
+usgs_2ae35b4ea24b,QRF|XJH,ground water; permafrost,permafrost; subsurface flow,ground water; subsurface flow,granularity
+usgs_2e3a5edb799e,QRF|XJH,forests; herbicide; right of way; vegetation,plants; vegetation,forests; herbicide; plants; right of way,different_subtree
+usgs_2e55b2766ca3,QRF|XJH,fire ecology; forests; vegetation productivity,forests,fire ecology; vegetation productivity,other
+usgs_3205640279be,QRF|XJH,arctic tundra; mammals; vegetation cover,arctic tundra; vegetation,mammals; vegetation; vegetation cover,granularity
+usgs_3510862530fe,QRF|XJH,precipitation; regional climate models; statistical downscaling models,precipitation anomalies; regional climate models,precipitation; precipitation anomalies; statistical downscaling models,granularity
+usgs_35fb04b5dedc,QRF|XJH,agricultural lands; evapotranspiration; water management,plants; vegetation,agricultural lands; evapotranspiration; plants; vegetation; water management,different_subtree
+usgs_698bfcd3fbc9,QRF|XJH,isotopes; lake levels; permafrost,carbonate; oxygen; radiocarbon,carbonate; isotopes; lake levels; oxygen; permafrost; radiocarbon,different_subtree
+usgs_7199e1d40721,QRF|XJH,land management; rangeland; vegetation cover,grasslands; rangeland; savannas; vegetation,grasslands; land management; savannas; vegetation; vegetation cover,granularity
+usgs_768c65c84a08,QRF|XJH,carbon cycle/carbon budget models; land use/land cover change,ecosystems,carbon cycle/carbon budget models; ecosystems; land use/land cover change,different_subtree
+usgs_909a327d6bfe,QRF|XJH,glaciation; permafrost; sediments,paleoclimate reconstructions; permafrost; river; sediments,glaciation; paleoclimate reconstructions; river,different_subtree
+usgs_b1cd49798bc7,QRF|XJH,conservation; endangered species; plants,plants,conservation; endangered species,other
+usgs_c3e2f52bb858,QRF|XJH,land use/land cover; social behavior; subsistence,plants; vegetation,land use/land cover; plants; social behavior; subsistence; vegetation,different_subtree
+usgs_d362f6fdb527,QRF|XJH,land management; land use/land cover,land use/land cover,land management,other
+zenodo_01e769765527,QRF|XJH,adcp; ocean currents,islands,adcp; islands; ocean currents,different_subtree
+zenodo_020439b764ff,QRF|XJH,carbon dioxide; quasi biennial oscillation; sea surface temperature,carbon dioxide; sea surface temperature,quasi biennial oscillation,other
+zenodo_023959e64cc8,QRF|XJH,floe fragmentation; sea ice; sentinel 1 sar,ice deformation,floe fragmentation; ice deformation; sea ice; sentinel 1 sar,granularity
+zenodo_02e268c222e8,QRF|XJH,cloud microphysics; large eddy simulation; moist thermodynamics,convection; eddies; potential temperature,cloud microphysics; convection; eddies; large eddy simulation; moist thermodynamics; potential temperature,different_subtree
+zenodo_05944e4eb381,QRF|XJH,machine learning models; precipitation; statistical downscaling models,machine learning models; precipitation,statistical downscaling models,other
+zenodo_061e7b4928b7,QRF|XJH,machining,,machining,one_empty
+zenodo_06ea7df74623,QRF|XJH,precipitation amount; rain,precipitation,precipitation; precipitation amount; rain,granularity
+zenodo_09ba0d4f34d8,QRF|XJH,nitrate; ocean observatory,nitrate; plants,ocean observatory; plants,other
+zenodo_0a8372d36f21,QRF|XJH,ice rafted debris; isotopes; provenance; sediments,isotope ratios; isotopes,ice rafted debris; isotope ratios; provenance; sediments,different_subtree
+zenodo_0b3837dddd46,QRF|XJH,conservation; ecosystem restoration; ground water; surface water,park,conservation; ecosystem restoration; ground water; park; surface water,different_subtree
+zenodo_0be8a58265c6,QRF|XJH,droughts; floods; vegetation,vegetation,droughts; floods,other
+zenodo_1144c2201294,QRF|XJH,coastal; glaciers; salinity; turbidity,absolute salinity; water masses,absolute salinity; coastal; glaciers; salinity; turbidity; water masses,different_subtree
+zenodo_11cc1498de94,QRF|XJH,agriculture; droughts; dryland farming,,agriculture; droughts; dryland farming,one_empty
+zenodo_122d41ad69a3,QRF|XJH,exoplanet; habitable zone; ocean circulation,marine; nutrients,exoplanet; habitable zone; marine; nutrients; ocean circulation,different_subtree
+zenodo_12e520d67b9d,QRF|XJH,biopore; drainage; floods; soils,islands,biopore; drainage; floods; islands; soils,different_subtree
+zenodo_14a323cb47f6,QRF|XJH,insects; species distribution,insects,species distribution,other
+zenodo_1bfc6e967a73,QRF|XJH,rural innovation; social behavior,infrastructure; rural areas; socioeconomics,infrastructure; rural areas; rural innovation; social behavior; socioeconomics,other
+zenodo_1e791ddf656a,QRF|XJH,glacier thickness change; glaciers; machine learning models,glacier thickness/ice sheet thickness; glaciers; mountains; neural networks,glacier thickness change; glacier thickness/ice sheet thickness; machine learning models; mountains; neural networks,granularity
+zenodo_1fc9020a984b,QRF|XJH,desalination; lakes/reservoirs; water storage,food security; lakes/reservoirs; topography; water storage,desalination; food security; topography,other
+zenodo_215c54863e4b,QRF|XJH,trade facilitation,,trade facilitation,one_empty
+zenodo_21e00f11592c,QRF|XJH,archaeology; artifact,islands,archaeology; artifact; islands,other
+zenodo_23fec6b56a17,QRF|XJH,fungi; soils; vegetation,vegetation,fungi; soils,other
+zenodo_288f6190cbfa,QRF|XJH,biodiversity indicators; citizen science; marine ecosystems; social behavior,marine ecosystems,biodiversity indicators; citizen science; social behavior,other
+zenodo_28dd03c7d0ef,QRF|XJH,bacteria/archaea; fungi; grasslands; soils,fungi; grasslands,bacteria/archaea; soils,other
+zenodo_2b8e7b03f176,QRF|XJH,air temperature; maximum temperature,air temperature; maximum/minimum temperature,maximum temperature; maximum/minimum temperature,other
+zenodo_2d8a8b12ce97,QRF|XJH,air temperature; coupled climate models; sea ice,air temperature; sea ice; teleconnections,coupled climate models; teleconnections,different_subtree
+zenodo_2f1cb1714ff6,QRF|XJH,impact crater; magnetic field; mercury,crater; degradation,crater; degradation; impact crater; magnetic field; mercury,different_subtree
+zenodo_32c0fa8448a7,QRF|XJH,agricultural lands; floods; social behavior,agricultural lands; floods; landscape,landscape; social behavior,different_subtree
+zenodo_46888ed2783b,QRF|XJH,bare soil; cropland; hyperspectral imagery; soils,nutrients,bare soil; cropland; hyperspectral imagery; nutrients; soils,different_subtree
+zenodo_5d9a6c7a9176,QRF|XJH,fungi; taxonomy; termite association,deserts; garden,deserts; fungi; garden; taxonomy; termite association,different_subtree
+zenodo_75150253d4fa,QRF|XJH,insects; invasive species; population dynamics,population dynamics,insects; invasive species,other
+zenodo_81f9c88def7d,QRF|XJH,data synthesis; paleoclimate; proxy data,marine,data synthesis; marine; paleoclimate; proxy data,different_subtree
+zenodo_a7e25031ff10,QRF|XJH,equilibrium line altitude; glacier mass balance/ice sheet mass balance,altitude; glaciers; paleoclimate reconstructions,altitude; equilibrium line altitude; glacier mass balance/ice sheet mass balance; glaciers; paleoclimate reconstructions,different_subtree
+zenodo_fa02db096a49,QRF|XJH,cropland; population dynamics; weeds noxious plants or invasive plants,population dynamics,cropland; weeds noxious plants or invasive plants,other
+csw_03d88bdc0a5a,WWT|XJH,groundwater recharge; normalized difference vegetation index ndvi; soil,normalized difference vegetation index ndvi,groundwater recharge; soil,other
+csw_05a0c4733042,WWT|XJH,airborne electromagnetic; groundwater; salinity,boreholes; ground water; salinity; water resources,airborne electromagnetic; boreholes; ground water; groundwater; water resources,other
+csw_063d1435b4ca,WWT|XJH,contour; hydrography; topographic map; vegetation,hydrography; vegetation,contour; topographic map,other
+csw_08a6593925e3,WWT|XJH,biostratigraphy; carbonate; nannofossil; stratigraphic sequence,carbonate; marine; park; pelagic,biostratigraphy; marine; nannofossil; park; pelagic; stratigraphic sequence,different_subtree
+csw_09445da4259a,WWT|XJH,coal; glaciation; ocean upwelling/downwelling,abyssal,abyssal; coal; glaciation; ocean upwelling/downwelling,different_subtree
+csw_0a853dda3b5b,WWT|XJH,geochemistry; major elements; volcano,elements; geochemistry; volcano,elements; major elements,granularity
+csw_0afae8e33195,WWT|XJH,gravity; gravity anomalies,gravity,gravity anomalies,other
+csw_0c0f971f47d2,WWT|XJH,aquifer recharge; aquifers,vegetation,aquifer recharge; aquifers; vegetation,different_subtree
+csw_0d66a4e477f4,WWT|XJH,dissolved oxygen; hydrography; salinity; water temperature,conductivity; oxygen,conductivity; dissolved oxygen; hydrography; oxygen; salinity; water temperature,different_subtree
+csw_11d4c2b5963d,WWT|XJH,anchovies/herrings; fish trade; fisheries,anchovies/herrings,fish trade; fisheries,other
+csw_158a0bc93acb,WWT|XJH,coastal; human settlements; infrastructure; sea level rise; storm surge,coastal; sea level; storm surge,human settlements; infrastructure; sea level; sea level rise,different_subtree
+csw_15b8edc358ab,WWT|XJH,backscatter; bathymetry; seafloor topography,backscatter; bathymetry; coastal; marine; park,coastal; marine; park; seafloor topography,different_subtree
+csw_17343a71bfa8,WWT|XJH,sea level; tides,coastal; sea level; tides,coastal,other
+csw_178633f4ecf2,WWT|XJH,glacier measurement; ice depth/thickness; ice sheet,glacier thickness/ice sheet thickness,glacier measurement; glacier thickness/ice sheet thickness; ice depth/thickness; ice sheet,different_subtree
+csw_1b2344d8642e,WWT|XJH,terrain elevation,geodetics; terrain elevation,geodetics,other
+csw_1edadfb28b3a,WWT|XJH,gravity; gravity anomalies,gravity,gravity anomalies,other
+csw_207ea27518b7,WWT|XJH,igneous rocks; palaeovalley,bedrock lithology; geologic/tectonic/paleoclimate models; topography,bedrock lithology; geologic/tectonic/paleoclimate models; igneous rocks; palaeovalley; topography,different_subtree
+csw_220b5bfa9912,WWT|XJH,ground water,ground water; river; water resources,river; water resources,other
+csw_2d09b113c394,WWT|XJH,benthic; biomass; mussels; particle size; sediment,benthic; biomass; mussels; particle size,sediment,other
+csw_349c85f1e98e,WWT|XJH,administrative divisions,boundaries; infrastructure; population,administrative divisions; boundaries; infrastructure; population,granularity
+csw_37bd97593d28,WWT|XJH,aquaculture; fish,marine,aquaculture; fish; marine,different_subtree
+csw_3c1839ac798e,WWT|XJH,conductivity; hydrography; salinity; water temperature,conductivity; marine,hydrography; marine; salinity; water temperature,different_subtree
+csw_57d80031ae77,WWT|XJH,severe storm; tropical cyclone; wind risk; wind speed,population; severe storms; tropical cyclones,population; severe storm; severe storms; tropical cyclone; tropical cyclones; wind risk; wind speed,different_subtree
+csw_8203b2134d23,WWT|XJH,benthic; biomass; copepods; density,benthic; copepods,biomass; density,other
+csw_a6a17ddb9cb5,WWT|XJH,gamma ray; potassium; radioactive elements; terrestrial dose rate; thorium,gamma ray; geodetics; potassium,geodetics; radioactive elements; terrestrial dose rate; thorium,other
+csw_ac0db4a1859c,WWT|XJH,isotopes; regolith; sediment; strontium isotope,isotope ratios,isotope ratios; isotopes; regolith; sediment; strontium isotope,different_subtree
+csw_b68d51566c32,WWT|XJH,hydrocarbons; petroleum; source rock,carbon dioxide; carbon sequestration; hydrocarbons,carbon dioxide; carbon sequestration; petroleum; source rock,different_subtree
+csw_bc6a1b1d50f5,WWT|XJH,isotope ratios; sediments; soils,flood plain; isotope ratios; lead; sediments; soils; weathering,flood plain; lead; weathering,other
+csw_bfaa9486d13b,WWT|XJH,coastal; contaminant; lagoons; microplastic; nutrients; trace metals,lagoons; nutrients; trace metals,coastal; contaminant; microplastic,other
+csw_d30252d0207e,WWT|XJH,gamma ray; radioactive elements,elements; gamma ray; geodetics; potassium,elements; geodetics; potassium; radioactive elements,granularity
+csw_fc7aaad2873a,WWT|XJH,ocean currents; salinity; water pressure; water temperature,absolute salinity,absolute salinity; ocean currents; salinity; water pressure; water temperature,different_subtree
+dataone_001c2b36786d,WWT|XJH,plants; vascular plant; vegetation species,plants; vegetation species,vascular plant,other
+dataone_008c4e3782ad,WWT|XJH,dominant species; remnant native vegetation; roadside; vegetation condition,dominant species; roadside; vegetation density,remnant native vegetation; vegetation condition; vegetation density,other
+dataone_01105ea2a9a1,WWT|XJH,genomics; tick borne pathogen; zoonotic disease,genomics,tick borne pathogen; zoonotic disease,other
+dataone_02ec2a02b1dc,WWT|XJH,biogeochemistry; ecosystems; lake; stream chemistry,ecosystems,biogeochemistry; lake; stream chemistry,other
+dataone_054bcabba86f,WWT|XJH,conductivity; fjords; glacier melt; tidewater glacier; water temperature,conductivity; fjords; fronts; mean sea level; water temperature,fronts; glacier melt; mean sea level; tidewater glacier,different_subtree
+dataone_0706d7ea8426,WWT|XJH,precipitation rate; solid precipitation; x band radar,precipitation rate; radar; solid precipitation,radar; x band radar,other
+dataone_079a2e9bb29e,WWT|XJH,soil depth; soil moisture,soil moisture; soils,soil depth; soils,granularity
+dataone_08f4aa808889,WWT|XJH,cloud amount; cloud frequency; nitrate,cloud amount; nitrate,cloud frequency,other
+dataone_0bcadaeeedd8,WWT|XJH,soil heat flux; soil moisture; soil temperature; vegetation,deltas; vegetation,deltas; soil heat flux; soil moisture; soil temperature,different_subtree
+dataone_107db3dfbc46,WWT|XJH,bottlenose whale; toothed whales,marine mammals; toothed whales,bottlenose whale; marine mammals,other
+dataone_10f1f0f16ee5,WWT|XJH,air temperature; cloudiness; precipitation; vegetation,vegetation,air temperature; cloudiness; precipitation,other
+dataone_12e438e67644,WWT|XJH,snow bed; soil moisture; vegetation,vegetation,snow bed; soil moisture,other
+dataone_16407f790eed,WWT|XJH,water temperature,boreholes; geothermal temperature,boreholes; geothermal temperature; water temperature,different_subtree
+dataone_166441859930,WWT|XJH,backscatter; bathymetry; sidescan sonar; swath bathymetry,backscatter; bathymetry,sidescan sonar; swath bathymetry,other
+dataone_17d370ee299d,WWT|XJH,land cover; land use/land cover; reserve boundary,land use/land cover; soils; vegetation,land cover; reserve boundary; soils; vegetation,other
+dataone_1af19195eb5a,WWT|XJH,dielectric constant; soil moisture; soil temperature,soil moisture; soil temperature,dielectric constant,other
+dataone_1b501325dbf8,WWT|XJH,carbon abatement; climate economy model,carbon; socioeconomics,carbon; carbon abatement; climate economy model; socioeconomics,other
+dataone_1d763864e8d6,WWT|XJH,snow density; snow depth; snow water equivalent,snow density,snow depth; snow water equivalent,other
+dataone_1fcb07180aa1,WWT|XJH,ice core; paleotemperature; permafrost,coastal,coastal; ice core; paleotemperature; permafrost,different_subtree
+dataone_22d745c0a5fb,WWT|XJH,frozen ground; geocryology; permafrost,frozen ground; permafrost,geocryology,other
+dataone_2318ecddacf0,WWT|XJH,backscatter; multibeam; seafloor mapping,backscatter; islands,islands; multibeam; seafloor mapping,other
+dataone_232bf38c0de1,WWT|XJH,forests; tree health; urban forest,forests,tree health; urban forest,other
+dataone_23619c28ae8c,WWT|XJH,dall s porpoise; toothed whales,marine mammals; toothed whales,dall s porpoise; marine mammals,other
+dataone_237f080d25b7,WWT|XJH,river catchment,river; watershed/drainage basin,river; river catchment; watershed/drainage basin,other
+dataone_2bada6c45999,WWT|XJH,ice sheets,ice sheets; land/ocean/ice mask,land/ocean/ice mask,other
+dataone_2d4fc39f0df6,WWT|XJH,anthropogenic biome; land cover; land use; pasture; urban lands,pasture; urban lands,anthropogenic biome; land cover; land use,other
+dataone_2def4818d8df,WWT|XJH,climate adaptation; socioeconomics,fish,climate adaptation; fish; socioeconomics,different_subtree
+dataone_347677cadf0a,WWT|XJH,land cover; landsat imagery; soil moisture,land use/land cover; soil moisture; soils,land cover; land use/land cover; landsat imagery; soils,other
+dataone_52327f9d18c9,WWT|XJH,agricultural statistics; forests; land use,forests,agricultural statistics; land use,other
+dataone_909ae13a0a0f,WWT|XJH,ground cover; point intercept; vegetation cover,vegetation cover,ground cover; point intercept,other
+dataone_b67bb38fd744,WWT|XJH,sediment mobilization; wildfire,sediment transport; sediments; wildfires,sediment mobilization; sediment transport; sediments; wildfire; wildfires,other
+dataone_d266c95c30c7,WWT|XJH,alkalinity; benthic; foraminifers; nutrients; water masses,alkalinity; benthic; deltas; foraminifers; nutrients; plankton; water masses,deltas; plankton,other
+dataone_e8143f0465f2,WWT|XJH,grab sample; sediment description,islands,grab sample; islands; sediment description,other
+dcat_06b4ff92c75e,WWT|XJH,bird distribution; habitat preference,park,bird distribution; habitat preference; park,other
+dcat_0f1acfbcacb7,WWT|XJH,permafrost; thermal stabilisation,infrastructure; permafrost,infrastructure; thermal stabilisation,other
+dcat_0f6da2e5976e,WWT|XJH,flora; pteridophyte,plants; vegetation; waterfall,flora; plants; pteridophyte; vegetation; waterfall,other
+dcat_0f7ef9b5c4a8,WWT|XJH,benthic; fish; islands; mobile invertebrate,benthic; fish; islands,mobile invertebrate,other
+dcat_0fbd1f83950f,WWT|XJH,sediments,benthic; sediments,benthic,other
+dcat_0fcabe6124e4,WWT|XJH,climate scenario; evaporation; precipitation,evaporation,climate scenario; precipitation,other
+dcat_105c2d06b761,WWT|XJH,sea state; wave forecast; wave height,wave height,sea state; wave forecast,other
+dcat_113a8dd660a9,WWT|XJH,contaminants,hydrocarbons; ocean contaminants,contaminants; hydrocarbons; ocean contaminants,different_subtree
+dcat_11a00c7ae314,WWT|XJH,alpine; permafrost,mountains; permafrost,alpine; mountains,other
+dcat_128f59891b13,WWT|XJH,vegetation; vegetation analysis,plants; vegetation,plants; vegetation analysis,other
+dcat_19e67615ec86,WWT|XJH,forests; nature conservation; park; regional park,forests; park,nature conservation; regional park,other
+dcat_1e5ca617ea99,WWT|XJH,bark beetle; forest disturbance; forests,forests,bark beetle; forest disturbance,other
+dcat_2189432094ae,WWT|XJH,precipitation; weather model,precipitation,weather model,other
+dcat_2729f8de6dd2,WWT|XJH,climate adaptation; mountain tourism,mountains; tourism; trails,climate adaptation; mountain tourism; mountains; tourism; trails,different_subtree
+dcat_29cc7f765d31,WWT|XJH,glaciers; hydroclimate; permafrost,glaciers; permafrost; snow cover,hydroclimate; snow cover,other
+dcat_3057f819d85e,WWT|XJH,vertical wind velocity/speed,wind dynamics,vertical wind velocity/speed; wind dynamics,granularity
+dcat_3e4f650d0594,WWT|XJH,pollen; pollen analysis; vegetation history,pollen,pollen analysis; vegetation history,other

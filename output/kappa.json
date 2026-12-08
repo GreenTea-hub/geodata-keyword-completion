@@ -1,0 +1,2869 @@
+{
+  "vocab_size": 2775,
+  "granularity": "word-level-fullvocab, keywords∪free, normalized",
+  "threshold": 0.75,
+  "pairs": [
+    {
+      "n_records": 100,
+      "po": 0.999398,
+      "kappa": 0.4374,
+      "pa": 0.000699,
+      "pb": 0.000371,
+      "units": 277500,
+      "a": "QRF",
+      "b": "WWT",
+      "n": 100,
+      "agreement": 0.999398,
+      "disagree": [
+        {
+          "record_id": "csw_11d53af8d360",
+          "type": "one_empty",
+          "a_only": [
+            "ocean chemistry"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_2888d7fd7506",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "marine data"
+          ]
+        },
+        {
+          "record_id": "csw_3ef4ed894987",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "marine chemistry"
+          ]
+        },
+        {
+          "record_id": "csw_565ef66823ec",
+          "type": "one_empty",
+          "a_only": [
+            "oceans"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_82a600ad1cfe",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "chemical data",
+            "ocean climatology"
+          ]
+        },
+        {
+          "record_id": "csw_b18bcc64bfd3",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "marine data"
+          ]
+        },
+        {
+          "record_id": "csw_ec7e0c1fe97d",
+          "type": "one_empty",
+          "a_only": [
+            "oceans"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_0099982405e6",
+          "type": "one_empty",
+          "a_only": [
+            "animal science",
+            "cattle/sheep"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_01d1c57529ce",
+          "type": "other",
+          "a_only": [
+            "water table"
+          ],
+          "b_only": [
+            "groundwater level"
+          ]
+        },
+        {
+          "record_id": "dcat_030e622edd7a",
+          "type": "other",
+          "a_only": [
+            "conservation",
+            "land management",
+            "natural monuments"
+          ],
+          "b_only": [
+            "natural monument",
+            "protected area"
+          ]
+        },
+        {
+          "record_id": "dcat_05d565fa1755",
+          "type": "one_empty",
+          "a_only": [
+            "economic resources"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_06c2b1eb3d44",
+          "type": "other",
+          "a_only": [
+            "vegetation"
+          ],
+          "b_only": [
+            "vegetation analysis"
+          ]
+        },
+        {
+          "record_id": "dcat_086bceb2e508",
+          "type": "other",
+          "a_only": [
+            "conservation",
+            "water management"
+          ],
+          "b_only": [
+            "protected area",
+            "water protection"
+          ]
+        },
+        {
+          "record_id": "dcat_0965260f8b90",
+          "type": "other",
+          "a_only": [
+            "water table"
+          ],
+          "b_only": [
+            "groundwater level"
+          ]
+        },
+        {
+          "record_id": "dcat_11d88db687ae",
+          "type": "other",
+          "a_only": [
+            "coastal"
+          ],
+          "b_only": [
+            "bathing water"
+          ]
+        },
+        {
+          "record_id": "dcat_1291d9622778",
+          "type": "one_empty",
+          "a_only": [
+            "transportation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_129a3e0045aa",
+          "type": "granularity",
+          "a_only": [
+            "precipitation amount",
+            "rain"
+          ],
+          "b_only": [
+            "precipitation",
+            "radar rainfall"
+          ]
+        },
+        {
+          "record_id": "dcat_16aa5d927514",
+          "type": "other",
+          "a_only": [
+            "water table"
+          ],
+          "b_only": [
+            "groundwater level"
+          ]
+        },
+        {
+          "record_id": "dcat_1e12c58e2625",
+          "type": "one_empty",
+          "a_only": [
+            "economic resources"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_200d307ce23d",
+          "type": "other",
+          "a_only": [
+            "land use/land cover change",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "land use change",
+            "national park"
+          ]
+        },
+        {
+          "record_id": "dcat_208e05da2c78",
+          "type": "one_empty",
+          "a_only": [
+            "land use/land cover",
+            "racecourse"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_20b2ae57de48",
+          "type": "one_empty",
+          "a_only": [
+            "animal science",
+            "cattle/sheep"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_2415809fc412",
+          "type": "other",
+          "a_only": [
+            "sea cliffs"
+          ],
+          "b_only": [
+            "cliff vegetation"
+          ]
+        },
+        {
+          "record_id": "dcat_2ac85ab9420b",
+          "type": "other",
+          "a_only": [
+            "water temperature",
+            "wave height"
+          ],
+          "b_only": [
+            "ocean forecast",
+            "tides"
+          ]
+        },
+        {
+          "record_id": "dcat_2acfa7c834c9",
+          "type": "other",
+          "a_only": [
+            "bacteria/archaea",
+            "mid infrared spectroscopy",
+            "ultrasound"
+          ],
+          "b_only": [
+            "bacteria",
+            "infrared spectroscopy"
+          ]
+        },
+        {
+          "record_id": "dcat_3cc260ec1fa4",
+          "type": "other",
+          "a_only": [
+            "contaminants",
+            "sediments"
+          ],
+          "b_only": [
+            "sediment"
+          ]
+        },
+        {
+          "record_id": "dcat_3f1a2f11f17e",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "soil body",
+            "soil map"
+          ]
+        },
+        {
+          "record_id": "dcat_487850e33a97",
+          "type": "other",
+          "a_only": [
+            "ground water"
+          ],
+          "b_only": [
+            "groundwater monitoring"
+          ]
+        },
+        {
+          "record_id": "dcat_6319870f43cb",
+          "type": "one_empty",
+          "a_only": [
+            "transportation",
+            "urban areas"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_7375a11b5913",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "neutron probe"
+          ]
+        },
+        {
+          "record_id": "dcat_80c97e02838c",
+          "type": "other",
+          "a_only": [
+            "renewable energy infrastructure"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_82cf4c72d658",
+          "type": "other",
+          "a_only": [
+            "pore water content",
+            "sediments"
+          ],
+          "b_only": [
+            "pore water",
+            "sediment water content"
+          ]
+        },
+        {
+          "record_id": "dcat_a62421469a97",
+          "type": "one_empty",
+          "a_only": [
+            "transportation",
+            "urban areas"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_e647c83b7c19",
+          "type": "one_empty",
+          "a_only": [
+            "land management",
+            "land use/land cover"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_028bfa7d0b6e",
+          "type": "other",
+          "a_only": [
+            "social behavior"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_0ad5d0c8747f",
+          "type": "granularity",
+          "a_only": [
+            "animals/invertebrates",
+            "stable isotopes",
+            "trophic dynamics"
+          ],
+          "b_only": [
+            "amino acid isotope",
+            "amphipods",
+            "trophic position"
+          ]
+        },
+        {
+          "record_id": "dryad_0bdd1cb57527",
+          "type": "other",
+          "a_only": [
+            "air temperature",
+            "animal phenological changes"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_13d763a5838c",
+          "type": "other",
+          "a_only": [
+            "population genetics/genomics"
+          ],
+          "b_only": [
+            "genetic diversity"
+          ]
+        },
+        {
+          "record_id": "dryad_167be18a311a",
+          "type": "different_subtree",
+          "a_only": [
+            "soils"
+          ],
+          "b_only": [
+            "dna",
+            "fungi"
+          ]
+        },
+        {
+          "record_id": "dryad_178c9cdaa950",
+          "type": "granularity",
+          "a_only": [
+            "population dynamics",
+            "reptiles"
+          ],
+          "b_only": [
+            "body size decline",
+            "islands",
+            "sea turtles"
+          ]
+        },
+        {
+          "record_id": "dryad_1a393d3e7810",
+          "type": "different_subtree",
+          "a_only": [
+            "droughts",
+            "nitrogen"
+          ],
+          "b_only": [
+            "plants"
+          ]
+        },
+        {
+          "record_id": "dryad_1a5c761b6d07",
+          "type": "different_subtree",
+          "a_only": [
+            "amphibians",
+            "population genetics/genomics"
+          ],
+          "b_only": [
+            "islands",
+            "phylogeography",
+            "toad"
+          ]
+        },
+        {
+          "record_id": "dryad_1c140c3d08b3",
+          "type": "other",
+          "a_only": [
+            "land use/land cover",
+            "microplastic",
+            "plastic mulch"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_1e78e7323c18",
+          "type": "different_subtree",
+          "a_only": [
+            "soils"
+          ],
+          "b_only": [
+            "operational taxonomic unit otu"
+          ]
+        },
+        {
+          "record_id": "dryad_2016cd1533bb",
+          "type": "other",
+          "a_only": [
+            "animal phenological changes"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_22259ee63293",
+          "type": "different_subtree",
+          "a_only": [
+            "endangered species",
+            "mammals",
+            "precipitation"
+          ],
+          "b_only": [
+            "biomass",
+            "grazing",
+            "wildlife population"
+          ]
+        },
+        {
+          "record_id": "dryad_24370abd0822",
+          "type": "different_subtree",
+          "a_only": [
+            "freeze/frost",
+            "snow cover"
+          ],
+          "b_only": [
+            "biomass",
+            "freezing tolerance",
+            "legume"
+          ]
+        },
+        {
+          "record_id": "dryad_254a5ecb7ac4",
+          "type": "other",
+          "a_only": [
+            "manual dexterity",
+            "public health"
+          ],
+          "b_only": [
+            "body cooling"
+          ]
+        },
+        {
+          "record_id": "dryad_285c88f21792",
+          "type": "different_subtree",
+          "a_only": [
+            "forests",
+            "population genetics/genomics"
+          ],
+          "b_only": [
+            "dna",
+            "genetic diversity",
+            "rare species"
+          ]
+        },
+        {
+          "record_id": "dryad_2b6a1d360326",
+          "type": "other",
+          "a_only": [
+            "community dynamics"
+          ],
+          "b_only": [
+            "reef"
+          ]
+        },
+        {
+          "record_id": "dryad_3282c6bbfd18",
+          "type": "other",
+          "a_only": [
+            "discharge/flow",
+            "rivers/streams"
+          ],
+          "b_only": [
+            "river discharge",
+            "stock recruitment"
+          ]
+        },
+        {
+          "record_id": "dryad_358658fe52d0",
+          "type": "other",
+          "a_only": [
+            "animals/invertebrates",
+            "bacteria/archaea"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dryad_3d3d286a8d15",
+          "type": "different_subtree",
+          "a_only": [
+            "land use/land cover",
+            "pollinator species"
+          ],
+          "b_only": [
+            "pollen",
+            "protein"
+          ]
+        },
+        {
+          "record_id": "dryad_3d6dc9ef6329",
+          "type": "granularity",
+          "a_only": [
+            "paleoclimate",
+            "sea surface temperature"
+          ],
+          "b_only": [
+            "sea surface temperature anomaly",
+            "sediment core",
+            "storm frequency"
+          ]
+        },
+        {
+          "record_id": "dryad_3f9f2d15bd3c",
+          "type": "other",
+          "a_only": [
+            "ground water",
+            "surface water",
+            "watershed/drainage basin"
+          ],
+          "b_only": [
+            "hydrologic model"
+          ]
+        },
+        {
+          "record_id": "dryad_b28edfff2e95",
+          "type": "different_subtree",
+          "a_only": [
+            "fire ecology",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "plants",
+            "post fire recovery",
+            "shrubland"
+          ]
+        },
+        {
+          "record_id": "dryad_fee4181443c7",
+          "type": "other",
+          "a_only": [
+            "birds",
+            "endangered species",
+            "population dynamics"
+          ],
+          "b_only": [
+            "population viability",
+            "songbird"
+          ]
+        },
+        {
+          "record_id": "gbif_01e3b0acd354",
+          "type": "other",
+          "a_only": [
+            "species distribution"
+          ],
+          "b_only": [
+            "citizen science",
+            "nest box"
+          ]
+        },
+        {
+          "record_id": "gbif_044d440dc4dd",
+          "type": "other",
+          "a_only": [
+            "grasslands",
+            "taxonomy"
+          ],
+          "b_only": [
+            "asteraceae",
+            "savannas",
+            "taxonomic revision"
+          ]
+        },
+        {
+          "record_id": "gbif_0552f842f791",
+          "type": "different_subtree",
+          "a_only": [
+            "conservation",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "plants",
+            "vegetation survey"
+          ]
+        },
+        {
+          "record_id": "gbif_05cce9d05ecf",
+          "type": "other",
+          "a_only": [
+            "coastal",
+            "fish",
+            "species migration"
+          ],
+          "b_only": [
+            "manta ray",
+            "satellite telemetry"
+          ]
+        },
+        {
+          "record_id": "gbif_0adfd4b01a42",
+          "type": "other",
+          "a_only": [
+            "forests"
+          ],
+          "b_only": [
+            "nothofagus forest"
+          ]
+        },
+        {
+          "record_id": "gbif_0b61c96d5645",
+          "type": "other",
+          "a_only": [
+            "insects",
+            "plants"
+          ],
+          "b_only": [
+            "butterfly",
+            "host plant"
+          ]
+        },
+        {
+          "record_id": "gbif_0b71187c0fb9",
+          "type": "different_subtree",
+          "a_only": [
+            "macroalgae seaweeds"
+          ],
+          "b_only": [
+            "fjords",
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "gbif_1066a742fdc2",
+          "type": "different_subtree",
+          "a_only": [
+            "geothermal temperature",
+            "sediments"
+          ],
+          "b_only": [
+            "amplicon sequencing",
+            "geothermal sediment"
+          ]
+        },
+        {
+          "record_id": "gbif_12f86822536d",
+          "type": "other",
+          "a_only": [
+            "fish",
+            "taxonomy"
+          ],
+          "b_only": [
+            "lanternfish",
+            "new species"
+          ]
+        },
+        {
+          "record_id": "gbif_149cb0a8e87e",
+          "type": "different_subtree",
+          "a_only": [
+            "carbon sequestration",
+            "seagrass"
+          ],
+          "b_only": [
+            "aquatic ecosystems",
+            "blue carbon",
+            "habitat restoration"
+          ]
+        },
+        {
+          "record_id": "gbif_1568694fc091",
+          "type": "different_subtree",
+          "a_only": [
+            "fish",
+            "taxonomy"
+          ],
+          "b_only": [
+            "goby",
+            "islands",
+            "new species"
+          ]
+        },
+        {
+          "record_id": "gbif_19ce32c64d6b",
+          "type": "other",
+          "a_only": [
+            "insects",
+            "taxonomy"
+          ],
+          "b_only": [
+            "braconid wasp",
+            "new species"
+          ]
+        },
+        {
+          "record_id": "gbif_1a47eb592af9",
+          "type": "different_subtree",
+          "a_only": [
+            "insects",
+            "taxonomy"
+          ],
+          "b_only": [
+            "mutualism",
+            "nymphal morphology",
+            "treehopper"
+          ]
+        },
+        {
+          "record_id": "gbif_1aca429e247c",
+          "type": "different_subtree",
+          "a_only": [
+            "macrofossils",
+            "paleontology"
+          ],
+          "b_only": [
+            "oligocene fossil",
+            "pollen"
+          ]
+        },
+        {
+          "record_id": "gbif_1b34306c58b0",
+          "type": "granularity",
+          "a_only": [
+            "animals/invertebrates",
+            "rivers/streams"
+          ],
+          "b_only": [
+            "algae",
+            "insects",
+            "macroinvertebrate"
+          ]
+        },
+        {
+          "record_id": "gbif_1f3f462e4539",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "botanical observation",
+            "flora"
+          ]
+        },
+        {
+          "record_id": "gbif_25cf52707454",
+          "type": "other",
+          "a_only": [
+            "conservation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "gbif_274ef84ec213",
+          "type": "granularity",
+          "a_only": [
+            "marine mammals",
+            "sea ice",
+            "species distribution"
+          ],
+          "b_only": [
+            "pack ice",
+            "seals/sea lions/walruses"
+          ]
+        },
+        {
+          "record_id": "gbif_293d258fb706",
+          "type": "other",
+          "a_only": [
+            "conservation"
+          ],
+          "b_only": [
+            "mammal survey",
+            "protected species"
+          ]
+        },
+        {
+          "record_id": "gbif_2b5aa9e56ffc",
+          "type": "other",
+          "a_only": [
+            "plants"
+          ],
+          "b_only": [
+            "plant specimen"
+          ]
+        },
+        {
+          "record_id": "gbif_2e77b414bab9",
+          "type": "other",
+          "a_only": [
+            "fish",
+            "species migration"
+          ],
+          "b_only": [
+            "seasonal movement",
+            "white shark"
+          ]
+        },
+        {
+          "record_id": "gbif_2f71fcf0c8d0",
+          "type": "other",
+          "a_only": [
+            "conservation",
+            "endangered species"
+          ],
+          "b_only": [
+            "rare plant",
+            "red list"
+          ]
+        },
+        {
+          "record_id": "gbif_338d3473fd93",
+          "type": "other",
+          "a_only": [
+            "lake/pond",
+            "taxonomy"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "gbif_3775122aa1f3",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "mammal survey",
+            "quarry"
+          ]
+        },
+        {
+          "record_id": "pangaea_066629d7460a",
+          "type": "different_subtree",
+          "a_only": [
+            "ocean acidification"
+          ],
+          "b_only": [
+            "nutrients"
+          ]
+        },
+        {
+          "record_id": "pangaea_0cf5b697071b",
+          "type": "granularity",
+          "a_only": [
+            "crustaceans"
+          ],
+          "b_only": [
+            "decapods",
+            "thermal tolerance"
+          ]
+        },
+        {
+          "record_id": "pangaea_0ef8af52c86a",
+          "type": "other",
+          "a_only": [
+            "coexistence approach",
+            "macrofossils"
+          ],
+          "b_only": [
+            "megaflora",
+            "paleovegetation"
+          ]
+        },
+        {
+          "record_id": "pangaea_122ac66e5a88",
+          "type": "granularity",
+          "a_only": [
+            "ice core records",
+            "stable isotopes"
+          ],
+          "b_only": [
+            "isotopes"
+          ]
+        },
+        {
+          "record_id": "pangaea_178d117f7236",
+          "type": "granularity",
+          "a_only": [
+            "birds",
+            "sea ice",
+            "species distribution"
+          ],
+          "b_only": [
+            "foraging",
+            "penguins",
+            "satellite telemetry"
+          ]
+        },
+        {
+          "record_id": "pangaea_188e551c96e0",
+          "type": "different_subtree",
+          "a_only": [
+            "dissolved oxygen",
+            "jellyfishes",
+            "ocean acidification"
+          ],
+          "b_only": [
+            "jellyfish",
+            "multiple stressors",
+            "oxygen"
+          ]
+        },
+        {
+          "record_id": "pangaea_2fa675077fa2",
+          "type": "other",
+          "a_only": [
+            "isotopes",
+            "oceanic basement",
+            "sulfur isotopes"
+          ],
+          "b_only": [
+            "ocean basement",
+            "sulfur isotope"
+          ]
+        },
+        {
+          "record_id": "pangaea_3b568b459651",
+          "type": "different_subtree",
+          "a_only": [
+            "glaciation",
+            "sediments",
+            "stratigraphic sequence"
+          ],
+          "b_only": [
+            "facies",
+            "sediment core"
+          ]
+        }
+      ]
+    },
+    {
+      "n_records": 100,
+      "po": 0.9992,
+      "kappa": 0.4123,
+      "pa": 0.000728,
+      "pb": 0.000634,
+      "units": 277500,
+      "a": "QRF",
+      "b": "XJH",
+      "n": 100,
+      "agreement": 0.9992,
+      "disagree": [
+        {
+          "record_id": "pangaea_0542c6bb22aa",
+          "type": "different_subtree",
+          "a_only": [
+            "grain size",
+            "sediments",
+            "x ray fluorescence"
+          ],
+          "b_only": [
+            "fluorescence"
+          ]
+        },
+        {
+          "record_id": "pangaea_1598b5479cbd",
+          "type": "different_subtree",
+          "a_only": [
+            "animals/invertebrates",
+            "species distribution",
+            "upwelling/downwelling"
+          ],
+          "b_only": [
+            "acoustic scattering",
+            "hydrography"
+          ]
+        },
+        {
+          "record_id": "pangaea_190e8f4b94e5",
+          "type": "granularity",
+          "a_only": [
+            "microfossils",
+            "pollen"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "pangaea_1c5d1b6f70e9",
+          "type": "other",
+          "a_only": [
+            "water temperature"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "pangaea_1d1801de7919",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "soils"
+          ]
+        },
+        {
+          "record_id": "pangaea_1f32a2b2ff13",
+          "type": "different_subtree",
+          "a_only": [
+            "coexistence approach",
+            "microfossils",
+            "pollen"
+          ],
+          "b_only": [
+            "paleoclimate reconstructions",
+            "sediments"
+          ]
+        },
+        {
+          "record_id": "pangaea_288eff8009e8",
+          "type": "different_subtree",
+          "a_only": [
+            "ice velocity"
+          ],
+          "b_only": [
+            "ice core records"
+          ]
+        },
+        {
+          "record_id": "pangaea_2fe34e8dea09",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "sediment core"
+          ]
+        },
+        {
+          "record_id": "pangaea_436fa1c44a89",
+          "type": "other",
+          "a_only": [
+            "charcoal"
+          ],
+          "b_only": [
+            "fire history"
+          ]
+        },
+        {
+          "record_id": "pangaea_dd79f6385ac0",
+          "type": "different_subtree",
+          "a_only": [
+            "bacteria/archaea",
+            "sediments"
+          ],
+          "b_only": [
+            "coastal"
+          ]
+        },
+        {
+          "record_id": "pangaea_f75c96d68124",
+          "type": "different_subtree",
+          "a_only": [
+            "biological records",
+            "planktonic foraminifera",
+            "sediments",
+            "upwelling/downwelling"
+          ],
+          "b_only": [
+            "benthic",
+            "foraminifers",
+            "plankton"
+          ]
+        },
+        {
+          "record_id": "stac_066227ea540c",
+          "type": "other",
+          "a_only": [
+            "species distribution model"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_09de5a6428dc",
+          "type": "other",
+          "a_only": [
+            "species distribution model"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_154f4ce2515f",
+          "type": "other",
+          "a_only": [
+            "species distribution model"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_15dc02c63ba6",
+          "type": "different_subtree",
+          "a_only": [
+            "sea ice concentration"
+          ],
+          "b_only": [
+            "microwave",
+            "sea ice"
+          ]
+        },
+        {
+          "record_id": "stac_1b9fd0c5fbe0",
+          "type": "different_subtree",
+          "a_only": [
+            "air temperature",
+            "coupled climate models",
+            "statistical downscaling models"
+          ],
+          "b_only": [
+            "emissions",
+            "maximum/minimum temperature",
+            "precipitation"
+          ]
+        },
+        {
+          "record_id": "stac_22b52a7991d4",
+          "type": "one_empty",
+          "a_only": [
+            "community based monitoring",
+            "social behavior",
+            "traditional knowledge"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_360868a7d1c7",
+          "type": "one_empty",
+          "a_only": [
+            "coupled climate models",
+            "earth system model",
+            "ssp5 8 5"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_3b221411c626",
+          "type": "other",
+          "a_only": [
+            "species distribution model"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_8635bea025ab",
+          "type": "other",
+          "a_only": [
+            "bioclimatic variable"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_bf623fe9293a",
+          "type": "different_subtree",
+          "a_only": [
+            "social behavior",
+            "subsistence harvest",
+            "traditional knowledge"
+          ],
+          "b_only": [
+            "coastal",
+            "fish"
+          ]
+        },
+        {
+          "record_id": "stac_dbd089c4dfcc",
+          "type": "other",
+          "a_only": [
+            "bioclimatic variable"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "stac_fa7ec728c9c6",
+          "type": "other",
+          "a_only": [
+            "bioclimatic variable"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_03906cbf1312",
+          "type": "different_subtree",
+          "a_only": [
+            "rivers/streams"
+          ],
+          "b_only": [
+            "river",
+            "watershed/drainage basin"
+          ]
+        },
+        {
+          "record_id": "usgs_0635f7175645",
+          "type": "different_subtree",
+          "a_only": [
+            "coastal",
+            "iron",
+            "trace elements"
+          ],
+          "b_only": [
+            "eddies",
+            "nitrate",
+            "phytoplankton"
+          ]
+        },
+        {
+          "record_id": "usgs_07115c629bc0",
+          "type": "different_subtree",
+          "a_only": [
+            "length of growing season"
+          ],
+          "b_only": [
+            "ecosystems"
+          ]
+        },
+        {
+          "record_id": "usgs_0721453e97bb",
+          "type": "different_subtree",
+          "a_only": [
+            "flood plain",
+            "rivers/streams"
+          ],
+          "b_only": [
+            "runoff",
+            "water quality"
+          ]
+        },
+        {
+          "record_id": "usgs_089bcd8abe27",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "soils"
+          ]
+        },
+        {
+          "record_id": "usgs_09292410e982",
+          "type": "different_subtree",
+          "a_only": [
+            "coastal",
+            "inundation"
+          ],
+          "b_only": [
+            "park",
+            "tides"
+          ]
+        },
+        {
+          "record_id": "usgs_09f6a1b9c33c",
+          "type": "other",
+          "a_only": [
+            "bioclimatic envelope"
+          ],
+          "b_only": [
+            "species distribution models"
+          ]
+        },
+        {
+          "record_id": "usgs_0bad12de9024",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "stream"
+          ]
+        },
+        {
+          "record_id": "usgs_0d0a40e91224",
+          "type": "different_subtree",
+          "a_only": [
+            "dynamical downscaling models",
+            "precipitation",
+            "regional climate models"
+          ],
+          "b_only": [
+            "convection"
+          ]
+        },
+        {
+          "record_id": "usgs_0daa344d938d",
+          "type": "granularity",
+          "a_only": [
+            "alpine/tundra",
+            "habitat conversion/fragmentation",
+            "montane habitats"
+          ],
+          "b_only": [
+            "subalpine"
+          ]
+        },
+        {
+          "record_id": "usgs_0dc332a85694",
+          "type": "other",
+          "a_only": [
+            "salinity"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_0f00da944acf",
+          "type": "different_subtree",
+          "a_only": [
+            "air temperature"
+          ],
+          "b_only": [
+            "runoff"
+          ]
+        },
+        {
+          "record_id": "usgs_12fd7a9cb299",
+          "type": "one_empty",
+          "a_only": [
+            "conservation",
+            "land management"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_1681235dbba2",
+          "type": "granularity",
+          "a_only": [
+            "climate change responses"
+          ],
+          "b_only": [
+            "climate adaptation"
+          ]
+        },
+        {
+          "record_id": "usgs_1727821103fd",
+          "type": "different_subtree",
+          "a_only": [
+            "carbon dioxide",
+            "dissolved organic carbon",
+            "soils"
+          ],
+          "b_only": [
+            "organic carbon"
+          ]
+        },
+        {
+          "record_id": "usgs_175ee411f5c9",
+          "type": "other",
+          "a_only": [
+            "vegetation cover"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_19eeb1744b57",
+          "type": "other",
+          "a_only": [
+            "ground control point",
+            "structure from motion"
+          ],
+          "b_only": [
+            "park"
+          ]
+        },
+        {
+          "record_id": "usgs_1b5aa99427eb",
+          "type": "different_subtree",
+          "a_only": [
+            "drainage network",
+            "watershed/drainage basin"
+          ],
+          "b_only": [
+            "drainage",
+            "lidar"
+          ]
+        },
+        {
+          "record_id": "usgs_1cdda6c5e6a5",
+          "type": "other",
+          "a_only": [
+            "climate change responses"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_2037bcac90fd",
+          "type": "one_empty",
+          "a_only": [
+            "non contact sensing",
+            "surface water",
+            "unmanned aircraft system"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_2588eb79b4ca",
+          "type": "different_subtree",
+          "a_only": [
+            "coastal"
+          ],
+          "b_only": [
+            "marsh"
+          ]
+        },
+        {
+          "record_id": "usgs_27f0519109dd",
+          "type": "granularity",
+          "a_only": [
+            "land use/land cover change",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_283db06a895e",
+          "type": "granularity",
+          "a_only": [
+            "bacteria/archaea",
+            "nitrogen",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_296921b85a76",
+          "type": "other",
+          "a_only": [
+            "crop type"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_2a8f9ef865bd",
+          "type": "granularity",
+          "a_only": [
+            "vegetation cover"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_2ae35b4ea24b",
+          "type": "granularity",
+          "a_only": [
+            "ground water"
+          ],
+          "b_only": [
+            "subsurface flow"
+          ]
+        },
+        {
+          "record_id": "usgs_2e3a5edb799e",
+          "type": "different_subtree",
+          "a_only": [
+            "forests",
+            "herbicide",
+            "right of way"
+          ],
+          "b_only": [
+            "plants"
+          ]
+        },
+        {
+          "record_id": "usgs_2e55b2766ca3",
+          "type": "other",
+          "a_only": [
+            "fire ecology",
+            "vegetation productivity"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_3205640279be",
+          "type": "granularity",
+          "a_only": [
+            "mammals",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_3510862530fe",
+          "type": "granularity",
+          "a_only": [
+            "precipitation",
+            "statistical downscaling models"
+          ],
+          "b_only": [
+            "precipitation anomalies"
+          ]
+        },
+        {
+          "record_id": "usgs_35fb04b5dedc",
+          "type": "different_subtree",
+          "a_only": [
+            "agricultural lands",
+            "evapotranspiration",
+            "water management"
+          ],
+          "b_only": [
+            "plants",
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_698bfcd3fbc9",
+          "type": "different_subtree",
+          "a_only": [
+            "isotopes",
+            "lake levels",
+            "permafrost"
+          ],
+          "b_only": [
+            "carbonate",
+            "oxygen",
+            "radiocarbon"
+          ]
+        },
+        {
+          "record_id": "usgs_7199e1d40721",
+          "type": "granularity",
+          "a_only": [
+            "land management",
+            "vegetation cover"
+          ],
+          "b_only": [
+            "grasslands",
+            "savannas",
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_768c65c84a08",
+          "type": "different_subtree",
+          "a_only": [
+            "carbon cycle/carbon budget models",
+            "land use/land cover change"
+          ],
+          "b_only": [
+            "ecosystems"
+          ]
+        },
+        {
+          "record_id": "usgs_909a327d6bfe",
+          "type": "different_subtree",
+          "a_only": [
+            "glaciation"
+          ],
+          "b_only": [
+            "paleoclimate reconstructions",
+            "river"
+          ]
+        },
+        {
+          "record_id": "usgs_b1cd49798bc7",
+          "type": "other",
+          "a_only": [
+            "conservation",
+            "endangered species"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "usgs_c3e2f52bb858",
+          "type": "different_subtree",
+          "a_only": [
+            "land use/land cover",
+            "social behavior",
+            "subsistence"
+          ],
+          "b_only": [
+            "plants",
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "usgs_d362f6fdb527",
+          "type": "other",
+          "a_only": [
+            "land management"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_01e769765527",
+          "type": "different_subtree",
+          "a_only": [
+            "adcp",
+            "ocean currents"
+          ],
+          "b_only": [
+            "islands"
+          ]
+        },
+        {
+          "record_id": "zenodo_020439b764ff",
+          "type": "other",
+          "a_only": [
+            "quasi biennial oscillation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_023959e64cc8",
+          "type": "granularity",
+          "a_only": [
+            "floe fragmentation",
+            "sea ice",
+            "sentinel 1 sar"
+          ],
+          "b_only": [
+            "ice deformation"
+          ]
+        },
+        {
+          "record_id": "zenodo_02e268c222e8",
+          "type": "different_subtree",
+          "a_only": [
+            "cloud microphysics",
+            "large eddy simulation",
+            "moist thermodynamics"
+          ],
+          "b_only": [
+            "convection",
+            "eddies",
+            "potential temperature"
+          ]
+        },
+        {
+          "record_id": "zenodo_05944e4eb381",
+          "type": "other",
+          "a_only": [
+            "statistical downscaling models"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_061e7b4928b7",
+          "type": "one_empty",
+          "a_only": [
+            "machining"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_06ea7df74623",
+          "type": "granularity",
+          "a_only": [
+            "precipitation amount",
+            "rain"
+          ],
+          "b_only": [
+            "precipitation"
+          ]
+        },
+        {
+          "record_id": "zenodo_09ba0d4f34d8",
+          "type": "other",
+          "a_only": [
+            "ocean observatory"
+          ],
+          "b_only": [
+            "plants"
+          ]
+        },
+        {
+          "record_id": "zenodo_0a8372d36f21",
+          "type": "different_subtree",
+          "a_only": [
+            "ice rafted debris",
+            "provenance",
+            "sediments"
+          ],
+          "b_only": [
+            "isotope ratios"
+          ]
+        },
+        {
+          "record_id": "zenodo_0b3837dddd46",
+          "type": "different_subtree",
+          "a_only": [
+            "conservation",
+            "ecosystem restoration",
+            "ground water",
+            "surface water"
+          ],
+          "b_only": [
+            "park"
+          ]
+        },
+        {
+          "record_id": "zenodo_0be8a58265c6",
+          "type": "other",
+          "a_only": [
+            "droughts",
+            "floods"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_1144c2201294",
+          "type": "different_subtree",
+          "a_only": [
+            "coastal",
+            "glaciers",
+            "salinity",
+            "turbidity"
+          ],
+          "b_only": [
+            "absolute salinity",
+            "water masses"
+          ]
+        },
+        {
+          "record_id": "zenodo_11cc1498de94",
+          "type": "one_empty",
+          "a_only": [
+            "agriculture",
+            "droughts",
+            "dryland farming"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_122d41ad69a3",
+          "type": "different_subtree",
+          "a_only": [
+            "exoplanet",
+            "habitable zone",
+            "ocean circulation"
+          ],
+          "b_only": [
+            "marine",
+            "nutrients"
+          ]
+        },
+        {
+          "record_id": "zenodo_12e520d67b9d",
+          "type": "different_subtree",
+          "a_only": [
+            "biopore",
+            "drainage",
+            "floods",
+            "soils"
+          ],
+          "b_only": [
+            "islands"
+          ]
+        },
+        {
+          "record_id": "zenodo_14a323cb47f6",
+          "type": "other",
+          "a_only": [
+            "species distribution"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_1bfc6e967a73",
+          "type": "other",
+          "a_only": [
+            "rural innovation",
+            "social behavior"
+          ],
+          "b_only": [
+            "infrastructure",
+            "rural areas",
+            "socioeconomics"
+          ]
+        },
+        {
+          "record_id": "zenodo_1e791ddf656a",
+          "type": "granularity",
+          "a_only": [
+            "glacier thickness change",
+            "machine learning models"
+          ],
+          "b_only": [
+            "glacier thickness/ice sheet thickness",
+            "mountains",
+            "neural networks"
+          ]
+        },
+        {
+          "record_id": "zenodo_1fc9020a984b",
+          "type": "other",
+          "a_only": [
+            "desalination"
+          ],
+          "b_only": [
+            "food security",
+            "topography"
+          ]
+        },
+        {
+          "record_id": "zenodo_215c54863e4b",
+          "type": "one_empty",
+          "a_only": [
+            "trade facilitation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_21e00f11592c",
+          "type": "other",
+          "a_only": [
+            "archaeology",
+            "artifact"
+          ],
+          "b_only": [
+            "islands"
+          ]
+        },
+        {
+          "record_id": "zenodo_23fec6b56a17",
+          "type": "other",
+          "a_only": [
+            "fungi",
+            "soils"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_288f6190cbfa",
+          "type": "other",
+          "a_only": [
+            "biodiversity indicators",
+            "citizen science",
+            "social behavior"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_28dd03c7d0ef",
+          "type": "other",
+          "a_only": [
+            "bacteria/archaea",
+            "soils"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_2b8e7b03f176",
+          "type": "other",
+          "a_only": [
+            "maximum temperature"
+          ],
+          "b_only": [
+            "maximum/minimum temperature"
+          ]
+        },
+        {
+          "record_id": "zenodo_2d8a8b12ce97",
+          "type": "different_subtree",
+          "a_only": [
+            "coupled climate models"
+          ],
+          "b_only": [
+            "teleconnections"
+          ]
+        },
+        {
+          "record_id": "zenodo_2f1cb1714ff6",
+          "type": "different_subtree",
+          "a_only": [
+            "impact crater",
+            "magnetic field",
+            "mercury"
+          ],
+          "b_only": [
+            "crater",
+            "degradation"
+          ]
+        },
+        {
+          "record_id": "zenodo_32c0fa8448a7",
+          "type": "different_subtree",
+          "a_only": [
+            "social behavior"
+          ],
+          "b_only": [
+            "landscape"
+          ]
+        },
+        {
+          "record_id": "zenodo_46888ed2783b",
+          "type": "different_subtree",
+          "a_only": [
+            "bare soil",
+            "cropland",
+            "hyperspectral imagery",
+            "soils"
+          ],
+          "b_only": [
+            "nutrients"
+          ]
+        },
+        {
+          "record_id": "zenodo_5d9a6c7a9176",
+          "type": "different_subtree",
+          "a_only": [
+            "fungi",
+            "taxonomy",
+            "termite association"
+          ],
+          "b_only": [
+            "deserts",
+            "garden"
+          ]
+        },
+        {
+          "record_id": "zenodo_75150253d4fa",
+          "type": "other",
+          "a_only": [
+            "insects",
+            "invasive species"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "zenodo_81f9c88def7d",
+          "type": "different_subtree",
+          "a_only": [
+            "data synthesis",
+            "paleoclimate",
+            "proxy data"
+          ],
+          "b_only": [
+            "marine"
+          ]
+        },
+        {
+          "record_id": "zenodo_a7e25031ff10",
+          "type": "different_subtree",
+          "a_only": [
+            "equilibrium line altitude",
+            "glacier mass balance/ice sheet mass balance"
+          ],
+          "b_only": [
+            "altitude",
+            "glaciers",
+            "paleoclimate reconstructions"
+          ]
+        },
+        {
+          "record_id": "zenodo_fa02db096a49",
+          "type": "other",
+          "a_only": [
+            "cropland",
+            "weeds noxious plants or invasive plants"
+          ],
+          "b_only": []
+        }
+      ]
+    },
+    {
+      "n_records": 100,
+      "po": 0.999488,
+      "kappa": 0.5845,
+      "pa": 0.000566,
+      "pb": 0.000667,
+      "units": 277500,
+      "a": "WWT",
+      "b": "XJH",
+      "n": 100,
+      "agreement": 0.999488,
+      "disagree": [
+        {
+          "record_id": "csw_03d88bdc0a5a",
+          "type": "other",
+          "a_only": [
+            "groundwater recharge",
+            "soil"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_05a0c4733042",
+          "type": "other",
+          "a_only": [
+            "airborne electromagnetic",
+            "groundwater"
+          ],
+          "b_only": [
+            "boreholes",
+            "ground water",
+            "water resources"
+          ]
+        },
+        {
+          "record_id": "csw_063d1435b4ca",
+          "type": "other",
+          "a_only": [
+            "contour",
+            "topographic map"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_08a6593925e3",
+          "type": "different_subtree",
+          "a_only": [
+            "biostratigraphy",
+            "nannofossil",
+            "stratigraphic sequence"
+          ],
+          "b_only": [
+            "marine",
+            "park",
+            "pelagic"
+          ]
+        },
+        {
+          "record_id": "csw_09445da4259a",
+          "type": "different_subtree",
+          "a_only": [
+            "coal",
+            "glaciation",
+            "ocean upwelling/downwelling"
+          ],
+          "b_only": [
+            "abyssal"
+          ]
+        },
+        {
+          "record_id": "csw_0a853dda3b5b",
+          "type": "granularity",
+          "a_only": [
+            "major elements"
+          ],
+          "b_only": [
+            "elements"
+          ]
+        },
+        {
+          "record_id": "csw_0afae8e33195",
+          "type": "other",
+          "a_only": [
+            "gravity anomalies"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_0c0f971f47d2",
+          "type": "different_subtree",
+          "a_only": [
+            "aquifer recharge",
+            "aquifers"
+          ],
+          "b_only": [
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "csw_0d66a4e477f4",
+          "type": "different_subtree",
+          "a_only": [
+            "dissolved oxygen",
+            "hydrography",
+            "salinity",
+            "water temperature"
+          ],
+          "b_only": [
+            "conductivity",
+            "oxygen"
+          ]
+        },
+        {
+          "record_id": "csw_11d4c2b5963d",
+          "type": "other",
+          "a_only": [
+            "fish trade",
+            "fisheries"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_158a0bc93acb",
+          "type": "different_subtree",
+          "a_only": [
+            "human settlements",
+            "infrastructure",
+            "sea level rise"
+          ],
+          "b_only": [
+            "sea level"
+          ]
+        },
+        {
+          "record_id": "csw_15b8edc358ab",
+          "type": "different_subtree",
+          "a_only": [
+            "seafloor topography"
+          ],
+          "b_only": [
+            "coastal",
+            "marine",
+            "park"
+          ]
+        },
+        {
+          "record_id": "csw_17343a71bfa8",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "coastal"
+          ]
+        },
+        {
+          "record_id": "csw_178633f4ecf2",
+          "type": "different_subtree",
+          "a_only": [
+            "glacier measurement",
+            "ice depth/thickness",
+            "ice sheet"
+          ],
+          "b_only": [
+            "glacier thickness/ice sheet thickness"
+          ]
+        },
+        {
+          "record_id": "csw_1b2344d8642e",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "geodetics"
+          ]
+        },
+        {
+          "record_id": "csw_1edadfb28b3a",
+          "type": "other",
+          "a_only": [
+            "gravity anomalies"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_207ea27518b7",
+          "type": "different_subtree",
+          "a_only": [
+            "igneous rocks",
+            "palaeovalley"
+          ],
+          "b_only": [
+            "bedrock lithology",
+            "geologic/tectonic/paleoclimate models",
+            "topography"
+          ]
+        },
+        {
+          "record_id": "csw_220b5bfa9912",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "river",
+            "water resources"
+          ]
+        },
+        {
+          "record_id": "csw_2d09b113c394",
+          "type": "other",
+          "a_only": [
+            "sediment"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_349c85f1e98e",
+          "type": "granularity",
+          "a_only": [
+            "administrative divisions"
+          ],
+          "b_only": [
+            "boundaries",
+            "infrastructure",
+            "population"
+          ]
+        },
+        {
+          "record_id": "csw_37bd97593d28",
+          "type": "different_subtree",
+          "a_only": [
+            "aquaculture",
+            "fish"
+          ],
+          "b_only": [
+            "marine"
+          ]
+        },
+        {
+          "record_id": "csw_3c1839ac798e",
+          "type": "different_subtree",
+          "a_only": [
+            "hydrography",
+            "salinity",
+            "water temperature"
+          ],
+          "b_only": [
+            "marine"
+          ]
+        },
+        {
+          "record_id": "csw_57d80031ae77",
+          "type": "different_subtree",
+          "a_only": [
+            "severe storm",
+            "tropical cyclone",
+            "wind risk",
+            "wind speed"
+          ],
+          "b_only": [
+            "population",
+            "severe storms",
+            "tropical cyclones"
+          ]
+        },
+        {
+          "record_id": "csw_8203b2134d23",
+          "type": "other",
+          "a_only": [
+            "biomass",
+            "density"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_a6a17ddb9cb5",
+          "type": "other",
+          "a_only": [
+            "radioactive elements",
+            "terrestrial dose rate",
+            "thorium"
+          ],
+          "b_only": [
+            "geodetics"
+          ]
+        },
+        {
+          "record_id": "csw_ac0db4a1859c",
+          "type": "different_subtree",
+          "a_only": [
+            "isotopes",
+            "regolith",
+            "sediment",
+            "strontium isotope"
+          ],
+          "b_only": [
+            "isotope ratios"
+          ]
+        },
+        {
+          "record_id": "csw_b68d51566c32",
+          "type": "different_subtree",
+          "a_only": [
+            "petroleum",
+            "source rock"
+          ],
+          "b_only": [
+            "carbon dioxide",
+            "carbon sequestration"
+          ]
+        },
+        {
+          "record_id": "csw_bc6a1b1d50f5",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "flood plain",
+            "lead",
+            "weathering"
+          ]
+        },
+        {
+          "record_id": "csw_bfaa9486d13b",
+          "type": "other",
+          "a_only": [
+            "coastal",
+            "contaminant",
+            "microplastic"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "csw_d30252d0207e",
+          "type": "granularity",
+          "a_only": [
+            "radioactive elements"
+          ],
+          "b_only": [
+            "elements",
+            "geodetics",
+            "potassium"
+          ]
+        },
+        {
+          "record_id": "csw_fc7aaad2873a",
+          "type": "different_subtree",
+          "a_only": [
+            "ocean currents",
+            "salinity",
+            "water pressure",
+            "water temperature"
+          ],
+          "b_only": [
+            "absolute salinity"
+          ]
+        },
+        {
+          "record_id": "dataone_001c2b36786d",
+          "type": "other",
+          "a_only": [
+            "vascular plant"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_008c4e3782ad",
+          "type": "other",
+          "a_only": [
+            "remnant native vegetation",
+            "vegetation condition"
+          ],
+          "b_only": [
+            "vegetation density"
+          ]
+        },
+        {
+          "record_id": "dataone_01105ea2a9a1",
+          "type": "other",
+          "a_only": [
+            "tick borne pathogen",
+            "zoonotic disease"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_02ec2a02b1dc",
+          "type": "other",
+          "a_only": [
+            "biogeochemistry",
+            "lake",
+            "stream chemistry"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_054bcabba86f",
+          "type": "different_subtree",
+          "a_only": [
+            "glacier melt",
+            "tidewater glacier"
+          ],
+          "b_only": [
+            "fronts",
+            "mean sea level"
+          ]
+        },
+        {
+          "record_id": "dataone_0706d7ea8426",
+          "type": "other",
+          "a_only": [
+            "x band radar"
+          ],
+          "b_only": [
+            "radar"
+          ]
+        },
+        {
+          "record_id": "dataone_079a2e9bb29e",
+          "type": "granularity",
+          "a_only": [
+            "soil depth"
+          ],
+          "b_only": [
+            "soils"
+          ]
+        },
+        {
+          "record_id": "dataone_08f4aa808889",
+          "type": "other",
+          "a_only": [
+            "cloud frequency"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_0bcadaeeedd8",
+          "type": "different_subtree",
+          "a_only": [
+            "soil heat flux",
+            "soil moisture",
+            "soil temperature"
+          ],
+          "b_only": [
+            "deltas"
+          ]
+        },
+        {
+          "record_id": "dataone_107db3dfbc46",
+          "type": "other",
+          "a_only": [
+            "bottlenose whale"
+          ],
+          "b_only": [
+            "marine mammals"
+          ]
+        },
+        {
+          "record_id": "dataone_10f1f0f16ee5",
+          "type": "other",
+          "a_only": [
+            "air temperature",
+            "cloudiness",
+            "precipitation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_12e438e67644",
+          "type": "other",
+          "a_only": [
+            "snow bed",
+            "soil moisture"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_16407f790eed",
+          "type": "different_subtree",
+          "a_only": [
+            "water temperature"
+          ],
+          "b_only": [
+            "boreholes",
+            "geothermal temperature"
+          ]
+        },
+        {
+          "record_id": "dataone_166441859930",
+          "type": "other",
+          "a_only": [
+            "sidescan sonar",
+            "swath bathymetry"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_17d370ee299d",
+          "type": "other",
+          "a_only": [
+            "land cover",
+            "reserve boundary"
+          ],
+          "b_only": [
+            "soils",
+            "vegetation"
+          ]
+        },
+        {
+          "record_id": "dataone_1af19195eb5a",
+          "type": "other",
+          "a_only": [
+            "dielectric constant"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_1b501325dbf8",
+          "type": "other",
+          "a_only": [
+            "carbon abatement",
+            "climate economy model"
+          ],
+          "b_only": [
+            "carbon",
+            "socioeconomics"
+          ]
+        },
+        {
+          "record_id": "dataone_1d763864e8d6",
+          "type": "other",
+          "a_only": [
+            "snow depth",
+            "snow water equivalent"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_1fcb07180aa1",
+          "type": "different_subtree",
+          "a_only": [
+            "ice core",
+            "paleotemperature",
+            "permafrost"
+          ],
+          "b_only": [
+            "coastal"
+          ]
+        },
+        {
+          "record_id": "dataone_22d745c0a5fb",
+          "type": "other",
+          "a_only": [
+            "geocryology"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_2318ecddacf0",
+          "type": "other",
+          "a_only": [
+            "multibeam",
+            "seafloor mapping"
+          ],
+          "b_only": [
+            "islands"
+          ]
+        },
+        {
+          "record_id": "dataone_232bf38c0de1",
+          "type": "other",
+          "a_only": [
+            "tree health",
+            "urban forest"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_23619c28ae8c",
+          "type": "other",
+          "a_only": [
+            "dall s porpoise"
+          ],
+          "b_only": [
+            "marine mammals"
+          ]
+        },
+        {
+          "record_id": "dataone_237f080d25b7",
+          "type": "other",
+          "a_only": [
+            "river catchment"
+          ],
+          "b_only": [
+            "river",
+            "watershed/drainage basin"
+          ]
+        },
+        {
+          "record_id": "dataone_2bada6c45999",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "land/ocean/ice mask"
+          ]
+        },
+        {
+          "record_id": "dataone_2d4fc39f0df6",
+          "type": "other",
+          "a_only": [
+            "anthropogenic biome",
+            "land cover",
+            "land use"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_2def4818d8df",
+          "type": "different_subtree",
+          "a_only": [
+            "climate adaptation",
+            "socioeconomics"
+          ],
+          "b_only": [
+            "fish"
+          ]
+        },
+        {
+          "record_id": "dataone_347677cadf0a",
+          "type": "other",
+          "a_only": [
+            "land cover",
+            "landsat imagery"
+          ],
+          "b_only": [
+            "land use/land cover",
+            "soils"
+          ]
+        },
+        {
+          "record_id": "dataone_52327f9d18c9",
+          "type": "other",
+          "a_only": [
+            "agricultural statistics",
+            "land use"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_909ae13a0a0f",
+          "type": "other",
+          "a_only": [
+            "ground cover",
+            "point intercept"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dataone_b67bb38fd744",
+          "type": "other",
+          "a_only": [
+            "sediment mobilization",
+            "wildfire"
+          ],
+          "b_only": [
+            "sediment transport",
+            "sediments",
+            "wildfires"
+          ]
+        },
+        {
+          "record_id": "dataone_d266c95c30c7",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "deltas",
+            "plankton"
+          ]
+        },
+        {
+          "record_id": "dataone_e8143f0465f2",
+          "type": "other",
+          "a_only": [
+            "grab sample",
+            "sediment description"
+          ],
+          "b_only": [
+            "islands"
+          ]
+        },
+        {
+          "record_id": "dcat_06b4ff92c75e",
+          "type": "other",
+          "a_only": [
+            "bird distribution",
+            "habitat preference"
+          ],
+          "b_only": [
+            "park"
+          ]
+        },
+        {
+          "record_id": "dcat_0f1acfbcacb7",
+          "type": "other",
+          "a_only": [
+            "thermal stabilisation"
+          ],
+          "b_only": [
+            "infrastructure"
+          ]
+        },
+        {
+          "record_id": "dcat_0f6da2e5976e",
+          "type": "other",
+          "a_only": [
+            "flora",
+            "pteridophyte"
+          ],
+          "b_only": [
+            "plants",
+            "vegetation",
+            "waterfall"
+          ]
+        },
+        {
+          "record_id": "dcat_0f7ef9b5c4a8",
+          "type": "other",
+          "a_only": [
+            "mobile invertebrate"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_0fbd1f83950f",
+          "type": "other",
+          "a_only": [],
+          "b_only": [
+            "benthic"
+          ]
+        },
+        {
+          "record_id": "dcat_0fcabe6124e4",
+          "type": "other",
+          "a_only": [
+            "climate scenario",
+            "precipitation"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_105c2d06b761",
+          "type": "other",
+          "a_only": [
+            "sea state",
+            "wave forecast"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_113a8dd660a9",
+          "type": "different_subtree",
+          "a_only": [
+            "contaminants"
+          ],
+          "b_only": [
+            "hydrocarbons",
+            "ocean contaminants"
+          ]
+        },
+        {
+          "record_id": "dcat_11a00c7ae314",
+          "type": "other",
+          "a_only": [
+            "alpine"
+          ],
+          "b_only": [
+            "mountains"
+          ]
+        },
+        {
+          "record_id": "dcat_128f59891b13",
+          "type": "other",
+          "a_only": [
+            "vegetation analysis"
+          ],
+          "b_only": [
+            "plants"
+          ]
+        },
+        {
+          "record_id": "dcat_19e67615ec86",
+          "type": "other",
+          "a_only": [
+            "nature conservation",
+            "regional park"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_1e5ca617ea99",
+          "type": "other",
+          "a_only": [
+            "bark beetle",
+            "forest disturbance"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_2189432094ae",
+          "type": "other",
+          "a_only": [
+            "weather model"
+          ],
+          "b_only": []
+        },
+        {
+          "record_id": "dcat_2729f8de6dd2",
+          "type": "different_subtree",
+          "a_only": [
+            "climate adaptation",
+            "mountain tourism"
+          ],
+          "b_only": [
+            "mountains",
+            "tourism",
+            "trails"
+          ]
+        },
+        {
+          "record_id": "dcat_29cc7f765d31",
+          "type": "other",
+          "a_only": [
+            "hydroclimate"
+          ],
+          "b_only": [
+            "snow cover"
+          ]
+        },
+        {
+          "record_id": "dcat_3057f819d85e",
+          "type": "granularity",
+          "a_only": [
+            "vertical wind velocity/speed"
+          ],
+          "b_only": [
+            "wind dynamics"
+          ]
+        },
+        {
+          "record_id": "dcat_3e4f650d0594",
+          "type": "other",
+          "a_only": [
+            "pollen analysis",
+            "vegetation history"
+          ],
+          "b_only": []
+        }
+      ]
+    }
+  ],
+  "median": 0.4374,
+  "min": 0.4123,
+  "passed": false,
+  "fleiss": null,
+  "fleiss_reason": "轮转双标设计（1-100 XJH+WWT / 101-200 WWT+QRF / 201-300 XJH+QRF），三人全标重叠 0 条，Fleiss 不可算",
+  "sensitivity": {
+    "keywords_only": {
+      "QRF|WWT": 0.4322,
+      "QRF|XJH": 0.4156,
+      "WWT|XJH": 0.5845
+    }
+  }
+}
