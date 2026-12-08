@@ -23,6 +23,9 @@ output/*
 !output/labels_xjh.csv
 !output/labels_wwt.csv
 !output/labels_qrf.csv
+# T-C7 的一致性结果与分歧清单：S2 仲裁直接消费
+!output/kappa.json
+!output/kappa_divergence.csv
 logs/
 *.log
 run_*.jsonl
