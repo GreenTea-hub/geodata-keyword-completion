@@ -26,6 +26,8 @@ output/*
 # T-C7 的一致性结果与分歧清单：S2 仲裁直接消费
 !output/kappa.json
 !output/kappa_divergence.csv
+# S2 仲裁工作单（机械合并结果，人工接着填）
+!output/arbitration_300.csv
 logs/
 *.log
 run_*.jsonl
