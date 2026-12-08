@@ -67,7 +67,7 @@ dataone_166441859930,"{""v"": 1, ""keywords"": [""BACKSCATTER"", ""BATHYMETRY""]
 dataone_347677cadf0a,"{""v"": 1, ""keywords"": [""SOIL MOISTURE""], ""free_keywords"": [""land cover"", ""landsat imagery""], ""note"": ""原 free soil moisture，移入 keywords""}",65,2026-12-07T15:50:02
 dataone_1af19195eb5a,"{""v"": 1, ""keywords"": [""SOIL MOISTURE"", ""SOIL TEMPERATURE""], ""free_keywords"": [""dielectric constant""], ""note"": ""原 free soil moisture，移入 keywords；原 free soil temperature，移入 keywords""}",70,2026-12-07T15:50:02
 dataone_909ae13a0a0f,"{""v"": 1, ""keywords"": [""VEGETATION COVER""], ""free_keywords"": [""ground cover"", ""point intercept""], ""note"": ""受控词不足 3 个；VEGETATION 是 VEGETATION COVER 的父节点，按只留子处理""}",75,2026-12-04T16:57:31
-dataone_17d370ee299d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""land cover"", ""reserve boundary""], ""note"": ""历史地图扫描件；土壤与土地覆盖属 AGRICULTURE/LAND SURFACE 分支，无可用受控词""}",65,2026-12-04T16:57:31
+dataone_17d370ee299d,"{""v"": 1, ""keywords"": [""LAND USE/LAND COVER""], ""free_keywords"": [""land cover"", ""reserve boundary""], ""note"": ""口径修订后补标：原记『土壤与土地覆盖属 AGRICULTURE/LAND SURFACE 分支，无可用受控词』有误；LAND USE/LAND COVER 是 LAND SURFACE 下的 Term，地图正文明确描述 land cover""}",65,2026-12-08T09:00:08
 dataone_232bf38c0de1,"{""v"": 1, ""keywords"": [""FORESTS""], ""free_keywords"": [""urban forest"", ""tree health""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",45,2026-12-04T16:57:31
 dataone_2d4419004a7a,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；有机化学合成数据，不是地学数据集""}",35,2026-12-04T16:57:31
 dataone_1b501325dbf8,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""carbon abatement"", ""climate economy model""], ""note"": ""气候经济学建模数据；CARBON 词条指土壤碳，同名不同义，未采用""}",70,2026-12-04T16:57:31
@@ -133,14 +133,14 @@ dryad_1a393d3e7810,"{""v"": 1, ""keywords"": [""GRASSLANDS"", ""PLANTS"", ""ARTH
 dryad_0bdd1cb57527,"{""v"": 1, ""keywords"": [""BIRDS""], ""free_keywords"": [], ""note"": ""口径修订后补标：原 0 词（三分支）""}",65,2026-12-07T15:50:03
 dryad_3282c6bbfd18,"{""v"": 1, ""keywords"": [""FISH""], ""free_keywords"": [""river discharge"", ""stock recruitment""], ""note"": ""受控词不足 3 个；流速/径流属 TERRESTRIAL HYDROSPHERE 分支，改列自由词""}",75,2026-12-04T17:04:10
 dryad_3f9f2d15bd3c,"{""v"": 1, ""keywords"": [""PRECIPITATION""], ""free_keywords"": [""hydrologic model""], ""note"": ""原 free precipitation，移入 keywords""}",80,2026-12-07T15:50:03
-csw_82a600ad1cfe,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""ocean climatology"", ""chemical data""], ""note"": ""EMODnet 化学数据地图服务；OCEANS 是 Topic 级不可用，其余无命中""}",40,2026-12-04T17:04:10
+csw_82a600ad1cfe,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [""ocean climatology"", ""chemical data""], ""note"": ""口径修订后补标：原记『OCEANS 是 Topic 级不可用，其余无命中』系漏查；OCEAN CHEMISTRY 是 OCEANS 下一层的 Term，非 Topic""}",40,2026-12-08T09:00:08
 csw_c83387a5bae3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:04:10
 csw_830aabc17d0d,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:04:10
 csw_565ef66823ec,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述只有 Web Map Service for EMODNET Project，无主题信息""}",30,2026-12-04T17:04:10
 csw_ec7e0c1fe97d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述与标题重复，无主题信息""}",30,2026-12-04T17:04:10
 csw_b18bcc64bfd3,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [""marine data""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:04:10
 csw_11d53af8d360,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；EMODnet 化学 CDI 服务入口，无主题信息""}",35,2026-12-04T17:04:59
-csw_3ef4ed894987,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""marine chemistry""], ""note"": ""EMODnet 化学数据服务；MARINE 词条指湿地生态系统，与数据集不符，未采用""}",45,2026-12-04T17:05:00
+csw_3ef4ed894987,"{""v"": 1, ""keywords"": [""OCEAN CHEMISTRY""], ""free_keywords"": [""marine chemistry""], ""note"": ""口径修订后补标：原记『MARINE 词条指湿地生态系统』正确，MARINE 不采用；OCEAN CHEMISTRY（OCEANS 下 Term）可用，服务为 EMODnet Chemistry 化学数据集""}",45,2026-12-08T09:00:08
 csw_2888d7fd7506,"{""v"": 1, ""keywords"": [""BATHYMETRY""], ""free_keywords"": [""marine data""], ""note"": ""受控词不足 3 个；MARINE 词条指湿地生态系统，与数据集不符，未采用""}",45,2026-12-04T17:05:00
 dcat_0099982405e6,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；牲畜档案管理数据，非地学数据集""}",30,2026-12-04T17:05:00
 dcat_20b2ae57de48,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；牲畜分布统计，属 AGRICULTURE 分支，无可用受控词""}",30,2026-12-04T17:05:00
@@ -161,7 +161,7 @@ dcat_208e05da2c78,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"":
 dcat_1e12c58e2625,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；汉堡州进口统计，非地学数据集""}",25,2026-12-04T17:05:01
 dcat_0e4782f275f3,"{""v"": 1, ""keywords"": [""ADMINISTRATIVE DIVISIONS""], ""free_keywords"": [], ""note"": ""口径修订后补标：原 0 词（三分支）""}",40,2026-12-07T15:50:04
 dcat_80c97e02838c,"{""v"": 1, ""keywords"": [""WIND FARM""], ""free_keywords"": [], ""note"": ""原 free wind farm，移入 keywords""}",30,2026-12-07T15:50:04
-dcat_3f1a2f11f17e,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""soil body"", ""soil map""], ""note"": ""INSPIRE 土壤图幅数据；土壤属 AGRICULTURE/LAND SURFACE 分支，无可用受控词""}",40,2026-12-04T17:06:36
+dcat_3f1a2f11f17e,"{""v"": 1, ""keywords"": [""SOIL CLASSIFICATION""], ""free_keywords"": [""soil body"", ""soil map""], ""note"": ""口径修订后补标：原记『土壤属 AGRICULTURE/LAND SURFACE 分支，无可用受控词』有误；SOIL CLASSIFICATION 在其下（LAND SURFACE > SOILS > SOIL CLASSIFICATION，VL1），按 §5.1 取子不标 SOILS""}",40,2026-12-08T09:00:08
 dcat_05d565fa1755,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；零售业营业额统计，非地学数据集""}",25,2026-12-04T17:06:36
 dcat_1291d9622778,"{""v"": 1, ""keywords"": [], ""free_keywords"": [], ""note"": ""仅标题：描述为空；交通网络主题的下载服务入口，无主题信息""}",25,2026-12-04T17:06:36
 dcat_487850e33a97,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""groundwater monitoring""], ""note"": ""仅标题：描述为空；地下水属 TERRESTRIAL HYDROSPHERE 分支，无可用受控词""}",30,2026-12-04T17:06:36
@@ -170,17 +170,17 @@ gbif_1568694fc091,"{""v"": 1, ""keywords"": [""ISLANDS""], ""free_keywords"": ["
 gbif_19ce32c64d6b,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""new species"", ""braconid wasp""], ""note"": ""仅标题：描述为空；分类学新种记述，词表无对应类群受控词""}",40,2026-12-04T17:06:36
 gbif_2e77b414bab9,"{""v"": 1, ""keywords"": [""COASTAL""], ""free_keywords"": [""white shark"", ""seasonal movement""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",40,2026-12-04T17:06:36
 gbif_2b5aa9e56ffc,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""herbarium"", ""plant specimen""], ""note"": ""仅标题：描述为空；COASTAL 命中的是校名里的 Coastal Carolina，未采用""}",30,2026-12-04T17:06:36
-gbif_1f3f462e4539,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""flora"", ""botanical observation""], ""note"": ""植物区系观测记录，词表无对应受控词（PLANTS 只到类群一级，不足以代表观测数据）""}",50,2026-12-04T17:06:36
+gbif_1f3f462e4539,"{""v"": 1, ""keywords"": [""PLANTS"", ""FUNGI""], ""free_keywords"": [""flora"", ""botanical observation""], ""note"": ""口径修订后补标：原记『PLANTS 只到类群一级，不足以代表观测数据』过于保守；PLANTS / FUNGI 均为 Term 级（BIOLOGICAL CLASSIFICATION 下），§5.2 只禁 Topic；描述原文 flore / fonge 即植物与真菌""}",50,2026-12-08T09:00:08
 gbif_0b71187c0fb9,"{""v"": 1, ""keywords"": [""BENTHIC"", ""VEGETATION"", ""SPECIES DISTRIBUTION"", ""FJORDS""], ""free_keywords"": [], ""note"": """"}",60,2026-12-04T17:06:45
 gbif_25cf52707454,"{""v"": 1, ""keywords"": [""INSECTS"", ""POLLINATOR SPECIES""], ""free_keywords"": [], ""note"": ""描述误判修正：原 note 写描述为空，实际 desc_len=1000，按描述重标""}",40,2026-12-07T15:50:04
 gbif_0552f842f791,"{""v"": 1, ""keywords"": [""VEGETATION SPECIES"", ""PLANTS""], ""free_keywords"": [""vegetation survey""], ""note"": ""原标 VEGETATION，升级为 VEGETATION SPECIES""}",55,2026-12-07T15:50:04
 gbif_149cb0a8e87e,"{""v"": 1, ""keywords"": [""COASTAL"", ""AQUATIC ECOSYSTEMS""], ""free_keywords"": [""blue carbon"", ""habitat restoration""], ""note"": ""受控词不足 3 个；ECOSYSTEMS 是 AQUATIC ECOSYSTEMS 的父节点，按只留子处理""}",60,2026-12-04T17:06:45
-gbif_3775122aa1f3,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""mammal survey"", ""quarry""], ""note"": ""采石场项目的哺乳动物跟踪调查，词表无对应受控词""}",40,2026-12-04T17:06:45
+gbif_3775122aa1f3,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""mammal survey"", ""quarry""], ""note"": ""口径修订后补标：原记『词表无对应受控词』有误；MAMMALS（ANIMALS/VERTEBRATES 下 VL1）+ SPECIES DISTRIBUTION（SPECIES/POPULATION INTERACTIONS 下 VL2），数据为采石场项目哺乳动物跟踪记录""}",40,2026-12-08T09:00:09
 gbif_1aca429e247c,"{""v"": 1, ""keywords"": [""MAMMALS"", ""POLLEN""], ""free_keywords"": [""oligocene fossil""], ""note"": ""受控词不足 3 个；MACROFOSSILS 属 PALEOCLIMATE 分支，未采用""}",55,2026-12-04T17:06:45
 gbif_274ef84ec213,"{""v"": 1, ""keywords"": [""SEALS/SEA LIONS/WALRUSES"", ""PACK ICE""], ""free_keywords"": [], ""note"": ""原 free pack ice，移入 keywords；原 BIOMASS 属 VEGETATION 子树，与海豹生物量不同义，按 §4.2 删除""}",60,2026-12-07T15:50:04
 gbif_12f86822536d,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""new species"", ""lanternfish""], ""note"": ""仅标题：描述为空；只有 OCEANS 大类命中（Topic 级不可用），改列自由词""}",35,2026-12-04T17:06:46
 gbif_05cce9d05ecf,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""manta ray"", ""satellite telemetry""], ""note"": ""仅标题：描述为空；海洋蝠鲼卫星标记，词表无对应受控词""}",35,2026-12-04T17:08:05
-gbif_293d258fb706,"{""v"": 1, ""keywords"": [], ""free_keywords"": [""mammal survey"", ""protected species""], ""note"": ""保护区哺乳动物调查，词表无对应受控词""}",45,2026-12-04T17:08:05
+gbif_293d258fb706,"{""v"": 1, ""keywords"": [""MAMMALS"", ""SPECIES DISTRIBUTION""], ""free_keywords"": [""mammal survey"", ""protected species""], ""note"": ""口径修订后补标：原记『词表无对应受控词』有误；MAMMALS + SPECIES DISTRIBUTION；数据为 3 种受保护哺乳动物的分布/出现记录""}",45,2026-12-08T09:00:09
 gbif_0adfd4b01a42,"{""v"": 1, ""keywords"": [""FUNGI""], ""free_keywords"": [""herbarium"", ""nothofagus forest""], ""note"": ""受控词不足 3 个""}",40,2026-12-04T17:08:05
 gbif_2f71fcf0c8d0,"{""v"": 1, ""keywords"": [""PLANTS""], ""free_keywords"": [""rare plant"", ""red list""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:08:05
 gbif_01e3b0acd354,"{""v"": 1, ""keywords"": [""BIRDS""], ""free_keywords"": [""nest box"", ""citizen science""], ""note"": ""仅标题：描述为空；受控词不足 3 个""}",35,2026-12-04T17:08:06
