@@ -1,0 +1,301 @@
+﻿record_id,label_json,adjudicated,reason
+csw_8203b2134d23,"{""v"":1,""keywords"":[""BENTHIC"",""BIOMASS"",""COPEPODS""],""free_keywords"":[]}",1,人工裁定；纳入：BIOMASS；排除：DENSITY
+csw_03d88bdc0a5a,"{""v"":1,""keywords"":[""NORMALIZED DIFFERENCE VEGETATION INDEX (NDVI)""],""free_keywords"":[]}",1,两人一致
+csw_2d09b113c394,"{""v"":1,""keywords"":[""BENTHIC"",""BIOMASS"",""MUSSELS"",""PARTICLE SIZE""],""free_keywords"":[]}",1,两人一致
+csw_11d4c2b5963d,"{""v"":1,""keywords"":[""ANCHOVIES/HERRINGS"",""FISHERIES""],""free_keywords"":[]}",1,人工裁定；纳入：FISHERIES
+csw_158a0bc93acb,"{""v"":1,""keywords"":[""COASTAL"",""HUMAN SETTLEMENTS"",""INFRASTRUCTURE"",""SEA LEVEL RISE"",""STORM SURGE""],""free_keywords"":[]}",1,人工裁定；纳入：HUMAN SETTLEMENTS、INFRASTRUCTURE、SEA LEVEL RISE；排除：SEA LEVEL
+csw_09445da4259a,"{""v"":1,""keywords"":[""GLACIATION"",""OCEAN UPWELLING/DOWNWELLING""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIATION、OCEAN UPWELLING/DOWNWELLING；排除：ABYSSAL、COAL
+csw_1edadfb28b3a,"{""v"":1,""keywords"":[""GRAVITY""],""free_keywords"":[]}",1,人工裁定；排除：GRAVITY ANOMALIES
+csw_178633f4ecf2,"{""v"":1,""keywords"":[""GLACIER THICKNESS/ICE SHEET THICKNESS""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIER THICKNESS/ICE SHEET THICKNESS；排除：ICE DEPTH/THICKNESS
+csw_0d66a4e477f4,"{""v"":1,""keywords"":[""CONDUCTIVITY"",""HYDROGRAPHY"",""OXYGEN"",""WATER TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：CONDUCTIVITY、HYDROGRAPHY、OXYGEN、WATER TEMPERATURE；排除：DISSOLVED OXYGEN、SALINITY
+csw_349c85f1e98e,"{""v"":1,""keywords"":[""ADMINISTRATIVE DIVISIONS""],""free_keywords"":[]}",1,人工裁定；排除：INFRASTRUCTURE、POPULATION
+csw_57d80031ae77,"{""v"":1,""keywords"":[""SEVERE STORMS"",""TROPICAL CYCLONES""],""free_keywords"":[]}",1,人工裁定；纳入：SEVERE STORMS、TROPICAL CYCLONES；排除：POPULATION、WIND SPEED
+csw_37bd97593d28,"{""v"":1,""keywords"":[""AQUACULTURE"",""FISH""],""free_keywords"":[]}",1,人工裁定；纳入：AQUACULTURE、FISH；排除：MARINE
+csw_15b945da4a07,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+csw_15aa4a3dde41,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+csw_0a853dda3b5b,"{""v"":1,""keywords"":[""GEOCHEMISTRY"",""MAJOR ELEMENTS"",""VOLCANO""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+csw_3c1839ac798e,"{""v"":1,""keywords"":[""CONDUCTIVITY""],""free_keywords"":[]}",1,人工裁定；排除：HYDROGRAPHY、MARINE、SALINITY、WATER TEMPERATURE
+csw_fc7aaad2873a,"{""v"":1,""keywords"":[""ABSOLUTE SALINITY"",""OCEAN CURRENTS"",""WATER PRESSURE"",""WATER TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：ABSOLUTE SALINITY、OCEAN CURRENTS、WATER PRESSURE、WATER TEMPERATURE；排除：SALINITY
+csw_17343a71bfa8,"{""v"":1,""keywords"":[""COASTAL"",""SEA LEVEL"",""TIDES""],""free_keywords"":[]}",1,人工裁定；纳入：COASTAL
+csw_15b8edc358ab,"{""v"":1,""keywords"":[""BACKSCATTER"",""BATHYMETRY""],""free_keywords"":[]}",1,人工裁定；排除：COASTAL、MARINE、PARK、SEAFLOOR TOPOGRAPHY
+csw_ac0db4a1859c,"{""v"":1,""keywords"":[""ISOTOPE RATIOS"",""ISOTOPES""],""free_keywords"":[]}",1,人工裁定；纳入：ISOTOPE RATIOS、ISOTOPES
+csw_b68d51566c32,"{""v"":1,""keywords"":[""HYDROCARBONS"",""PETROLEUM""],""free_keywords"":[]}",1,人工裁定；纳入：PETROLEUM；排除：CARBON DIOXIDE、CARBON SEQUESTRATION
+csw_08a6593925e3,"{""v"":1,""keywords"":[""CARBONATE"",""STRATIGRAPHIC SEQUENCE""],""free_keywords"":[]}",1,人工裁定；纳入：STRATIGRAPHIC SEQUENCE；排除：MARINE、PARK、PELAGIC
+csw_063d1435b4ca,"{""v"":1,""keywords"":[""HYDROGRAPHY"",""VEGETATION""],""free_keywords"":[]}",1,两人一致
+csw_adf61e45b295,"{""v"":1,""keywords"":[""SURFACE CURRENTS""],""free_keywords"":[]}",1,两人一致
+csw_0afae8e33195,"{""v"":1,""keywords"":[""GRAVITY""],""free_keywords"":[]}",1,人工裁定；排除：GRAVITY ANOMALIES
+csw_0c0f971f47d2,"{""v"":1,""keywords"":[""AQUIFER RECHARGE"",""AQUIFERS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：AQUIFER RECHARGE、AQUIFERS、VEGETATION
+csw_d30252d0207e,"{""v"":1,""keywords"":[""GAMMA RAY"",""POTASSIUM"",""RADIOACTIVE ELEMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：POTASSIUM；排除：GEODETICS
+csw_bc6a1b1d50f5,"{""v"":1,""keywords"":[""FLOOD PLAIN"",""ISOTOPE RATIOS"",""LEAD"",""SEDIMENTS"",""SOILS""],""free_keywords"":[]}",1,人工裁定；纳入：FLOOD PLAIN、LEAD；排除：WEATHERING
+csw_a6a17ddb9cb5,"{""v"":1,""keywords"":[""GAMMA RAY"",""POTASSIUM"",""RADIOACTIVE ELEMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：RADIOACTIVE ELEMENTS；排除：GEODETICS
+csw_05a0c4733042,"{""v"":1,""keywords"":[""BOREHOLES"",""GROUND WATER"",""SALINITY""],""free_keywords"":[]}",1,人工裁定；纳入：BOREHOLES、GROUND WATER；排除：WATER RESOURCES
+csw_2a93fa633780,"{""v"":1,""keywords"":[""MINERALS""],""free_keywords"":[]}",1,两人一致
+csw_bfaa9486d13b,"{""v"":1,""keywords"":[""COASTAL"",""LAGOONS"",""NUTRIENTS"",""TRACE METALS""],""free_keywords"":[]}",1,人工裁定；纳入：COASTAL
+csw_1b2344d8642e,"{""v"":1,""keywords"":[""TERRAIN ELEVATION""],""free_keywords"":[]}",1,人工裁定；排除：GEODETICS
+csw_207ea27518b7,"{""v"":1,""keywords"":[""GEOLOGIC/TECTONIC/PALEOCLIMATE MODELS"",""IGNEOUS ROCKS"",""TOPOGRAPHY""],""free_keywords"":[]}",1,人工裁定；纳入：GEOLOGIC/TECTONIC/PALEOCLIMATE MODELS、IGNEOUS ROCKS、TOPOGRAPHY；排除：BEDROCK LITHOLOGY
+csw_220b5bfa9912,"{""v"":1,""keywords"":[""GROUND WATER""],""free_keywords"":[]}",1,人工裁定；排除：RIVER、WATER RESOURCES
+dataone_08ae3ae689e3,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_1eec5351442e,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_001c2b36786d,"{""v"":1,""keywords"":[""PLANTS"",""VEGETATION SPECIES""],""free_keywords"":[]}",1,两人一致
+dataone_008c4e3782ad,"{""v"":1,""keywords"":[""DOMINANT SPECIES"",""ROADSIDE"",""VEGETATION DENSITY""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION DENSITY
+dataone_16407f790eed,"{""v"":1,""keywords"":[""BOREHOLES"",""GEOTHERMAL TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：BOREHOLES、GEOTHERMAL TEMPERATURE；排除：WATER TEMPERATURE
+dataone_141481df9dca,"{""v"":1,""keywords"":[""CARBON""],""free_keywords"":[]}",1,两人一致
+dataone_0706d7ea8426,"{""v"":1,""keywords"":[""PRECIPITATION RATE"",""RADAR"",""SOLID PRECIPITATION""],""free_keywords"":[]}",1,人工裁定；纳入：RADAR
+dataone_10f1f0f16ee5,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""PRECIPITATION"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：AIR TEMPERATURE、PRECIPITATION
+dataone_2def4818d8df,"{""v"":1,""keywords"":[""CLIMATE ADAPTATION"",""SOCIOECONOMICS""],""free_keywords"":[]}",1,人工裁定；纳入：CLIMATE ADAPTATION、SOCIOECONOMICS；排除：FISH
+dataone_20274d7f3d3f,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_08f4aa808889,"{""v"":1,""keywords"":[""CLOUD AMOUNT"",""CLOUD FREQUENCY"",""NITRATE""],""free_keywords"":[]}",1,人工裁定；纳入：CLOUD FREQUENCY
+dataone_22d745c0a5fb,"{""v"":1,""keywords"":[""FROZEN GROUND"",""PERMAFROST""],""free_keywords"":[]}",1,两人一致
+dataone_054bcabba86f,"{""v"":1,""keywords"":[""CONDUCTIVITY"",""FJORDS"",""GLACIER MELT"",""WATER TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIER MELT；排除：FRONTS、MEAN SEA LEVEL
+dataone_2bada6c45999,"{""v"":1,""keywords"":[""ICE SHEETS"",""LAND/OCEAN/ICE MASK""],""free_keywords"":[]}",1,人工裁定；纳入：LAND/OCEAN/ICE MASK
+dataone_1d763864e8d6,"{""v"":1,""keywords"":[""SNOW DENSITY"",""SNOW DEPTH"",""SNOW WATER EQUIVALENT""],""free_keywords"":[]}",1,人工裁定；纳入：SNOW DEPTH、SNOW WATER EQUIVALENT
+dataone_dbf5cdcf0ffd,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_01105ea2a9a1,"{""v"":1,""keywords"":[""GENOMICS""],""free_keywords"":[]}",1,两人一致
+dataone_2d4fc39f0df6,"{""v"":1,""keywords"":[""PASTURE"",""URBAN LANDS""],""free_keywords"":[]}",1,两人一致
+dataone_52327f9d18c9,"{""v"":1,""keywords"":[""FORESTS""],""free_keywords"":[]}",1,两人一致
+dataone_107db3dfbc46,"{""v"":1,""keywords"":[""TOOTHED WHALES""],""free_keywords"":[]}",1,人工裁定；排除：MARINE MAMMALS
+dataone_23619c28ae8c,"{""v"":1,""keywords"":[""TOOTHED WHALES""],""free_keywords"":[]}",1,人工裁定；排除：MARINE MAMMALS
+dataone_079a2e9bb29e,"{""v"":1,""keywords"":[""SOIL DEPTH"",""SOIL MOISTURE""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+dataone_12e438e67644,"{""v"":1,""keywords"":[""SOIL MOISTURE"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SOIL MOISTURE
+dataone_b67bb38fd744,"{""v"":1,""keywords"":[""SEDIMENT TRANSPORT"",""SEDIMENTS"",""WILDFIRES""],""free_keywords"":[]}",1,人工裁定；纳入：SEDIMENT TRANSPORT、SEDIMENTS、WILDFIRES
+dataone_e8143f0465f2,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：ISLANDS
+dataone_1fcb07180aa1,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：COASTAL、PERMAFROST
+dataone_d266c95c30c7,"{""v"":1,""keywords"":[""ALKALINITY"",""BENTHIC"",""FORAMINIFERS"",""NUTRIENTS"",""WATER MASSES""],""free_keywords"":[]}",1,人工裁定；排除：DELTAS、PLANKTON
+dataone_0c65a5aed8b7,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_2318ecddacf0,"{""v"":1,""keywords"":[""BACKSCATTER""],""free_keywords"":[]}",1,人工裁定；排除：ISLANDS
+dataone_166441859930,"{""v"":1,""keywords"":[""BACKSCATTER"",""BATHYMETRY""],""free_keywords"":[]}",1,两人一致
+dataone_347677cadf0a,"{""v"":1,""keywords"":[""LAND USE/LAND COVER"",""SOIL MOISTURE""],""free_keywords"":[]}",1,人工裁定；纳入：LAND USE/LAND COVER；排除：SOILS
+dataone_1af19195eb5a,"{""v"":1,""keywords"":[""SOIL MOISTURE"",""SOIL TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+dataone_909ae13a0a0f,"{""v"":1,""keywords"":[""VEGETATION COVER""],""free_keywords"":[]}",1,两人一致
+dataone_17d370ee299d,"{""v"":1,""keywords"":[""LAND USE/LAND COVER"",""SOILS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SOILS、VEGETATION
+dataone_232bf38c0de1,"{""v"":1,""keywords"":[""FORESTS""],""free_keywords"":[]}",1,两人一致
+dataone_2d4419004a7a,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dataone_1b501325dbf8,"{""v"":1,""keywords"":[""SOCIOECONOMICS""],""free_keywords"":[]}",1,人工裁定；纳入：SOCIOECONOMICS；排除：CARBON
+dataone_11f334c3085e,"{""v"":1,""keywords"":[""SOIL MOISTURE"",""SOIL TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+dataone_237f080d25b7,"{""v"":1,""keywords"":[""RIVER"",""WATERSHED/DRAINAGE BASIN""],""free_keywords"":[]}",1,人工裁定；纳入：RIVER、WATERSHED/DRAINAGE BASIN
+dataone_0bcadaeeedd8,"{""v"":1,""keywords"":[""SOIL MOISTURE"",""SOIL TEMPERATURE"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SOIL MOISTURE、SOIL TEMPERATURE；排除：DELTAS
+dataone_02ec2a02b1dc,"{""v"":1,""keywords"":[""ECOSYSTEMS""],""free_keywords"":[]}",1,两人一致
+dcat_128f59891b13,"{""v"":1,""keywords"":[""PLANTS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：PLANTS
+dcat_0fbd1f83950f,"{""v"":1,""keywords"":[""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；排除：BENTHIC
+dcat_19e67615ec86,"{""v"":1,""keywords"":[""FORESTS"",""PARK""],""free_keywords"":[]}",1,两人一致
+dcat_2729f8de6dd2,"{""v"":1,""keywords"":[""MOUNTAINS"",""TOURISM"",""TRAILS""],""free_keywords"":[]}",1,人工裁定；纳入：MOUNTAINS、TOURISM、TRAILS；排除：CLIMATE ADAPTATION
+dcat_1e5ca617ea99,"{""v"":1,""keywords"":[""FORESTS""],""free_keywords"":[]}",1,两人一致
+dcat_2189432094ae,"{""v"":1,""keywords"":[""PRECIPITATION""],""free_keywords"":[]}",1,两人一致
+dcat_2384b86ff848,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""PRECIPITATION""],""free_keywords"":[]}",1,两人一致
+dcat_0fcabe6124e4,"{""v"":1,""keywords"":[""EVAPORATION"",""PRECIPITATION""],""free_keywords"":[]}",1,人工裁定；纳入：PRECIPITATION
+dcat_06b4ff92c75e,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：PARK
+dcat_29cc7f765d31,"{""v"":1,""keywords"":[""GLACIERS"",""PERMAFROST""],""free_keywords"":[]}",1,人工裁定；排除：SNOW COVER
+dcat_69069cd2627c,"{""v"":1,""keywords"":[""AGRICULTURAL LANDS"",""LAND USE/LAND COVER""],""free_keywords"":[]}",1,两人一致
+dcat_0722d75e464a,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_0f1acfbcacb7,"{""v"":1,""keywords"":[""INFRASTRUCTURE"",""PERMAFROST""],""free_keywords"":[]}",1,人工裁定；纳入：INFRASTRUCTURE
+dcat_1a17afbf0718,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_542016529cb9,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_c9c19afcafcc,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_105c2d06b761,"{""v"":1,""keywords"":[""WAVE HEIGHT""],""free_keywords"":[]}",1,人工裁定；排除：SEA STATE
+dcat_113a8dd660a9,"{""v"":1,""keywords"":[""HYDROCARBONS""],""free_keywords"":[]}",1,人工裁定；纳入：HYDROCARBONS；排除：CONTAMINANTS、OCEAN CONTAMINANTS
+dcat_2ca866b343bf,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_3e4f650d0594,"{""v"":1,""keywords"":[""POLLEN""],""free_keywords"":[]}",1,两人一致
+dcat_0f6da2e5976e,"{""v"":1,""keywords"":[""PLANTS"",""WATERFALL""],""free_keywords"":[]}",1,人工裁定；纳入：PLANTS、WATERFALL；排除：VEGETATION
+dcat_11a00c7ae314,"{""v"":1,""keywords"":[""PERMAFROST""],""free_keywords"":[]}",1,人工裁定；排除：MOUNTAINS
+dcat_3057f819d85e,"{""v"":1,""keywords"":[""VERTICAL WIND VELOCITY/SPEED""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+dcat_0f7ef9b5c4a8,"{""v"":1,""keywords"":[""BENTHIC"",""FISH"",""ISLANDS""],""free_keywords"":[]}",1,两人一致
+dcat_129a3e0045aa,"{""v"":1,""keywords"":[""PRECIPITATION AMOUNT"",""RAIN""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+dcat_a9d17c51ae29,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_7375a11b5913,"{""v"":1,""keywords"":[""SOIL MOISTURE""],""free_keywords"":[]}",1,两人一致
+dcat_e647c83b7c19,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：LAND MANAGEMENT、LAND USE/LAND COVER
+dcat_200d307ce23d,"{""v"":1,""keywords"":[""LAND USE/LAND COVER CHANGE""],""free_keywords"":[]}",1,人工裁定；纳入：LAND USE/LAND COVER CHANGE；排除：VEGETATION COVER
+dcat_06c2b1eb3d44,"{""v"":1,""keywords"":[""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION
+dcat_2c19069967ca,"{""v"":1,""keywords"":[""TOPOGRAPHY""],""free_keywords"":[]}",1,两人一致
+dcat_2acfa7c834c9,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA""],""free_keywords"":[]}",1,人工裁定；纳入：BACTERIA/ARCHAEA
+dcat_2415809fc412,"{""v"":1,""keywords"":[""SEA CLIFFS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SEA CLIFFS
+dcat_38e14cb5c04b,"{""v"":1,""keywords"":[""WATER TABLE""],""free_keywords"":[]}",1,两人一致
+dcat_030e622edd7a,"{""v"":1,""keywords"":[""CONSERVATION""],""free_keywords"":[]}",1,人工裁定；纳入：CONSERVATION；排除：LAND MANAGEMENT
+dryad_1e78e7323c18,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA"",""FUNGI"",""OPERATIONAL TAXONOMIC UNIT (OTU)"",""SOILS"",""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；纳入：OPERATIONAL TAXONOMIC UNIT (OTU)、SOILS
+dryad_0ad5d0c8747f,"{""v"":1,""keywords"":[""AMPHIPODS"",""STABLE ISOTOPES"",""TROPHIC DYNAMICS""],""free_keywords"":[]}",1,人工裁定；纳入：STABLE ISOTOPES、TROPHIC DYNAMICS
+dryad_13d763a5838c,"{""v"":1,""keywords"":[""CONIFERS"",""FORESTS""],""free_keywords"":[]}",1,人工裁定；排除：POPULATION GENETICS/GENOMICS
+dryad_028bfa7d0b6e,"{""v"":1,""keywords"":[""WILDFIRES""],""free_keywords"":[]}",1,人工裁定；排除：SOCIAL BEHAVIOR
+dryad_2016cd1533bb,"{""v"":1,""keywords"":[""BIRDS""],""free_keywords"":[]}",1,人工裁定；排除：ANIMAL PHENOLOGICAL CHANGES
+dryad_24370abd0822,"{""v"":1,""keywords"":[""BIOMASS"",""FREEZE/FROST"",""PLANTS"",""SNOW COVER""],""free_keywords"":[]}",1,人工裁定；纳入：BIOMASS、FREEZE/FROST、SNOW COVER
+dryad_167be18a311a,"{""v"":1,""keywords"":[""DNA"",""FUNGI"",""MICROBIOME"",""SOILS"",""VIRUSES""],""free_keywords"":[]}",1,人工裁定；纳入：DNA、FUNGI、SOILS
+dryad_b28edfff2e95,"{""v"":1,""keywords"":[""DESERTS"",""FIRE ECOLOGY"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：FIRE ECOLOGY、PLANTS；排除：VEGETATION COVER
+dryad_fee4181443c7,"{""v"":1,""keywords"":[""BIRDS"",""ENDANGERED SPECIES"",""POPULATION DYNAMICS"",""URBAN LANDS""],""free_keywords"":[]}",1,人工裁定；纳入：BIRDS、ENDANGERED SPECIES、POPULATION DYNAMICS
+dryad_2b6a1d360326,"{""v"":1,""keywords"":[""BENTHIC"",""COASTAL"",""REEF""],""free_keywords"":[]}",1,人工裁定；纳入：REEF；排除：COMMUNITY DYNAMICS
+dryad_178c9cdaa950,"{""v"":1,""keywords"":[""SEA TURTLES""],""free_keywords"":[]}",1,人工裁定；排除：ISLANDS、POPULATION DYNAMICS
+dryad_1a5c761b6d07,"{""v"":1,""keywords"":[""AMPHIBIANS""],""free_keywords"":[]}",1,人工裁定；纳入：AMPHIBIANS；排除：ISLANDS、POPULATION GENETICS/GENOMICS
+dryad_3d6dc9ef6329,"{""v"":1,""keywords"":[""SEA SURFACE TEMPERATURE ANOMALY"",""SEDIMENT CORE"",""TROPICAL CYCLONES""],""free_keywords"":[]}",1,人工裁定；纳入：SEDIMENT CORE；排除：SEDIMENTS
+dryad_358658fe52d0,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA"",""PARASITISM""],""free_keywords"":[]}",1,人工裁定；纳入：BACTERIA/ARCHAEA；排除：ANIMALS/INVERTEBRATES
+dryad_254a5ecb7ac4,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：PUBLIC HEALTH
+dryad_285c88f21792,"{""v"":1,""keywords"":[""DNA"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：DNA；排除：FORESTS、POPULATION GENETICS/GENOMICS
+dryad_1c140c3d08b3,"{""v"":1,""keywords"":[""SOILS""],""free_keywords"":[]}",1,人工裁定；排除：LAND USE/LAND COVER
+dryad_3d3d286a8d15,"{""v"":1,""keywords"":[""INSECTS"",""LAND USE/LAND COVER"",""POLLEN"",""POLLINATOR SPECIES"",""PROTEIN""],""free_keywords"":[]}",1,人工裁定；纳入：LAND USE/LAND COVER、POLLEN、POLLINATOR SPECIES、PROTEIN
+dryad_22259ee63293,"{""v"":1,""keywords"":[""BIOMASS"",""ENDANGERED SPECIES"",""PRECIPITATION""],""free_keywords"":[]}",1,人工裁定；纳入：BIOMASS、ENDANGERED SPECIES、PRECIPITATION；排除：MAMMALS
+dryad_1a393d3e7810,"{""v"":1,""keywords"":[""ARTHROPODS"",""DROUGHTS"",""GRASSLANDS"",""NITROGEN"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：DROUGHTS、NITROGEN、PLANTS
+dryad_0bdd1cb57527,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""ANIMAL PHENOLOGICAL CHANGES"",""BIRDS""],""free_keywords"":[]}",1,人工裁定；纳入：AIR TEMPERATURE、ANIMAL PHENOLOGICAL CHANGES
+dryad_3282c6bbfd18,"{""v"":1,""keywords"":[""DISCHARGE/FLOW"",""FISH"",""RIVERS/STREAMS""],""free_keywords"":[]}",1,人工裁定；纳入：DISCHARGE/FLOW、RIVERS/STREAMS
+dryad_3f9f2d15bd3c,"{""v"":1,""keywords"":[""GROUND WATER"",""PRECIPITATION"",""SURFACE WATER"",""WATERSHED/DRAINAGE BASIN""],""free_keywords"":[]}",1,人工裁定；纳入：GROUND WATER、SURFACE WATER、WATERSHED/DRAINAGE BASIN
+csw_82a600ad1cfe,"{""v"":1,""keywords"":[""OCEAN CHEMISTRY""],""free_keywords"":[]}",1,两人一致
+csw_c83387a5bae3,"{""v"":1,""keywords"":[""BATHYMETRY""],""free_keywords"":[]}",1,两人一致
+csw_830aabc17d0d,"{""v"":1,""keywords"":[""BATHYMETRY""],""free_keywords"":[]}",1,两人一致
+csw_565ef66823ec,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：OCEANS
+csw_ec7e0c1fe97d,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：OCEANS
+csw_b18bcc64bfd3,"{""v"":1,""keywords"":[""BATHYMETRY""],""free_keywords"":[]}",1,两人一致
+csw_11d53af8d360,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：OCEAN CHEMISTRY
+csw_3ef4ed894987,"{""v"":1,""keywords"":[""OCEAN CHEMISTRY""],""free_keywords"":[]}",1,两人一致
+csw_2888d7fd7506,"{""v"":1,""keywords"":[""BATHYMETRY""],""free_keywords"":[]}",1,两人一致
+dcat_0099982405e6,"{""v"":1,""keywords"":[""CATTLE/SHEEP""],""free_keywords"":[]}",1,人工裁定；纳入：CATTLE/SHEEP；排除：ANIMAL SCIENCE
+dcat_20b2ae57de48,"{""v"":1,""keywords"":[""CATTLE/SHEEP""],""free_keywords"":[]}",1,人工裁定；纳入：CATTLE/SHEEP；排除：ANIMAL SCIENCE
+dcat_2aa5065b1bbb,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_0fd0c5cc04c0,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_051882d3b65a,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_086bceb2e508,"{""v"":1,""keywords"":[""WATER MANAGEMENT""],""free_keywords"":[]}",1,人工裁定；纳入：WATER MANAGEMENT；排除：CONSERVATION
+dcat_11d88db687ae,"{""v"":1,""keywords"":[""WATER TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；排除：COASTAL
+dcat_6319870f43cb,"{""v"":1,""keywords"":[""TRANSPORTATION"",""URBAN AREAS""],""free_keywords"":[]}",1,人工裁定；纳入：TRANSPORTATION、URBAN AREAS
+dcat_a62421469a97,"{""v"":1,""keywords"":[""TRANSPORTATION"",""URBAN AREAS""],""free_keywords"":[]}",1,人工裁定；纳入：TRANSPORTATION、URBAN AREAS
+dcat_01d1c57529ce,"{""v"":1,""keywords"":[""WATER TABLE""],""free_keywords"":[]}",1,人工裁定；纳入：WATER TABLE
+dcat_0965260f8b90,"{""v"":1,""keywords"":[""WATER TABLE""],""free_keywords"":[]}",1,人工裁定；纳入：WATER TABLE
+dcat_2ac85ab9420b,"{""v"":1,""keywords"":[""TIDES"",""WATER TEMPERATURE"",""WAVE HEIGHT"",""WEATHER FORECAST""],""free_keywords"":[]}",1,人工裁定；纳入：TIDES、WATER TEMPERATURE、WAVE HEIGHT
+dcat_3cc260ec1fa4,"{""v"":1,""keywords"":[""CONTAMINANTS"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：CONTAMINANTS、SEDIMENTS
+dcat_82cf4c72d658,"{""v"":1,""keywords"":[""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：SEDIMENTS
+dcat_1bc080ba12be,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+dcat_208e05da2c78,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：LAND USE/LAND COVER
+dcat_1e12c58e2625,"{""v"":1,""keywords"":[""ECONOMIC RESOURCES""],""free_keywords"":[]}",1,人工裁定；纳入：ECONOMIC RESOURCES
+dcat_0e4782f275f3,"{""v"":1,""keywords"":[""ADMINISTRATIVE DIVISIONS""],""free_keywords"":[]}",1,两人一致
+dcat_80c97e02838c,"{""v"":1,""keywords"":[""WIND FARM""],""free_keywords"":[]}",1,人工裁定；排除：RENEWABLE ENERGY INFRASTRUCTURE
+dcat_3f1a2f11f17e,"{""v"":1,""keywords"":[""SOIL CLASSIFICATION""],""free_keywords"":[]}",1,两人一致
+dcat_05d565fa1755,"{""v"":1,""keywords"":[""ECONOMIC RESOURCES""],""free_keywords"":[]}",1,人工裁定；纳入：ECONOMIC RESOURCES
+dcat_1291d9622778,"{""v"":1,""keywords"":[""TRANSPORTATION""],""free_keywords"":[]}",1,人工裁定；纳入：TRANSPORTATION
+dcat_487850e33a97,"{""v"":1,""keywords"":[""GROUND WATER""],""free_keywords"":[]}",1,人工裁定；纳入：GROUND WATER
+dcat_16aa5d927514,"{""v"":1,""keywords"":[""WATER TABLE""],""free_keywords"":[]}",1,人工裁定；纳入：WATER TABLE
+gbif_1568694fc091,"{""v"":1,""keywords"":[""FISH""],""free_keywords"":[]}",1,人工裁定；纳入：FISH；排除：ISLANDS
+gbif_19ce32c64d6b,"{""v"":1,""keywords"":[""INSECTS""],""free_keywords"":[]}",1,人工裁定；纳入：INSECTS
+gbif_2e77b414bab9,"{""v"":1,""keywords"":[""COASTAL"",""FISH"",""SPECIES MIGRATION""],""free_keywords"":[]}",1,人工裁定；纳入：FISH、SPECIES MIGRATION
+gbif_2b5aa9e56ffc,"{""v"":1,""keywords"":[""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：PLANTS
+gbif_1f3f462e4539,"{""v"":1,""keywords"":[""FUNGI"",""PLANTS""],""free_keywords"":[]}",1,两人一致
+gbif_0b71187c0fb9,"{""v"":1,""keywords"":[""BENTHIC"",""FJORDS"",""MACROALGAE (SEAWEEDS)"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,人工裁定；纳入：FJORDS、MACROALGAE (SEAWEEDS)；排除：VEGETATION
+gbif_25cf52707454,"{""v"":1,""keywords"":[""INSECTS"",""POLLINATOR SPECIES""],""free_keywords"":[]}",1,人工裁定；排除：CONSERVATION
+gbif_0552f842f791,"{""v"":1,""keywords"":[""VEGETATION COVER"",""VEGETATION SPECIES""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION COVER；排除：CONSERVATION、PLANTS
+gbif_149cb0a8e87e,"{""v"":1,""keywords"":[""AQUATIC ECOSYSTEMS"",""CARBON SEQUESTRATION"",""COASTAL"",""SEAGRASS""],""free_keywords"":[]}",1,人工裁定；纳入：AQUATIC ECOSYSTEMS、CARBON SEQUESTRATION、SEAGRASS
+gbif_3775122aa1f3,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,两人一致
+gbif_1aca429e247c,"{""v"":1,""keywords"":[""MACROFOSSILS"",""MAMMALS"",""POLLEN""],""free_keywords"":[]}",1,人工裁定；纳入：MACROFOSSILS、POLLEN
+gbif_274ef84ec213,"{""v"":1,""keywords"":[""PACK ICE"",""SEALS/SEA LIONS/WALRUSES""],""free_keywords"":[]}",1,人工裁定；纳入：SEALS/SEA LIONS/WALRUSES；排除：MARINE MAMMALS、SPECIES DISTRIBUTION
+gbif_12f86822536d,"{""v"":1,""keywords"":[""FISH""],""free_keywords"":[]}",1,人工裁定；纳入：FISH
+gbif_05cce9d05ecf,"{""v"":1,""keywords"":[""COASTAL"",""FISH""],""free_keywords"":[]}",1,人工裁定；纳入：COASTAL、FISH；排除：SPECIES MIGRATION
+gbif_293d258fb706,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,人工裁定；排除：CONSERVATION
+gbif_0adfd4b01a42,"{""v"":1,""keywords"":[""FORESTS"",""FUNGI""],""free_keywords"":[]}",1,人工裁定；纳入：FORESTS
+gbif_2f71fcf0c8d0,"{""v"":1,""keywords"":[""ENDANGERED SPECIES"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：ENDANGERED SPECIES；排除：CONSERVATION
+gbif_01e3b0acd354,"{""v"":1,""keywords"":[""BIRDS""],""free_keywords"":[]}",1,人工裁定；排除：SPECIES DISTRIBUTION
+gbif_1b34306c58b0,"{""v"":1,""keywords"":[""INSECTS"",""LAKE/POND"",""RIVERS/STREAMS""],""free_keywords"":[]}",1,人工裁定；纳入：RIVERS/STREAMS
+gbif_338d3473fd93,"{""v"":1,""keywords"":[""PHYTOPLANKTON""],""free_keywords"":[]}",1,人工裁定；排除：LAKE/POND
+gbif_1a47eb592af9,"{""v"":1,""keywords"":[""INSECTS"",""MUTUALISM""],""free_keywords"":[]}",1,人工裁定；纳入：INSECTS、MUTUALISM
+gbif_0b61c96d5645,"{""v"":1,""keywords"":[""INSECTS"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：INSECTS、PLANTS
+gbif_044d440dc4dd,"{""v"":1,""keywords"":[""GRASSLANDS"",""PLANTS"",""SAVANNAS""],""free_keywords"":[]}",1,人工裁定；纳入：GRASSLANDS、SAVANNAS
+gbif_1066a742fdc2,"{""v"":1,""keywords"":[""AMPLICON SEQUENCING"",""BACTERIA/ARCHAEA"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：AMPLICON SEQUENCING、SEDIMENTS；排除：GEOTHERMAL TEMPERATURE
+pangaea_066629d7460a,"{""v"":1,""keywords"":[""COASTAL"",""NUTRIENTS"",""PLANKTON""],""free_keywords"":[]}",1,人工裁定；纳入：NUTRIENTS；排除：OCEAN ACIDIFICATION
+pangaea_188e551c96e0,"{""v"":1,""keywords"":[""JELLYFISHES"",""OXYGEN""],""free_keywords"":[]}",1,人工裁定；纳入：JELLYFISHES、OXYGEN；排除：DISSOLVED OXYGEN、OCEAN ACIDIFICATION
+pangaea_0ef8af52c86a,"{""v"":1,""keywords"":[""PALEOVEGETATION"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：PALEOVEGETATION；排除：MACROFOSSILS
+pangaea_0cf5b697071b,"{""v"":1,""keywords"":[""DECAPODS""],""free_keywords"":[]}",1,两人一致
+pangaea_122ac66e5a88,"{""v"":1,""keywords"":[""ISOTOPES""],""free_keywords"":[]}",1,人工裁定；排除：STABLE ISOTOPES
+pangaea_2fa675077fa2,"{""v"":1,""keywords"":[""ISOTOPES""],""free_keywords"":[]}",1,人工裁定；纳入：ISOTOPES
+pangaea_46b6d52145b9,"{""v"":1,""keywords"":[""CARBONATE"",""OCEAN ACIDIFICATION""],""free_keywords"":[]}",1,两人一致
+pangaea_178d117f7236,"{""v"":1,""keywords"":[""PENGUINS"",""SEA ICE"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,人工裁定；纳入：SEA ICE、SPECIES DISTRIBUTION
+pangaea_3b568b459651,"{""v"":1,""keywords"":[""GLACIATION"",""SEDIMENT CORE"",""STRATIGRAPHIC SEQUENCE""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIATION、SEDIMENT CORE、STRATIGRAPHIC SEQUENCE；排除：SEDIMENTS
+pangaea_dd79f6385ac0,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA"",""BENTHIC"",""COASTAL"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：BACTERIA/ARCHAEA、COASTAL、SEDIMENTS
+pangaea_2fe34e8dea09,"{""v"":1,""keywords"":[""SEDIMENT CORE"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：SEDIMENT CORE
+pangaea_f75c96d68124,"{""v"":1,""keywords"":[""BENTHIC"",""FORAMINIFERS"",""SEDIMENTS"",""UPWELLING/DOWNWELLING""],""free_keywords"":[]}",1,人工裁定；纳入：BENTHIC、FORAMINIFERS、SEDIMENTS、UPWELLING/DOWNWELLING；排除：BIOLOGICAL RECORDS、PLANKTON
+pangaea_1d1801de7919,"{""v"":1,""keywords"":[""EVAPOTRANSPIRATION"",""SOIL MOISTURE""],""free_keywords"":[]}",1,人工裁定；排除：SOILS
+pangaea_436fa1c44a89,"{""v"":1,""keywords"":[""FIRE HISTORY"",""POLLEN""],""free_keywords"":[]}",1,人工裁定；纳入：FIRE HISTORY
+pangaea_1f32a2b2ff13,"{""v"":1,""keywords"":[""MACROFOSSILS"",""MICROFOSSILS"",""PALEOCLIMATE RECONSTRUCTIONS"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：MICROFOSSILS、PALEOCLIMATE RECONSTRUCTIONS、SEDIMENTS；排除：POLLEN
+pangaea_1598b5479cbd,"{""v"":1,""keywords"":[""ACOUSTIC SCATTERING"",""HYDROGRAPHY"",""UPWELLING/DOWNWELLING""],""free_keywords"":[]}",1,人工裁定；纳入：ACOUSTIC SCATTERING、HYDROGRAPHY、UPWELLING/DOWNWELLING；排除：ANIMALS/INVERTEBRATES、SPECIES DISTRIBUTION
+pangaea_0542c6bb22aa,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：FLUORESCENCE、SEDIMENTS
+pangaea_1c5d1b6f70e9,"{""v"":1,""keywords"":[""BROWN ALGAE"",""OCEAN ACIDIFICATION""],""free_keywords"":[]}",1,人工裁定；排除：WATER TEMPERATURE
+pangaea_190e8f4b94e5,"{""v"":1,""keywords"":[""MICROFOSSILS"",""POLLEN""],""free_keywords"":[]}",1,人工裁定；纳入：MICROFOSSILS
+pangaea_288eff8009e8,"{""v"":1,""keywords"":[""GLACIERS"",""ICE CORE RECORDS"",""ICE VELOCITY"",""TERRAIN ELEVATION""],""free_keywords"":[]}",1,人工裁定；纳入：ICE CORE RECORDS、ICE VELOCITY
+stac_1b9fd0c5fbe0,"{""v"":1,""keywords"":[""COUPLED CLIMATE MODELS"",""MAXIMUM/MINIMUM TEMPERATURE"",""PRECIPITATION"",""STATISTICAL DOWNSCALING MODELS""],""free_keywords"":[]}",1,人工裁定；纳入：COUPLED CLIMATE MODELS、MAXIMUM/MINIMUM TEMPERATURE、PRECIPITATION、STATISTICAL DOWNSCALING MODELS；排除：AIR TEMPERATURE、EMISSIONS
+stac_15dc02c63ba6,"{""v"":1,""keywords"":[""MICROWAVE"",""SEA ICE CONCENTRATION""],""free_keywords"":[]}",1,人工裁定；纳入：MICROWAVE、SEA ICE CONCENTRATION；排除：SEA ICE
+stac_22b52a7991d4,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：SOCIAL BEHAVIOR
+stac_025c7c093b47,"{""v"":1,""keywords"":[""SEA SURFACE TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+stac_bf623fe9293a,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：COASTAL、FISH、SOCIAL BEHAVIOR
+stac_066227ea540c,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,两人一致
+stac_3b221411c626,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,两人一致
+stac_360868a7d1c7,"{""v"":1,""keywords"":[""COUPLED CLIMATE MODELS""],""free_keywords"":[]}",1,人工裁定；纳入：COUPLED CLIMATE MODELS
+stac_154f4ce2515f,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,两人一致
+stac_09de5a6428dc,"{""v"":1,""keywords"":[""MAMMALS"",""SPECIES DISTRIBUTION""],""free_keywords"":[]}",1,两人一致
+stac_fa7ec728c9c6,"{""v"":1,""keywords"":[""AIR TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+stac_dbd089c4dfcc,"{""v"":1,""keywords"":[""AIR TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+stac_8635bea025ab,"{""v"":1,""keywords"":[""AIR TEMPERATURE""],""free_keywords"":[]}",1,两人一致
+usgs_283db06a895e,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA"",""NITROGEN"",""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；纳入：BACTERIA/ARCHAEA、NITROGEN
+usgs_07115c629bc0,"{""v"":1,""keywords"":[""LENGTH OF GROWING SEASON"",""VEGETATION PRODUCTIVITY""],""free_keywords"":[]}",1,人工裁定；纳入：LENGTH OF GROWING SEASON；排除：ECOSYSTEMS
+usgs_3205640279be,"{""v"":1,""keywords"":[""ARCTIC TUNDRA"",""MAMMALS"",""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；纳入：MAMMALS
+usgs_2a8f9ef865bd,"{""v"":1,""keywords"":[""VEGETATION COVER""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+usgs_1727821103fd,"{""v"":1,""keywords"":[""CARBON DIOXIDE"",""ORGANIC CARBON"",""SOILS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：CARBON DIOXIDE、ORGANIC CARBON、SOILS
+usgs_1681235dbba2,"{""v"":1,""keywords"":[""CLIMATE ADAPTATION"",""LAND MANAGEMENT""],""free_keywords"":[]}",1,两人一致
+usgs_1cdda6c5e6a5,"{""v"":1,""keywords"":[""DROUGHTS"",""LAND MANAGEMENT""],""free_keywords"":[]}",1,人工裁定；排除：CLIMATE CHANGE RESPONSES
+usgs_3510862530fe,"{""v"":1,""keywords"":[""PRECIPITATION ANOMALIES"",""REGIONAL CLIMATE MODELS"",""STATISTICAL DOWNSCALING MODELS""],""free_keywords"":[]}",1,人工裁定；纳入：STATISTICAL DOWNSCALING MODELS
+usgs_0d0a40e91224,"{""v"":1,""keywords"":[""CONVECTION"",""DYNAMICAL DOWNSCALING MODELS"",""PRECIPITATION"",""REGIONAL CLIMATE MODELS""],""free_keywords"":[]}",1,人工裁定；纳入：CONVECTION、DYNAMICAL DOWNSCALING MODELS、PRECIPITATION、REGIONAL CLIMATE MODELS
+usgs_0bad12de9024,"{""v"":1,""keywords"":[""HYDROLOGIC AND TERRESTRIAL WATER CYCLE MODELS"",""LAND USE/LAND COVER"",""STREAM""],""free_keywords"":[]}",1,人工裁定；纳入：STREAM
+usgs_0daaf7f8f953,"{""v"":1,""keywords"":[""LAND USE/LAND COVER CHANGE""],""free_keywords"":[]}",1,两人一致
+usgs_09f6a1b9c33c,"{""v"":1,""keywords"":[""SPECIES DISTRIBUTION"",""SPECIES DISTRIBUTION MODELS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SPECIES DISTRIBUTION MODELS
+usgs_0daa344d938d,"{""v"":1,""keywords"":[""HABITAT CONVERSION/FRAGMENTATION"",""MONTANE HABITATS"",""SUBALPINE""],""free_keywords"":[]}",1,人工裁定；纳入：HABITAT CONVERSION/FRAGMENTATION、MONTANE HABITATS
+usgs_0635f7175645,"{""v"":1,""keywords"":[""EDDIES"",""IRON"",""NITRATE"",""PHYTOPLANKTON""],""free_keywords"":[]}",1,人工裁定；纳入：EDDIES、IRON、NITRATE、PHYTOPLANKTON；排除：COASTAL、TRACE ELEMENTS
+usgs_b1cd49798bc7,"{""v"":1,""keywords"":[""CONSERVATION"",""ENDANGERED SPECIES"",""PLANTS""],""free_keywords"":[]}",1,人工裁定；纳入：CONSERVATION、ENDANGERED SPECIES
+usgs_c3e2f52bb858,"{""v"":1,""keywords"":[""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION；排除：LAND USE/LAND COVER、PLANTS、SOCIAL BEHAVIOR
+usgs_0dc332a85694,"{""v"":1,""keywords"":[""COASTAL"",""SALINITY"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：SALINITY
+usgs_2588eb79b4ca,"{""v"":1,""keywords"":[""MARSH"",""WETLANDS""],""free_keywords"":[]}",1,人工裁定；纳入：MARSH；排除：COASTAL
+usgs_0f00da944acf,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""EVAPOTRANSPIRATION"",""PRECIPITATION"",""WATERSHED/DRAINAGE BASIN""],""free_keywords"":[]}",1,人工裁定；纳入：AIR TEMPERATURE；排除：RUNOFF
+usgs_09292410e982,"{""v"":1,""keywords"":[""INUNDATION"",""SEA LEVEL"",""TIDES""],""free_keywords"":[]}",1,人工裁定；纳入：INUNDATION、TIDES；排除：COASTAL、PARK
+usgs_698bfcd3fbc9,"{""v"":1,""keywords"":[""CARBONATE"",""ISOTOPES"",""LAKE LEVELS"",""PERMAFROST"",""RADIOCARBON""],""free_keywords"":[]}",1,人工裁定；纳入：CARBONATE、ISOTOPES、LAKE LEVELS、PERMAFROST、RADIOCARBON；排除：OXYGEN
+usgs_909a327d6bfe,"{""v"":1,""keywords"":[""GLACIATION"",""PERMAFROST"",""RIVER"",""SEDIMENTS""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIATION、RIVER；排除：PALEOCLIMATE RECONSTRUCTIONS
+usgs_2e55b2766ca3,"{""v"":1,""keywords"":[""FIRE ECOLOGY"",""FORESTS"",""VEGETATION PRODUCTIVITY""],""free_keywords"":[]}",1,人工裁定；纳入：FIRE ECOLOGY、VEGETATION PRODUCTIVITY
+usgs_296921b85a76,"{""v"":1,""keywords"":[""CROP TYPE"",""VEGETATION INDEX""],""free_keywords"":[]}",1,人工裁定；纳入：CROP TYPE
+usgs_03906cbf1312,"{""v"":1,""keywords"":[""BATHYMETRY"",""RIVER"",""WATERSHED/DRAINAGE BASIN""],""free_keywords"":[]}",1,人工裁定；纳入：RIVER、WATERSHED/DRAINAGE BASIN；排除：RIVERS/STREAMS
+usgs_175ee411f5c9,"{""v"":1,""keywords"":[""SHRUBLAND/SCRUB"",""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION COVER
+usgs_2037bcac90fd,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：SURFACE WATER
+usgs_d362f6fdb527,"{""v"":1,""keywords"":[""LAND USE/LAND COVER""],""free_keywords"":[]}",1,人工裁定；排除：LAND MANAGEMENT
+usgs_12fd7a9cb299,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：CONSERVATION、LAND MANAGEMENT
+usgs_768c65c84a08,"{""v"":1,""keywords"":[""CARBON CYCLE/CARBON BUDGET MODELS"",""LAND USE/LAND COVER CHANGE""],""free_keywords"":[]}",1,人工裁定；纳入：CARBON CYCLE/CARBON BUDGET MODELS、LAND USE/LAND COVER CHANGE；排除：ECOSYSTEMS
+usgs_7199e1d40721,"{""v"":1,""keywords"":[""GRASSLANDS"",""LAND MANAGEMENT"",""RANGELAND"",""SAVANNAS"",""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；纳入：GRASSLANDS、LAND MANAGEMENT、SAVANNAS
+usgs_2e3a5edb799e,"{""v"":1,""keywords"":[""PLANTS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：PLANTS；排除：FORESTS
+usgs_27f0519109dd,"{""v"":1,""keywords"":[""VEGETATION COVER""],""free_keywords"":[]}",1,人工裁定；排除：LAND USE/LAND COVER CHANGE
+usgs_1b5aa99427eb,"{""v"":1,""keywords"":[""DRAINAGE"",""LIDAR"",""TERRAIN ELEVATION""],""free_keywords"":[]}",1,人工裁定；纳入：DRAINAGE、LIDAR；排除：WATERSHED/DRAINAGE BASIN
+usgs_35fb04b5dedc,"{""v"":1,""keywords"":[""VEGETATION"",""WATER MANAGEMENT""],""free_keywords"":[]}",1,人工裁定；纳入：VEGETATION、WATER MANAGEMENT；排除：AGRICULTURAL LANDS、EVAPOTRANSPIRATION、PLANTS
+usgs_19eeb1744b57,"{""v"":1,""keywords"":[""BEACHES""],""free_keywords"":[]}",1,人工裁定；排除：PARK
+usgs_2acc65b16034,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+usgs_089bcd8abe27,"{""v"":1,""keywords"":[""SOIL MOISTURE""],""free_keywords"":[]}",1,人工裁定；排除：SOILS
+usgs_0721453e97bb,"{""v"":1,""keywords"":[""BIOMASS"",""FLOOD PLAIN"",""RIVERS/STREAMS"",""RUNOFF"",""WATER QUALITY""],""free_keywords"":[]}",1,人工裁定；纳入：FLOOD PLAIN、RIVERS/STREAMS、RUNOFF、WATER QUALITY
+usgs_2ae35b4ea24b,"{""v"":1,""keywords"":[""PERMAFROST"",""SUBSURFACE FLOW""],""free_keywords"":[]}",1,两人一致
+zenodo_28dd03c7d0ef,"{""v"":1,""keywords"":[""BACTERIA/ARCHAEA"",""FUNGI"",""GRASSLANDS"",""SOILS""],""free_keywords"":[]}",1,人工裁定；纳入：BACTERIA/ARCHAEA、SOILS
+zenodo_14a323cb47f6,"{""v"":1,""keywords"":[""INSECTS""],""free_keywords"":[]}",1,人工裁定；排除：SPECIES DISTRIBUTION
+zenodo_288f6190cbfa,"{""v"":1,""keywords"":[""MARINE ECOSYSTEMS""],""free_keywords"":[]}",1,人工裁定；排除：SOCIAL BEHAVIOR
+zenodo_05944e4eb381,"{""v"":1,""keywords"":[""MACHINE LEARNING MODELS"",""PRECIPITATION"",""STATISTICAL DOWNSCALING MODELS""],""free_keywords"":[]}",1,人工裁定；纳入：STATISTICAL DOWNSCALING MODELS
+zenodo_06ea7df74623,"{""v"":1,""keywords"":[""PRECIPITATION AMOUNT"",""RAIN""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+zenodo_2d8a8b12ce97,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""COUPLED CLIMATE MODELS"",""SEA ICE"",""TELECONNECTIONS""],""free_keywords"":[]}",1,人工裁定；纳入：COUPLED CLIMATE MODELS、TELECONNECTIONS
+zenodo_020439b764ff,"{""v"":1,""keywords"":[""CARBON DIOXIDE"",""QUASI-BIENNIAL OSCILLATION"",""SEA SURFACE TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：QUASI-BIENNIAL OSCILLATION
+zenodo_1e791ddf656a,"{""v"":1,""keywords"":[""GLACIER THICKNESS/ICE SHEET THICKNESS"",""GLACIERS"",""MOUNTAINS"",""NEURAL NETWORKS""],""free_keywords"":[]}",1,人工裁定；纳入：GLACIER THICKNESS/ICE SHEET THICKNESS、MOUNTAINS
+zenodo_0be8a58265c6,"{""v"":1,""keywords"":[""DROUGHTS"",""FLOODS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：DROUGHTS、FLOODS
+zenodo_1144c2201294,"{""v"":1,""keywords"":[""ABSOLUTE SALINITY"",""GLACIERS"",""TURBIDITY"",""WATER MASSES""],""free_keywords"":[]}",1,人工裁定；纳入：ABSOLUTE SALINITY、GLACIERS、TURBIDITY、WATER MASSES；排除：COASTAL、SALINITY
+zenodo_023959e64cc8,"{""v"":1,""keywords"":[""ICE DEFORMATION""],""free_keywords"":[]}",1,粒度分歧，取更具体的一层（§5.1）
+zenodo_fa02db096a49,"{""v"":1,""keywords"":[""POPULATION DYNAMICS"",""WEEDS, NOXIOUS PLANTS OR INVASIVE PLANTS""],""free_keywords"":[]}",1,"人工裁定；纳入：WEEDS, NOXIOUS PLANTS OR INVASIVE PLANTS；排除：CROPLAND"
+zenodo_75150253d4fa,"{""v"":1,""keywords"":[""INSECTS"",""INVASIVE SPECIES"",""POPULATION DYNAMICS""],""free_keywords"":[]}",1,人工裁定；纳入：INSECTS、INVASIVE SPECIES
+zenodo_32c0fa8448a7,"{""v"":1,""keywords"":[""AGRICULTURAL LANDS"",""FLOODS"",""LANDSCAPE""],""free_keywords"":[]}",1,人工裁定；纳入：LANDSCAPE；排除：SOCIAL BEHAVIOR
+zenodo_01e769765527,"{""v"":1,""keywords"":[""OCEAN CURRENTS""],""free_keywords"":[]}",1,人工裁定；纳入：OCEAN CURRENTS；排除：ISLANDS
+zenodo_122d41ad69a3,"{""v"":1,""keywords"":[""NUTRIENTS"",""OCEAN CIRCULATION""],""free_keywords"":[]}",1,人工裁定；纳入：NUTRIENTS、OCEAN CIRCULATION；排除：MARINE
+zenodo_09ba0d4f34d8,"{""v"":1,""keywords"":[""NITRATE""],""free_keywords"":[]}",1,人工裁定；排除：PLANTS
+zenodo_a7e25031ff10,"{""v"":1,""keywords"":[""ALTITUDE"",""GLACIERS"",""PALEOCLIMATE RECONSTRUCTIONS""],""free_keywords"":[]}",1,人工裁定；纳入：ALTITUDE、GLACIERS、PALEOCLIMATE RECONSTRUCTIONS；排除：GLACIER MASS BALANCE/ICE SHEET MASS BALANCE
+zenodo_81f9c88def7d,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：MARINE、PALEOCLIMATE
+zenodo_061e7b4928b7,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+zenodo_1fba5d70ed58,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+zenodo_21e00f11592c,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,人工裁定；排除：ISLANDS
+zenodo_2f1cb1714ff6,"{""v"":1,""keywords"":[""CRATER"",""DEGRADATION""],""free_keywords"":[]}",1,人工裁定；纳入：CRATER、DEGRADATION；排除：MAGNETIC FIELD
+zenodo_2b8e7b03f176,"{""v"":1,""keywords"":[""AIR TEMPERATURE"",""MAXIMUM/MINIMUM TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：MAXIMUM/MINIMUM TEMPERATURE
+zenodo_215c54863e4b,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+zenodo_207f3e1a6f49,"{""v"":1,""keywords"":[],""free_keywords"":[]}",1,两人一致
+zenodo_1fc9020a984b,"{""v"":1,""keywords"":[""FOOD SECURITY"",""LAKES/RESERVOIRS"",""TOPOGRAPHY"",""WATER STORAGE""],""free_keywords"":[]}",1,人工裁定；纳入：FOOD SECURITY、TOPOGRAPHY
+zenodo_46888ed2783b,"{""v"":1,""keywords"":[""CROPLAND"",""NUTRIENTS"",""SOILS""],""free_keywords"":[]}",1,人工裁定；纳入：CROPLAND、NUTRIENTS、SOILS；排除：HYPERSPECTRAL IMAGERY
+zenodo_5d9a6c7a9176,"{""v"":1,""keywords"":[""FUNGI""],""free_keywords"":[]}",1,人工裁定；纳入：FUNGI；排除：DESERTS、GARDEN
+zenodo_11cc1498de94,"{""v"":1,""keywords"":[""CROPPING SYSTEMS""],""free_keywords"":[]}",1,人工裁定；纳入：CROPPING SYSTEMS；排除：DROUGHTS
+zenodo_23fec6b56a17,"{""v"":1,""keywords"":[""FUNGI"",""SOILS"",""VEGETATION""],""free_keywords"":[]}",1,人工裁定；纳入：FUNGI、SOILS
+zenodo_0a8372d36f21,"{""v"":1,""keywords"":[""ISOTOPES""],""free_keywords"":[]}",1,人工裁定；排除：ISOTOPE RATIOS、SEDIMENTS
+zenodo_02e268c222e8,"{""v"":1,""keywords"":[""CONVECTION"",""POTENTIAL TEMPERATURE""],""free_keywords"":[]}",1,人工裁定；纳入：CONVECTION、POTENTIAL TEMPERATURE；排除：CLOUD MICROPHYSICS、EDDIES
+zenodo_1bfc6e967a73,"{""v"":1,""keywords"":[""RURAL AREAS"",""SOCIOECONOMICS""],""free_keywords"":[]}",1,人工裁定；纳入：RURAL AREAS、SOCIOECONOMICS；排除：INFRASTRUCTURE、SOCIAL BEHAVIOR
+zenodo_0b3837dddd46,"{""v"":1,""keywords"":[""GROUND WATER"",""SURFACE WATER""],""free_keywords"":[]}",1,人工裁定；纳入：GROUND WATER、SURFACE WATER；排除：CONSERVATION、PARK
+zenodo_12e520d67b9d,"{""v"":1,""keywords"":[""DRAINAGE"",""FLOODS"",""SOILS""],""free_keywords"":[]}",1,人工裁定；纳入：DRAINAGE、FLOODS、SOILS；排除：ISLANDS

@@ -75,9 +75,14 @@ N = 5
 ### 4.1 集合定义
 
 ```
-G(r) = gold.label_json 的 keywords ∪ free_keywords，归一化后去重
+G(r) = gold.label_json 的 keywords（受控词），归一化后去重
 P(r) = results.keywords_final 的前 N 个，归一化后去重
 ```
+
+> **`free_keywords` 不进 gold（D19，12-08）**。三个人对 free 的用法差了一个数量级
+> （XJH 0 个 / WWT 185 个 / QRF 81 个），把并集写进标准答案等于把个人风格当正确答案；
+> 而且它们是词表外的串，系统基本产不出同形，进 gold 只会单方面扣召回。
+> free 的分布另出 `output/gold_free_stats.csv`，在报告里作为「词表未覆盖的专业词」单独统计。
 
 ### 4.2 归一化规则（写进 eval 代码，不得各自实现）
 
