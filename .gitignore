@@ -34,6 +34,8 @@ output/*
 !output/arbitration_words.csv
 !output/gold_300.csv
 !output/gold_free_stats.csv
+# T-C6 主评测结果：C11 的 finalize.py 要引用，必须入库
+!output/metrics_main.json
 logs/
 *.log
 run_*.jsonl
