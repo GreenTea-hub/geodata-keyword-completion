@@ -42,7 +42,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-from common import ROOT, new_run_id, norm_text
+from common import ROOT, load_gcmd, new_run_id, norm_text
 from merge import (DEFAULT_MAPPING, load_jsonl, load_mapping,
                    load_title_only_ids, merge_rows, write_db)
 
@@ -225,27 +225,42 @@ def run(args: argparse.Namespace) -> int:
     sha = export_csv(Path(args.out), labels, scope)
 
     # ---------------- 统计（RG4 要的三个数，全部带分母） ----------------
+    # 受控词有**两种判据**，必须分开报，不能混：
+    #   A-1 mapping 命中：mapping.csv 里有这个自由词 → gcmd_term（merge 的 mapped 字段）
+    #   A-2 GCMD 词表内：词本身就是词表正名（M1 直接输出的就是这种，mapping 常没收）
+    # 二者相差约 1.1k 词（全是 M1 直出的正名）。与 gold/C6 比对时用的是 A-2，
+    # 因为 gold 里的词也是 GCMD 正名，不看 mapping 表。
+    gcmd_names = {t["name"] for t in load_gcmd()["terms"]}
     n_rec = len(labels)
     total_words = sum(len(kw) for kw, _ in labels.values())
-    mapped_words = 0
-    for rid, (kw, _so) in labels.items():
-        for w in kw:
-            if mapping.get(norm_text(w)) and mapping[norm_text(w)][0] == w:
-                mapped_words += 1
-    rec_with_result = sum(1 for kw, _ in labels.values() if kw)
-    rec_with_mapped = sum(1 for kw, _ in labels.values()
-                          if any(mapping.get(norm_text(w)) and mapping[norm_text(w)][0] == w
-                                 for w in kw))
-    zero_recs = [rid for rid, (kw, _) in labels.items() if not kw]
+    ctrl_words = mp_words = 0
+    ctrl_recs = mp_recs = rec_with_result = 0
+    zero_recs: list[str] = []
     by_layer: dict[int, list[int]] = {0: [], 1: []}
+    layer_ctrl: dict[int, list[int]] = {0: [0, 0], 1: [0, 0]}   # [受控词数, 总词数]
     topic_hits = 0
     for rid, (kw, _so) in labels.items():
         layer = scope[rid]["has_description"]
         by_layer[layer].append(len(kw))
+        if kw:
+            rec_with_result += 1
+        else:
+            zero_recs.append(rid)
+        rec_ctrl = rec_mp = False
         for w in kw:
             hit = mapping.get(norm_text(w))
+            is_ctrl = w in gcmd_names
+            is_mp = bool(hit) and hit[0] == w
+            ctrl_words += is_ctrl
+            mp_words += is_mp
+            rec_ctrl = rec_ctrl or is_ctrl
+            rec_mp = rec_mp or is_mp
+            layer_ctrl[layer][1] += 1
+            layer_ctrl[layer][0] += is_ctrl
             if hit and hit[1] == "Topic":
                 topic_hits += 1
+        ctrl_recs += rec_ctrl
+        mp_recs += rec_mp
 
     # 断言（B9 卡第 6 节）
     for rid, (kw, so) in labels.items():
@@ -258,14 +273,21 @@ def run(args: argparse.Namespace) -> int:
         print(f"  输入 {n_raw:,} 行；仅标题策略={args.title_only_policy} 丢 {n_dropped:,} 行")
         print(f"  merge 后 {len(merged):,} 行；candidates_mapped 入库 {stats_db['inserted']:,} 行")
         print(f"  results 行数            {n_rec:,} / {len(scope):,}")
-        print(f"  映射成功率（口径A 词级）{mapped_words:,} / {total_words:,} = "
-              f"{mapped_words / max(total_words, 1):.1%}")
-        print(f"  映射成功率（口径B 记录）{rec_with_mapped:,} / {rec_with_result:,} = "
-              f"{rec_with_mapped / max(rec_with_result, 1):.1%}")
-        print(f"  空结果记录              {len(zero_recs):,} 条")
+        print(f"  受控词率（口径A-2 GCMD 词表） {ctrl_words:,} / {total_words:,} = "
+              f"{ctrl_words / max(total_words, 1):.2%}")
+        print(f"  映射命中率（口径A-1 mapping）{mp_words:,} / {total_words:,} = "
+              f"{mp_words / max(total_words, 1):.2%}"
+              f"（差额 {ctrl_words - mp_words:,} 词为 M1 直出正名，mapping 未收录）")
+        print(f"  受控词率（口径B-2 记录级）   {ctrl_recs:,} / {rec_with_result:,} = "
+              f"{ctrl_recs / max(rec_with_result, 1):.2%}")
+        print(f"  映射命中率（口径B-1 记录级） {mp_recs:,} / {rec_with_result:,} = "
+              f"{mp_recs / max(rec_with_result, 1):.2%}")
+        print(f"  空结果记录              {len(zero_recs):,} / {n_rec:,}")
         for layer, name in ((1, "有描述  "), (0, "仅标题  ")):
             v = by_layer[layer]
-            print(f"  平均关键词数 {name} {sum(v) / max(len(v), 1):.2f} 词/条（n={len(v):,}）")
+            c, t = layer_ctrl[layer]
+            print(f"  平均关键词数 {name} {sum(v) / max(len(v), 1):.2f} 词/条（n={len(v):,}）"
+                  f"｜受控率 {c / max(t, 1):.2%}（{c:,}/{t:,}）")
         print(f"  落在 Topic 级的词       {topic_hits:,} 个")
         print(f"  映射表 {mapping_src}｜键 {len(mapping)}")
         print(f"  run_id = {run_id}")
