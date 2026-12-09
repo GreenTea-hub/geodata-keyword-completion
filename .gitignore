@@ -28,6 +28,10 @@ output/*
 !output/kappa_divergence.csv
 # S2 仲裁工作单（机械合并结果，人工接着填）
 !output/arbitration_300.csv
+# S2 仲裁交付物：475 个待判词的逐词判定 + 定稿 gold（谁也不用 git add -f）
+!output/arbitration_words.csv
+!output/gold_300.csv
+!output/gold_free_stats.csv
 logs/
 *.log
 run_*.jsonl
@@ -55,3 +59,6 @@ Thumbs.db
 
 # 审查状态（本地）
 .review/
+
+# 仲裁过程中的本地备份（带时间戳，不入库）
+_backup-arb/

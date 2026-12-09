@@ -1,0 +1,301 @@
+﻿record_id,seq,free_keywords_union,n_free
+csw_8203b2134d23,1,,0
+csw_03d88bdc0a5a,2,groundwater recharge; soil,2
+csw_2d09b113c394,3,sediment,1
+csw_11d4c2b5963d,4,fish trade,1
+csw_158a0bc93acb,5,,0
+csw_09445da4259a,6,,0
+csw_1edadfb28b3a,7,,0
+csw_178633f4ecf2,8,glacier measurement; ice sheet,2
+csw_0d66a4e477f4,9,,0
+csw_349c85f1e98e,10,,0
+csw_57d80031ae77,11,severe storm; tropical cyclone; wind risk,3
+csw_37bd97593d28,12,,0
+csw_15b945da4a07,13,,0
+csw_15aa4a3dde41,14,,0
+csw_0a853dda3b5b,15,,0
+csw_3c1839ac798e,16,,0
+csw_fc7aaad2873a,17,,0
+csw_17343a71bfa8,18,,0
+csw_15b8edc358ab,19,,0
+csw_ac0db4a1859c,20,regolith; sediment; strontium isotope,3
+csw_b68d51566c32,21,source rock,1
+csw_08a6593925e3,22,biostratigraphy; nannofossil,2
+csw_063d1435b4ca,23,contour; topographic map,2
+csw_adf61e45b295,24,,0
+csw_0afae8e33195,25,,0
+csw_0c0f971f47d2,26,,0
+csw_d30252d0207e,27,,0
+csw_bc6a1b1d50f5,28,,0
+csw_a6a17ddb9cb5,29,terrestrial dose rate; thorium,2
+csw_05a0c4733042,30,airborne electromagnetic; groundwater,2
+csw_2a93fa633780,31,,0
+csw_bfaa9486d13b,32,contaminant; microplastic,2
+csw_1b2344d8642e,33,,0
+csw_207ea27518b7,34,palaeovalley,1
+csw_220b5bfa9912,35,,0
+dataone_08ae3ae689e3,36,,0
+dataone_1eec5351442e,37,,0
+dataone_001c2b36786d,38,vascular plant,1
+dataone_008c4e3782ad,39,remnant native vegetation; vegetation condition,2
+dataone_16407f790eed,40,,0
+dataone_141481df9dca,41,,0
+dataone_0706d7ea8426,42,x-band radar,1
+dataone_10f1f0f16ee5,43,cloudiness,1
+dataone_2def4818d8df,44,,0
+dataone_20274d7f3d3f,45,,0
+dataone_08f4aa808889,46,,0
+dataone_22d745c0a5fb,47,geocryology,1
+dataone_054bcabba86f,48,tidewater glacier,1
+dataone_2bada6c45999,49,,0
+dataone_1d763864e8d6,50,,0
+dataone_dbf5cdcf0ffd,51,,0
+dataone_01105ea2a9a1,52,tick-borne pathogen; zoonotic disease,2
+dataone_2d4fc39f0df6,53,anthropogenic biome; land cover; land use,3
+dataone_52327f9d18c9,54,agricultural statistics; land use,2
+dataone_107db3dfbc46,55,bottlenose whale,1
+dataone_23619c28ae8c,56,Dall's porpoise,1
+dataone_079a2e9bb29e,57,,0
+dataone_12e438e67644,58,snow bed,1
+dataone_b67bb38fd744,59,sediment mobilization; wildfire,2
+dataone_e8143f0465f2,60,grab sample; sediment description,2
+dataone_1fcb07180aa1,61,ice core; paleotemperature,2
+dataone_d266c95c30c7,62,,0
+dataone_0c65a5aed8b7,63,,0
+dataone_2318ecddacf0,64,multibeam; seafloor mapping,2
+dataone_166441859930,65,sidescan sonar; swath bathymetry,2
+dataone_347677cadf0a,66,land cover; landsat imagery,2
+dataone_1af19195eb5a,67,dielectric constant,1
+dataone_909ae13a0a0f,68,ground cover; point intercept,2
+dataone_17d370ee299d,69,land cover; reserve boundary,2
+dataone_232bf38c0de1,70,tree health; urban forest,2
+dataone_2d4419004a7a,71,,0
+dataone_1b501325dbf8,72,carbon abatement; climate economy model,2
+dataone_11f334c3085e,73,,0
+dataone_237f080d25b7,74,river catchment,1
+dataone_0bcadaeeedd8,75,soil heat flux,1
+dataone_02ec2a02b1dc,76,biogeochemistry; lake; stream chemistry,3
+dcat_128f59891b13,77,vegetation analysis,1
+dcat_0fbd1f83950f,78,,0
+dcat_19e67615ec86,79,nature conservation; regional park,2
+dcat_2729f8de6dd2,80,mountain tourism,1
+dcat_1e5ca617ea99,81,bark beetle; forest disturbance,2
+dcat_2189432094ae,82,weather model,1
+dcat_2384b86ff848,83,,0
+dcat_0fcabe6124e4,84,climate scenario,1
+dcat_06b4ff92c75e,85,bird distribution; habitat preference,2
+dcat_29cc7f765d31,86,hydroclimate,1
+dcat_69069cd2627c,87,,0
+dcat_0722d75e464a,88,,0
+dcat_0f1acfbcacb7,89,thermal stabilisation,1
+dcat_1a17afbf0718,90,,0
+dcat_542016529cb9,91,,0
+dcat_c9c19afcafcc,92,,0
+dcat_105c2d06b761,93,wave forecast,1
+dcat_113a8dd660a9,94,,0
+dcat_2ca866b343bf,95,,0
+dcat_3e4f650d0594,96,pollen analysis; vegetation history,2
+dcat_0f6da2e5976e,97,flora; pteridophyte,2
+dcat_11a00c7ae314,98,alpine,1
+dcat_3057f819d85e,99,,0
+dcat_0f7ef9b5c4a8,100,mobile invertebrate,1
+dcat_129a3e0045aa,101,radar rainfall,1
+dcat_a9d17c51ae29,102,,0
+dcat_7375a11b5913,103,neutron probe,1
+dcat_e647c83b7c19,104,,0
+dcat_200d307ce23d,105,land use change; national park,2
+dcat_06c2b1eb3d44,106,vegetation analysis,1
+dcat_2c19069967ca,107,,0
+dcat_2acfa7c834c9,108,bacteria; infrared spectroscopy; mid-infrared spectroscopy; ultrasound,4
+dcat_2415809fc412,109,cliff vegetation,1
+dcat_38e14cb5c04b,110,,0
+dcat_030e622edd7a,111,natural monument; natural monuments; protected area,3
+dryad_1e78e7323c18,112,,0
+dryad_0ad5d0c8747f,113,amino acid isotope; trophic position,2
+dryad_13d763a5838c,114,genetic diversity,1
+dryad_028bfa7d0b6e,115,,0
+dryad_2016cd1533bb,116,,0
+dryad_24370abd0822,117,freezing tolerance; legume,2
+dryad_167be18a311a,118,,0
+dryad_b28edfff2e95,119,post-fire recovery; shrubland,2
+dryad_fee4181443c7,120,population viability; songbird,2
+dryad_2b6a1d360326,121,,0
+dryad_178c9cdaa950,122,body size decline,1
+dryad_1a5c761b6d07,123,phylogeography; toad,2
+dryad_3d6dc9ef6329,124,storm frequency,1
+dryad_358658fe52d0,125,,0
+dryad_254a5ecb7ac4,126,body cooling; manual dexterity; thermal comfort,3
+dryad_285c88f21792,127,genetic diversity; rare species,2
+dryad_1c140c3d08b3,128,microplastic; plastic mulch,2
+dryad_3d3d286a8d15,129,,0
+dryad_22259ee63293,130,grazing; wildlife population,2
+dryad_1a393d3e7810,131,,0
+dryad_0bdd1cb57527,132,,0
+dryad_3282c6bbfd18,133,river discharge; stock recruitment,2
+dryad_3f9f2d15bd3c,134,hydrologic model,1
+csw_82a600ad1cfe,135,chemical data; ocean climatology,2
+csw_c83387a5bae3,136,,0
+csw_830aabc17d0d,137,,0
+csw_565ef66823ec,138,,0
+csw_ec7e0c1fe97d,139,,0
+csw_b18bcc64bfd3,140,marine data,1
+csw_11d53af8d360,141,,0
+csw_3ef4ed894987,142,marine chemistry,1
+csw_2888d7fd7506,143,marine data,1
+dcat_0099982405e6,144,,0
+dcat_20b2ae57de48,145,,0
+dcat_2aa5065b1bbb,146,,0
+dcat_0fd0c5cc04c0,147,,0
+dcat_051882d3b65a,148,,0
+dcat_086bceb2e508,149,protected area; water protection,2
+dcat_11d88db687ae,150,bathing water,1
+dcat_6319870f43cb,151,,0
+dcat_a62421469a97,152,,0
+dcat_01d1c57529ce,153,groundwater level,1
+dcat_0965260f8b90,154,groundwater level,1
+dcat_2ac85ab9420b,155,ocean forecast,1
+dcat_3cc260ec1fa4,156,acenaphthene; sediment,2
+dcat_82cf4c72d658,157,pore water; pore water content; sediment water content,3
+dcat_1bc080ba12be,158,,0
+dcat_208e05da2c78,159,racecourse,1
+dcat_1e12c58e2625,160,,0
+dcat_0e4782f275f3,161,,0
+dcat_80c97e02838c,162,,0
+dcat_3f1a2f11f17e,163,soil body; soil map,2
+dcat_05d565fa1755,164,,0
+dcat_1291d9622778,165,,0
+dcat_487850e33a97,166,groundwater monitoring,1
+dcat_16aa5d927514,167,groundwater level,1
+gbif_1568694fc091,168,goby; new species; taxonomy,3
+gbif_19ce32c64d6b,169,braconid wasp; new species; taxonomy,3
+gbif_2e77b414bab9,170,seasonal movement; white shark,2
+gbif_2b5aa9e56ffc,171,herbarium; plant specimen,2
+gbif_1f3f462e4539,172,botanical observation; flora,2
+gbif_0b71187c0fb9,173,,0
+gbif_25cf52707454,174,,0
+gbif_0552f842f791,175,vegetation survey,1
+gbif_149cb0a8e87e,176,blue carbon; habitat restoration,2
+gbif_3775122aa1f3,177,mammal survey; quarry,2
+gbif_1aca429e247c,178,oligocene fossil; paleontology,2
+gbif_274ef84ec213,179,,0
+gbif_12f86822536d,180,lanternfish; new species; taxonomy,3
+gbif_05cce9d05ecf,181,manta ray; satellite telemetry,2
+gbif_293d258fb706,182,mammal survey; protected species,2
+gbif_0adfd4b01a42,183,herbarium; nothofagus forest,2
+gbif_2f71fcf0c8d0,184,rare plant; red list,2
+gbif_01e3b0acd354,185,citizen science; nest box,2
+gbif_1b34306c58b0,186,algae; macroinvertebrate,2
+gbif_338d3473fd93,187,taxonomy,1
+gbif_1a47eb592af9,188,nymphal morphology; taxonomy; treehopper,3
+gbif_0b61c96d5645,189,butterfly; host plant,2
+gbif_044d440dc4dd,190,asteraceae; taxonomic revision; taxonomy,3
+gbif_1066a742fdc2,191,geothermal sediment,1
+pangaea_066629d7460a,192,,0
+pangaea_188e551c96e0,193,jellyfish; multiple stressors,2
+pangaea_0ef8af52c86a,194,coexistence approach; megaflora,2
+pangaea_0cf5b697071b,195,haemolymph; thermal tolerance,2
+pangaea_122ac66e5a88,196,,0
+pangaea_2fa675077fa2,197,ocean basement; oceanic basement; sulfur isotope; sulfur isotopes,4
+pangaea_46b6d52145b9,198,dissolved organic matter,1
+pangaea_178d117f7236,199,foraging; satellite telemetry,2
+pangaea_3b568b459651,200,facies,1
+pangaea_dd79f6385ac0,201,,0
+pangaea_2fe34e8dea09,202,,0
+pangaea_f75c96d68124,203,planktonic foraminifera,1
+pangaea_1d1801de7919,204,,0
+pangaea_436fa1c44a89,205,charcoal,1
+pangaea_1f32a2b2ff13,206,coexistence approach,1
+pangaea_1598b5479cbd,207,,0
+pangaea_0542c6bb22aa,208,X-ray fluorescence; grain size,2
+pangaea_1c5d1b6f70e9,209,,0
+pangaea_190e8f4b94e5,210,,0
+pangaea_288eff8009e8,211,,0
+stac_1b9fd0c5fbe0,212,,0
+stac_15dc02c63ba6,213,,0
+stac_22b52a7991d4,214,community-based monitoring; traditional knowledge,2
+stac_025c7c093b47,215,,0
+stac_bf623fe9293a,216,subsistence harvest; traditional knowledge,2
+stac_066227ea540c,217,species distribution model,1
+stac_3b221411c626,218,species distribution model,1
+stac_360868a7d1c7,219,earth system model,1
+stac_154f4ce2515f,220,species distribution model,1
+stac_09de5a6428dc,221,species distribution model,1
+stac_fa7ec728c9c6,222,bioclimatic variable,1
+stac_dbd089c4dfcc,223,bioclimatic variable,1
+stac_8635bea025ab,224,bioclimatic variable,1
+usgs_283db06a895e,225,,0
+usgs_07115c629bc0,226,,0
+usgs_3205640279be,227,,0
+usgs_2a8f9ef865bd,228,,0
+usgs_1727821103fd,229,dissolved organic carbon,1
+usgs_1681235dbba2,230,,0
+usgs_1cdda6c5e6a5,231,,0
+usgs_3510862530fe,232,,0
+usgs_0d0a40e91224,233,,0
+usgs_0bad12de9024,234,,0
+usgs_0daaf7f8f953,235,,0
+usgs_09f6a1b9c33c,236,bioclimatic envelope,1
+usgs_0daa344d938d,237,,0
+usgs_0635f7175645,238,,0
+usgs_b1cd49798bc7,239,,0
+usgs_c3e2f52bb858,240,subsistence,1
+usgs_0dc332a85694,241,,0
+usgs_2588eb79b4ca,242,,0
+usgs_0f00da944acf,243,,0
+usgs_09292410e982,244,,0
+usgs_698bfcd3fbc9,245,,0
+usgs_909a327d6bfe,246,,0
+usgs_2e55b2766ca3,247,,0
+usgs_296921b85a76,248,,0
+usgs_03906cbf1312,249,,0
+usgs_175ee411f5c9,250,,0
+usgs_2037bcac90fd,251,non-contact sensing; unmanned aircraft system,2
+usgs_d362f6fdb527,252,,0
+usgs_12fd7a9cb299,253,,0
+usgs_768c65c84a08,254,,0
+usgs_7199e1d40721,255,,0
+usgs_2e3a5edb799e,256,herbicide; right-of-way,2
+usgs_27f0519109dd,257,,0
+usgs_1b5aa99427eb,258,drainage network,1
+usgs_35fb04b5dedc,259,,0
+usgs_19eeb1744b57,260,ground control point; structure-from-motion,2
+usgs_2acc65b16034,261,,0
+usgs_089bcd8abe27,262,,0
+usgs_0721453e97bb,263,,0
+usgs_2ae35b4ea24b,264,,0
+zenodo_28dd03c7d0ef,265,,0
+zenodo_14a323cb47f6,266,,0
+zenodo_288f6190cbfa,267,biodiversity indicators; citizen science,2
+zenodo_05944e4eb381,268,,0
+zenodo_06ea7df74623,269,,0
+zenodo_2d8a8b12ce97,270,,0
+zenodo_020439b764ff,271,,0
+zenodo_1e791ddf656a,272,glacier thickness change,1
+zenodo_0be8a58265c6,273,,0
+zenodo_1144c2201294,274,,0
+zenodo_023959e64cc8,275,floe fragmentation,1
+zenodo_fa02db096a49,276,,0
+zenodo_75150253d4fa,277,,0
+zenodo_32c0fa8448a7,278,,0
+zenodo_01e769765527,279,ADCP,1
+zenodo_122d41ad69a3,280,exoplanet; habitable zone,2
+zenodo_09ba0d4f34d8,281,ocean observatory,1
+zenodo_a7e25031ff10,282,equilibrium-line altitude,1
+zenodo_81f9c88def7d,283,data synthesis; proxy data,2
+zenodo_061e7b4928b7,284,machining,1
+zenodo_1fba5d70ed58,285,,0
+zenodo_21e00f11592c,286,archaeology; artifact,2
+zenodo_2f1cb1714ff6,287,Mercury; impact crater,2
+zenodo_2b8e7b03f176,288,maximum temperature,1
+zenodo_215c54863e4b,289,trade facilitation,1
+zenodo_207f3e1a6f49,290,,0
+zenodo_1fc9020a984b,291,desalination,1
+zenodo_46888ed2783b,292,bare soil,1
+zenodo_5d9a6c7a9176,293,taxonomy; termite association,2
+zenodo_11cc1498de94,294,dryland farming,1
+zenodo_23fec6b56a17,295,,0
+zenodo_0a8372d36f21,296,ice-rafted debris; provenance,2
+zenodo_02e268c222e8,297,large-eddy simulation; moist thermodynamics,2
+zenodo_1bfc6e967a73,298,rural innovation,1
+zenodo_0b3837dddd46,299,ecosystem restoration,1
+zenodo_12e520d67b9d,300,biopore,1
