@@ -28,6 +28,8 @@ output/*
 !output/kappa_divergence.csv
 # S2 仲裁工作单（机械合并结果，人工接着填）
 !output/arbitration_300.csv
+# T-B9 的主方案预测：C6 评测直接消费，必须入库
+!output/results_full.csv
 # S2 仲裁交付物：475 个待判词的逐词判定 + 定稿 gold（谁也不用 git add -f）
 !output/arbitration_words.csv
 !output/gold_300.csv
