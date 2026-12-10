@@ -6,6 +6,10 @@
 
 口径（docs/metrics.md 是唯一真相）
 ----------------------------------
+评测集（D22，12-10）：R_eval = gold ∩ {主方案有输出的记录}。三方案裁到同一子集，
+必报 coverage = |R_eval| / |gold|（现为 127/300 = 0.4233）。未覆盖的 173 条是
+D1 主口径不处理的「原本已有词」记录，属业务边界，不是模型缺陷。
+
 G(r) = gold.label_json.keywords 经 norm_text 归一去重（D19 后 free 全空）
 P(r) = 预测 keywords_final 的前 N 个，经 norm_text 归一去重
 micro_P = Σ|P∩G| / Σ|P|；micro_R = Σ|P∩G| / Σ|G|（空 gold 不进 R 分母）
@@ -189,14 +193,32 @@ def paired_delta(gold: dict[str, set[str]], pred_a: dict[str, set[str]],
 
 def build(gold: dict[str, set[str]], preds: dict[str, dict[str, set[str]]],
           n: int, n_boot: int, seed: int, pred_paths: dict[str, str]) -> dict:
-    all_ids = sorted(gold)
-    valid_ids = [r for r in all_ids if gold[r]]          # 空 gold 不进任何分母
-    empty_ids = [r for r in all_ids if not gold[r]]
+    """主口径只在 R_eval 上算（D22）：R_eval = gold 与「主方案有输出」的交集。
 
+    三个方案裁到同一子集，coverage = |R_eval| / |gold| 必报。
+    main 缺位时不构造 R_eval（禁止拿 baseline 顶替），退回全 300 条仅作脚本自检。
+    """
+    all_ids = sorted(gold)
     missing = [os.path.basename(pred_paths[k]) for k in PRED_NAMES if k not in preds]
 
+    if "main" in preds:
+        # D22：主方案有输出的记录（有非空预测词）才算进评测集
+        main_out = {r for r, words in preds["main"].items() if words}
+        eval_ids = [r for r in all_ids if r in main_out]
+        provisional = False
+    else:
+        # main 缺位：仅跑通逻辑用，标记 provisional，禁止当终稿
+        eval_ids = all_ids
+        provisional = True
+
+    valid_ids = [r for r in eval_ids if gold[r]]          # 空 gold 不进 R 分母
+    empty_ids = [r for r in eval_ids if not gold[r]]
+    coverage = len(eval_ids) / len(all_ids) if all_ids else 0.0
+
     out: dict = {
-        "n_records": len(all_ids),
+        "n_records": len(eval_ids),
+        "coverage": round(coverage, 6),
+        "n_gold_total": len(all_ids),
         "n_evaluated": len(valid_ids),
         "n_empty_gold": len(empty_ids),
         "N": n,
@@ -204,6 +226,9 @@ def build(gold: dict[str, set[str]], preds: dict[str, dict[str, set[str]]],
         "granularity": "keyword-level-micro-primary",
         "normalization": "pipeline.common.norm_text",
         "label_set": "gold keywords (controlled only, D19)",
+        "eval_set": "R_eval (records where main has output, D22)" if not provisional
+                    else "all gold (provisional: main missing)",
+        "provisional": provisional,
         "missing": missing,
         "empty_gold_ids": empty_ids,
     }
@@ -223,15 +248,15 @@ def build(gold: dict[str, set[str]], preds: dict[str, dict[str, set[str]]],
     # 冒充「命中率为零」——那是危险的无声误读。
     if "main" in preds:
         vocab = load_vocab()
-        hit_a, hit_b = controlled_hit(preds["main"], vocab, all_ids)
+        hit_a, hit_b = controlled_hit(preds["main"], vocab, eval_ids)
     else:
         hit_a = hit_b = None
     out["controlled_hit_rate_A"] = hit_a
     out["controlled_hit_rate_B"] = hit_b
     out["baseline_hit_rate"] = BASELINE_HIT_RATE
 
-    # 配对：本方案 vs 基线1。main 缺位时用 baseline1 vs baseline0 跑通逻辑，
-    # 但在 paired_delta 里标明比较对象，禁止把它当终稿数字。
+    # 配对：本方案 vs 基线1，在 R_eval 上算（D22）。
+    # main 缺位时用 baseline1 vs baseline0 跑通逻辑，标明 provisional，禁止当终稿。
     if "main" in preds and "baseline1" in preds:
         out["paired_delta"] = paired_delta(gold, preds["main"], preds["baseline1"],
                                             valid_ids, n_boot, seed)
@@ -322,8 +347,12 @@ def main(argv: list[str] | None = None) -> int:
         f.write("\n")
 
     print(f"[ok] {a.out}")
-    print(f"  记录 {result['n_records']}（有效 {result['n_evaluated']} / 空 gold {result['n_empty_gold']}）"
+    print(f"  R_eval {result['n_records']} / gold {result['n_gold_total']} "
+          f"（coverage={result['coverage']:.4f}）"
+          f"｜有效 {result['n_evaluated']} / 空 gold {result['n_empty_gold']}"
           f"｜ΣG={result['sum_G']}｜N={a.n}")
+    if result["provisional"]:
+        print("  [warn] main 缺位，当前是全 gold 的 provisional 结果，不是终稿")
     for name in PRED_NAMES:
         r = result[name]
         if r is None:
