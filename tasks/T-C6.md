@@ -103,14 +103,18 @@ for _ in range(1000):
 ### 输出的 metrics.json
 
 ```json
-{"n_records": 300, "n_empty_gold": 0,
- "sum_P": 14980, "sum_G": 15120,
+{"n_records": 300, "n_empty_gold": 0, "sum_P": 14980, "sum_G": 15120,
  "main":     {"micro_p":0.41,"micro_r":0.43,"micro_f1":0.42,"ci95":[0.40,0.44]},
  "baseline0":{"micro_f1":0.0},
  "baseline1":{"micro_f1":0.18,"ci95":[0.16,0.20]},
  "controlled_hit_rate_A":0.73, "controlled_hit_rate_B":0.81,
  "paired_delta": {"delta":0.24,"ci95":[0.21,0.27],"significant":true}}
 ```
+
+> **12-10 口径变更（D22）**：上面的数字全是占位示例。实际按 `R_eval` 算——
+> 只取主方案有输出的记录（现为 127/300，`coverage=0.4233`），三个方案裁到同一子集。
+> 必报字段：`n_records`（R_eval 条数）、`coverage`、`n_empty_gold`（R_eval 内 18）、
+> `sum_P`、`sum_G`（R_eval 内 207）。详见 `docs/metrics.md` §4.0。
 
 ## 6. 验收标准
 
