@@ -34,6 +34,8 @@ output/*
 !output/arbitration_words.csv
 !output/gold_300.csv
 !output/gold_free_stats.csv
+# 39 条 0 词记录的分类清单，A10 报告与 C6 说明都要引用
+!output/zero_word_audit.csv
 # T-C6 主评测结果：C11 的 finalize.py 要引用，必须入库
 !output/metrics_main.json
 logs/
