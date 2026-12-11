@@ -38,6 +38,9 @@ output/*
 !output/zero_word_audit.csv
 # T-C6 主评测结果：C11 的 finalize.py 要引用，必须入库
 !output/metrics_main.json
+# T-C8/C10 错误分析与消融：C11 finalize 引用
+!output/error_analysis.csv
+!output/ablation.csv
 logs/
 *.log
 run_*.jsonl
