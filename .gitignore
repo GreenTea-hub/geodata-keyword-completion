@@ -41,6 +41,8 @@ output/*
 # T-C8/C10 错误分析与消融：C11 finalize 引用
 !output/error_analysis.csv
 !output/ablation.csv
+# T-C11 定稿数字源：A10 写报告唯一引用
+!output/metrics.json
 logs/
 *.log
 run_*.jsonl
