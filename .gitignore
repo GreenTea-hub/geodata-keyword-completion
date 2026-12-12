@@ -48,6 +48,7 @@ output/*
 !output/ablation.csv
 # T-C11 定稿数字源：A10 写报告唯一引用
 !output/metrics.json
+!output/metrics_final.json
 logs/
 *.log
 run_*.jsonl
