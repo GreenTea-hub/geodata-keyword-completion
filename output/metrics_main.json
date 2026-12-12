@@ -1,64 +1,60 @@
 {
-  "n_records": 300,
-  "n_evaluated": 261,
-  "n_empty_gold": 39,
+  "n_records": 127,
+  "coverage": 0.423333,
+  "n_gold_total": 300,
+  "n_evaluated": 109,
+  "n_empty_gold": 18,
   "N": 5,
-  "sum_G": 569,
+  "sum_G": 207,
   "granularity": "keyword-level-micro-primary",
   "normalization": "pipeline.common.norm_text",
   "label_set": "gold keywords (controlled only, D19)",
-  "missing": [
-    "results_full.csv"
-  ],
+  "eval_set": "R_eval (records where main has output, D22)",
+  "provisional": false,
+  "missing": [],
   "empty_gold_ids": [
     "csw_11d53af8d360",
-    "csw_15aa4a3dde41",
-    "csw_15b945da4a07",
-    "csw_565ef66823ec",
-    "csw_ec7e0c1fe97d",
     "dataone_08ae3ae689e3",
     "dataone_0c65a5aed8b7",
     "dataone_1eec5351442e",
-    "dataone_1fcb07180aa1",
     "dataone_20274d7f3d3f",
     "dataone_2d4419004a7a",
     "dataone_dbf5cdcf0ffd",
     "dataone_e8143f0465f2",
     "dcat_051882d3b65a",
-    "dcat_06b4ff92c75e",
-    "dcat_0722d75e464a",
     "dcat_0fd0c5cc04c0",
-    "dcat_1a17afbf0718",
     "dcat_1bc080ba12be",
     "dcat_208e05da2c78",
     "dcat_2aa5065b1bbb",
     "dcat_2ca866b343bf",
-    "dcat_542016529cb9",
-    "dcat_a9d17c51ae29",
-    "dcat_c9c19afcafcc",
-    "dcat_e647c83b7c19",
     "dryad_254a5ecb7ac4",
     "pangaea_0542c6bb22aa",
-    "stac_22b52a7991d4",
-    "stac_bf623fe9293a",
-    "usgs_12fd7a9cb299",
-    "usgs_2037bcac90fd",
-    "usgs_2acc65b16034",
-    "zenodo_061e7b4928b7",
     "zenodo_1fba5d70ed58",
-    "zenodo_207f3e1a6f49",
-    "zenodo_215c54863e4b",
-    "zenodo_21e00f11592c",
     "zenodo_81f9c88def7d"
   ],
-  "main": null,
+  "main": {
+    "micro_p": 0.169951,
+    "micro_r": 0.333333,
+    "micro_f1": 0.225122,
+    "sum_hit": 69,
+    "sum_P": 406,
+    "sum_G": 207,
+    "macro_f1": 0.250379,
+    "ci95": [
+      0.171975,
+      0.279793
+    ],
+    "n_boot": 1000,
+    "seed": 20261203,
+    "n_records": 109
+  },
   "baseline0": {
     "micro_p": 0.0,
     "micro_r": 0.0,
     "micro_f1": 0.0,
     "sum_hit": 0,
     "sum_P": 0,
-    "sum_G": 569,
+    "sum_G": 207,
     "macro_f1": 0.0,
     "ci95": [
       0.0,
@@ -66,39 +62,38 @@
     ],
     "n_boot": 1000,
     "seed": 20261203,
-    "n_records": 261
+    "n_records": 109
   },
   "baseline1": {
-    "micro_p": 0.036078,
-    "micro_r": 0.080844,
-    "micro_f1": 0.049892,
-    "sum_hit": 46,
-    "sum_P": 1275,
-    "sum_G": 569,
-    "macro_f1": 0.049659,
+    "micro_p": 0.028958,
+    "micro_r": 0.072464,
+    "micro_f1": 0.041379,
+    "sum_hit": 15,
+    "sum_P": 518,
+    "sum_G": 207,
+    "macro_f1": 0.040593,
     "ci95": [
-      0.036325,
-      0.064481
+      0.021828,
+      0.063014
     ],
     "n_boot": 1000,
     "seed": 20261203,
-    "n_records": 261
+    "n_records": 109
   },
-  "controlled_hit_rate_A": null,
-  "controlled_hit_rate_B": null,
+  "controlled_hit_rate_A": 0.362887,
+  "controlled_hit_rate_B": 0.614173,
   "baseline_hit_rate": 0.087,
   "paired_delta": {
-    "delta": 0.049892,
+    "delta": 0.183743,
     "ci95": [
-      0.036325,
-      0.064481
+      0.135642,
+      0.235493
     ],
     "paired": true,
     "significant": true,
     "n_boot": 1000,
     "seed": 20261203,
-    "a": "baseline1",
-    "b": "baseline0",
-    "provisional": true
+    "a": "main",
+    "b": "baseline1"
   }
 }
