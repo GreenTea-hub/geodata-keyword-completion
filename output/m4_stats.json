@@ -1,0 +1,28 @@
+{
+  "affected_in_main": 1,
+  "delta_coverage": 0.0,
+  "dup_groups": 581,
+  "dup_groups_exact_title": 577,
+  "eval_subset": {
+    "coverage": 0.4233,
+    "coverage_after": 0.4233,
+    "gold_total": 300,
+    "n": 127,
+    "n_after": 127
+  },
+  "funnel": {
+    "dropped_donor_has_no_controlled_term": 1,
+    "dup_groups_active_only_exact_title": 47,
+    "dup_groups_exact_title": 577,
+    "dup_groups_norm": 581,
+    "groups_with_any_keyword_donor": 6,
+    "groups_with_controlled_donor": 5,
+    "main_targets_in_donor_groups": 66,
+    "propagated": 65
+  },
+  "inherited_terms": 279,
+  "note": "替换语义：keywords_after 覆盖主方案输出；不新增覆盖是因为 M3 已 100% 覆盖，主口径 7,163 条没有空结果可填。卡 §5 示例里的 records_filled=143 是占位预期（≈577 组的四分之一），不是硬指标；实跑 65 的原因见 funnel：577 是含 2,767 条软删除的全量精确 title 口径（仅活跃记录只有 47 组），归一后 581 组；这 581 组里只有 6 组同时满足「有带受控词的 donor」且「组内存在主口径目标」，其中 5 组的 donor 贡献了非 Topic 受控词；这 6 组共含 66 条主口径目标，1 条的 donor 只有自由词故不传播，最终 65 条被替换",
+  "records_changed": 65,
+  "records_filled": 65,
+  "topic_terms_left": 0
+}

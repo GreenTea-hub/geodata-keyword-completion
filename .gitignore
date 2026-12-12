@@ -34,6 +34,7 @@ output/*
 !output/results_ab_*.csv
 # T-B10 的 M4 附录实验：只进附录，不进主结果
 !output/m4_ablation.csv
+!output/m4_stats.json
 # S2 仲裁交付物：475 个待判词的逐词判定 + 定稿 gold（谁也不用 git add -f）
 !output/arbitration_words.csv
 !output/gold_300.csv
