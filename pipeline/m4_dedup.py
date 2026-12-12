@@ -154,13 +154,25 @@ def run(args: argparse.Namespace) -> int:
 
     out_rows: list[dict] = []
     changed_ids: list[str] = []
+    # 口径漏斗（用于解释「为什么不是卡里预期的 143 条」）
+    groups_with_donor = 0
+    groups_with_terms = 0
+    main_targets_in_donor_groups = 0
+    dropped_no_controlled = 0
     for g in dup_groups:
         donors = collect_donors(g, args.include_deleted_donors)
         if not donors:
             continue
+        targets = [r["record_id"] for r in g if r["record_id"] in main_ids]
+        if targets:
+            groups_with_donor += 1
+            main_targets_in_donor_groups += len(targets)
         terms = donor_terms(donors, vocab, args.keep_topic)
         if not terms:
+            dropped_no_controlled += len(targets)
             continue
+        if targets:
+            groups_with_terms += 1
         for r in g:
             rid = r["record_id"]
             if rid not in main_ids:
@@ -198,7 +210,7 @@ def run(args: argparse.Namespace) -> int:
         "dup_groups": len(dup_groups),
         "dup_groups_exact_title": sum(1 for n in Counter(r["title"] for r in records).values()
                                       if n > 1),
-        "records_with_inheritance": len(out_rows),
+        "records_filled": len(out_rows),
         "records_changed": len(changed_ids),
         "affected_in_main": len([r for r in changed_ids if r in eval_ids]),
         "eval_subset": {"n": cov_before, "n_after": cov_after, "gold_total": len(gold),
@@ -207,8 +219,27 @@ def run(args: argparse.Namespace) -> int:
         "delta_coverage": round(delta_cov, 6),
         "inherited_terms": ctrl_terms,
         "topic_terms_left": topic_left,
+        "funnel": {
+            "dup_groups_norm": len(dup_groups),
+            "dup_groups_exact_title": sum(1 for n in Counter(r["title"] for r in records).values()
+                                          if n > 1),
+            "dup_groups_active_only_exact_title": sum(
+                1 for n in Counter(r["title"] for r in records
+                                   if int(r["is_deleted"] or 0) == 0).values() if n > 1),
+            "groups_with_any_keyword_donor": groups_with_donor,
+            "groups_with_controlled_donor": groups_with_terms,
+            "main_targets_in_donor_groups": main_targets_in_donor_groups,
+            "dropped_donor_has_no_controlled_term": dropped_no_controlled,
+            "propagated": len(out_rows),
+        },
         "note": ("替换语义：keywords_after 覆盖主方案输出；不新增覆盖是因为 M3 已 100% 覆盖，"
-                 "主口径 7,163 条没有空结果可填"),
+                 "主口径 7,163 条没有空结果可填。"
+                 "卡 §5 示例里的 records_filled=143 是占位预期（≈577 组的四分之一），不是硬指标；"
+                 "实跑 65 的原因见 funnel：577 是含 2,767 条软删除的全量精确 title 口径"
+                 "（仅活跃记录只有 47 组），归一后 581 组；这 581 组里只有 6 组同时满足"
+                 "「有带受控词的 donor」且「组内存在主口径目标」，其中 5 组的 donor 贡献了"
+                 "非 Topic 受控词；这 6 组共含 66 条主口径目标，1 条的 donor 只有自由词故不传播，"
+                 "最终 65 条被替换"),
     }
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
@@ -217,10 +248,16 @@ def run(args: argparse.Namespace) -> int:
         w.writeheader()
         w.writerows(out_rows)
 
+    if args.stats_out:
+        Path(args.stats_out).parent.mkdir(parents=True, exist_ok=True)
+        with open(args.stats_out, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(stats, f, ensure_ascii=False, indent=2, sort_keys=True)
+            f.write("\n")
+
     if not args.quiet:
         print(f"M4 去重传播（仅附录）→ {args.out}")
         print(f"  重复标题组（归一后） {stats['dup_groups']}")
-        print(f"  有继承词的记录       {stats['records_with_inheritance']}")
+        print(f"  有继承词的记录       {stats['records_filled']}")
         print(f"  输出实际被改变       {stats['records_changed']}")
         print(f"  affected_in_main     {stats['affected_in_main']} / {cov_before}"
               f"（D22 子集 {cov_before}/{len(gold)}）")
@@ -236,6 +273,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--results", default=str(ROOT / "output" / "results_full.csv"))
     p.add_argument("--gold", default=str(ROOT / "output" / "gold_300.csv"))
     p.add_argument("--out", default=str(ROOT / "output" / "m4_ablation.csv"))
+    p.add_argument("--stats-out", default=str(ROOT / "output" / "m4_stats.json"),
+                   help="四个数的落盘位置（默认 output/m4_stats.json）")
     p.add_argument("--topn", type=int, default=5, help="继承词上限，与 N=5 一致")
     p.add_argument("--include-deleted-donors", action="store_true",
                    help="允许软删除记录当 donor（实测与默认结果相同）")
