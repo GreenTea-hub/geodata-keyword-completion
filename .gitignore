@@ -30,6 +30,8 @@ output/*
 !output/arbitration_300.csv
 # T-B9 的主方案预测：C6 评测直接消费，必须入库
 !output/results_full.csv
+# T-C10 消融的四份重跑预测（D23：B 出数据源、C 算指标），必须入库
+!output/results_ab_*.csv
 # T-B10 的 M4 附录实验：只进附录，不进主结果
 !output/m4_ablation.csv
 !output/m4_stats.json
