@@ -23,3 +23,4 @@
 工具 bug 已记录：`scripts/task.py::cmd_block` 取 `missing[0]` 的 owner，
 当第一项是自己的前置任务时会生成「找自己」的通知。应改为按 owner 分组，
 或优先选非本人的缺失项。属 C 的目录，请 C 修（见 issue）。
+| 2026-12-11 18:34 | T-C11 | 等 T-C10 的 output/ablation.csv；candidates 表0行且 m1/m2/m3_full.jsonl 不在仓库，C10 脚本已就绪但无候选数据可跑 | T-C10 | 见下方「T-C11 的阻塞消息」 |
