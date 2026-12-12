@@ -114,6 +114,13 @@ def build(m: dict, abl: list[dict], err: dict, err_overall_f1: float,
         "micro_f1 三处一致性校验：metrics_main / ablation[full] / error_analysis[overall]",
         "significant 判据：配对差值 95% CI 下界 > 0（D21），不使用「两区间不重叠」",
     ]
+    # 消融边界声明：仅在对应 variant 存在时追加（selftest 只用 full 行）
+    if any(r["variant"] == "-M1" for r in abl):
+        notes.append("-M1 下降含 m1_if_hit 仅标题策略失效的混合效应（去 M1 后该类记录无候选），"
+                     "属真实损失，不可全归因为 M1 能力")
+    if any(r["variant"] == "+M4" for r in abl):
+        notes.append("+M4 为附录行，不进主结论：keywords_before 实查 65/65 非空且等于 results_full，"
+                     "keywords_after 覆盖之；affected_in_main=1，delta_f1=-0.005809 为真实损失")
 
     metrics = {
         "generated_at": now,
