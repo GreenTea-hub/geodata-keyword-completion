@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-12T11:11:55",
+  "git_commit": "5d0cf5a",
+  "n_gold": 300,
+  "n_main_scope": 7163,
+  "n_records": 127,
+  "coverage": 0.423333,
+  "main": {
+    "micro_p": 0.169951,
+    "micro_r": 0.333333,
+    "micro_f1": 0.225122,
+    "ci95": [
+      0.171975,
+      0.279793
+    ],
+    "n_records": 109,
+    "sum_P": 406,
+    "sum_G": 207
+  },
+  "baseline0": {
+    "micro_f1": 0.0
+  },
+  "baseline1": {
+    "micro_f1": 0.041379,
+    "ci95": [
+      0.021828,
+      0.063014
+    ]
+  },
+  "delta_vs_b1": {
+    "delta": 0.183743,
+    "ci95": [
+      0.135642,
+      0.235493
+    ],
+    "paired": true,
+    "significant": true
+  },
+  "controlled_hit_rate_A": 0.362887,
+  "controlled_hit_rate_B": 0.614173,
+  "baseline_hit_rate": 0.087,
+  "kappa": {
+    "pairs": [
+      {
+        "a": "QRF",
+        "b": "WWT",
+        "kappa": 0.4779
+      },
+      {
+        "a": "QRF",
+        "b": "XJH",
+        "kappa": 0.4335
+      },
+      {
+        "a": "WWT",
+        "b": "XJH",
+        "kappa": 0.5845
+      }
+    ],
+    "median": 0.4779,
+    "min": 0.4335,
+    "fleiss": null
+  },
+  "ablation": [
+    {
+      "variant": "full",
+      "n_records": 127,
+      "micro_f1": 0.225122,
+      "delta_f1": 0.0
+    },
+    {
+      "variant": "-M1",
+      "n_records": 127,
+      "micro_f1": 0.002721,
+      "delta_f1": -0.222401
+    },
+    {
+      "variant": "-M2",
+      "n_records": 127,
+      "micro_f1": 0.236273,
+      "delta_f1": 0.011151
+    },
+    {
+      "variant": "-M3",
+      "n_records": 127,
+      "micro_f1": 0.229885,
+      "delta_f1": 0.004763
+    }
+  ],
+  "error_analysis_summary": {
+    "has_desc_f1": 0.236486,
+    "title_only_f1": 0.214511
+  },
+  "notes": [
+    "main / baseline0 / baseline1 / paired_delta / controlled_hit_rate_* / baseline_hit_rate ← output/metrics_main.json",
+    "ablation ← output/ablation.csv（full 行 micro_f1 已与 metrics_main 对齐校验）",
+    "error_analysis_summary ← output/error_analysis.csv 的 has_description 0/1 桶",
+    "kappa ← output/kappa.json（主口径 keywords-only，D17）",
+    "n_gold=300 / n_records=127（R_eval，D22）/ coverage=0.423333 ← output/metrics_main.json",
+    "n_main_scope=7163（D1 主口径记录数，metrics.md §2.1）",
+    "micro_f1 三处一致性校验：metrics_main / ablation[full] / error_analysis[overall]",
+    "significant 判据：配对差值 95% CI 下界 > 0（D21），不使用「两区间不重叠」"
+  ]
+}
