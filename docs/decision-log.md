@@ -580,6 +580,28 @@
 
 ---
 
+## D23｜消融的「重跑合并」由 B 执行，C 只算指标
+
+- **决定**：C10 的四个 variant 由 B 用 `pipeline/run_full.py --inputs` 重跑，产出
+  `results_ab_full / noM1 / noM2 / noM3.csv`；C 只读这 4 份 CSV，用 `evaluate.py`
+  的同一套函数算指标并填 `output/ablation.csv`
+- **放弃**：
+  1. B 打包三路 jsonl 发给 C——传输几十 MB（m2 单独 71MB），且 C 要改 `ablation.py`
+     读 jsonl，架构改动大于收益
+  2. B 直接跑完整个 C10——合并与评测落在一人手上，会重演「主表与消融表口径打架」
+- **代价**：C10 的交付跨两人，B 的产出是中间件而非最终 `ablation.csv`；
+  PR 需要 B、C 各一个 commit；`ablation.csv` 的 `n_records` 仍为 127，由 C 保证与主表同集合
+- **理由**：
+  1. `candidates` 表实际 0 行，B9 只落合并后的 `candidates_mapped`；原始三路候选
+     `m1/m2/m3_full.jsonl` 按 `.gitignore` 铁律 3 不入库，C 无数据源
+  2. `run_full.py --inputs` 原生支持按路过滤，B 侧改动为零；它本身就是「重新 merge」，
+     满足 T-C10 §4 的正确性要求，不是删词
+- **回退条件**：若后续把候选入库、或 B 提供 300 条 gold 对应的候选子集，
+  C 可恢复自己跑 `ablation.py`，本节分工随之作废
+- **状态**：🟡 已执行（12-12）
+
+---
+
 ## 待决事项（未冻结）
 
 | 编号 | 事项 | 需谁拍板 | 期限 |
