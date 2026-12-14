@@ -208,26 +208,27 @@ N=5 只解释了 0.51 这个天花板，不解释 0.17——差的那部分我�
 
 ---
 
-## 第 10 页｜复现：一条命令链 + 一次自检
+## 第 10 页｜复现：两条命令 + 两次自检
 
-**标题**：从 zip 到 0.2251，八条命令
+**标题**：从数据包到 0.2251：两条命令，一次自检
 
 ```bash
-python scripts/fetch_data.py          # 解压 + SHA256 校验
-python db/snapshot.py                 # 建派生库（20,000 + 300 抽样清单）
-python pipeline/run_full.py --topn 5 --title-only-policy m1_if_hit --sort priority
-python eval/evaluate.py --pred main=output/results_full.csv --n 5
-python eval/error_analysis.py
-python eval/ablation.py
-python eval/finalize.py --selftest    # 三处 micro F1 必须逐位相同
-python eval/audit.py --no-db-write
+python scripts/fetch_data.py          # 一次：解压 43.2MB + SHA256 校验
+python run_all.py                     # 建库 → 三路候选 → 合并映射 → 评测 → 消融 → 定稿
 ```
 
-**自检**：`metrics_main / ablation[full] / error_analysis[overall]` 三处 micro F1 均为 `0.225122`，
+**实测**：干净 clone + 全新 venv **2m43s**（m2 相似度召回占 88%），`results_full.csv` 与主方案 sha256 一致。
+
+**自检一（四项逐字段）**：`main.micro_f1` 0.225122 ／ `baseline1.micro_f1` 0.041379 ／
+`delta.delta` 0.183743 ／ `delta.ci95` [0.135642, 0.235493]，任一不等即 fail 并打印两侧值。
+
+**自检二（三处一致）**：`metrics_main / ablation[full] / error_analysis[overall]` 均为 `0.225122`，
 `finalize.py` 在不一致时直接抛错，不静默输出。
 
-**讲稿**：数据包随仓库分发，解压和建库都做 SHA256 校验——三个人手上的数据一定一致，
-所以这些数字不是"谁机器上跑出来的"。
+**讲稿**：数据包随仓库分发，解压时做 SHA256 校验——三个人手上的数据一定一致，
+所以这些数字不是"谁机器上跑出来的"。一键链不只是跑通，还会重算一遍主指标与入库的冻结值逐字段比对。
+
+> 12-14 修订：原稿写的"八条命令"在 T-C12 交付 `run_all.py` 后已过时；分步命令见 `report.md` §9.2 的折叠块。
 
 ---
 
