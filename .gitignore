@@ -49,6 +49,9 @@ output/*
 # T-C11 定稿数字源：A10 写报告唯一引用
 !output/metrics.json
 !output/metrics_final.json
+# 基线预测：复现需要逐字节比对，不能只靠现生成
+!output/baseline0.csv
+!output/baseline1.csv
 logs/
 *.log
 run_*.jsonl
