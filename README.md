@@ -87,7 +87,7 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 ├── CONTRIBUTING.md            ← 人看这一页：每天怎么干、PR 怎么走
 ├── AGENTS.md                  ← 三个 agent 的共同约束（必读）
 ├── db/
-│   ├── schema.sql             ← 契约①10 张表 + 2 视图（只有 C 能改）
+│   ├── schema.sql             ← 契约①11 张表 + 2 视图（7 业务 + meta/runs/sample_list 三张基础设施 + audit_stats，只有 C 能改）
 │   └── snapshot.py            ← 契约①建库 + SHA256 校验 + 快照
 ├── data/
 │   ├── _archive/
@@ -97,7 +97,7 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 │   └── sample_300.csv         ← 契约②300 条标注清单（轮转双标）
 ├── assets/
 │   ├── gcmd.json              ← 契约④GCMD 25.3，3,783 行 / 2,775 去重词
-│   └── mapping.csv            ← 契约⑤自由词→受控词，1,362 条种子
+│   └── mapping.csv            ← 契约⑤自由词→受控词，987 行（exact 827 + synonym 91 + manual 69），改 v2 时已重生成
 ├── docs/
 │   ├── metrics.md             ← 契约③指标口径（唯一真相）
 │   ├── decision-log.md        ← 契约⑦八条已冻结的决策
@@ -105,10 +105,10 @@ print(c.execute('select count(*) from v_pending').fetchone())      # (300,)
 │   ├── candidate-schema.md    ← 契约⑧候选结构与 evidence
 │   ├── review-gates.md        ← RG1–RG5 人工审查闸门规范
 │   ├── review-log.md          ← 审查记录（AI 使用记录的核心证据）
-│   └── roles/{A,B,C}.md       ← 三个角色的任务表与边界
-├── pipeline/                  ← B：M1/M2/M3/merge（待实现）
-├── service/                   ← C：Flask 标注与审计接口（待实现）
-├── eval/                      ← C：基线/评测/消融/Kappa（待实现）
+│   └── roles/*.md             ← 三个角色任务表：A-pm.md / B-algo.md / C-eng.md
+├── pipeline/                  ← B：M1/M2/M3/merge
+├── service/                   ← C：Flask 标注与审计接口
+├── eval/                      ← C：基线/评测/消融/Kappa
 ├── scripts/
 │   ├── fetch_data.py          ← 解压数据包 + SHA256 校验（clone 后先跑这个）
 │   ├── pack_data.py           ← 把数据包重打成 zip（带校验和，可复现）
