@@ -99,6 +99,11 @@ $ .venv/Scripts/python.exe eval/kappa.py --out <tmp>.json --divergence <tmp>.csv
 
 ## 三、待确认①：baseline1 的语料 scope（@Krinph @GreenTea-hub）
 
+> **已处置（2026-12-14）**：A 复核后判定为**报告措辞缺陷**、数字与命令一致——
+> `T-C5` §5 的原命令就是 `--limit 300`（`--scope sample`），故保留 0.0414 不改数，
+> 由 `decision-log` **D24** 固化口径，并在报告 §4.3/§8.9 写明。T-C12 的 `run_all.py` 已同步改为
+> `--limit 300` 并补了四项重算校验。本节保留原始核对记录，作为发现过程的凭证。
+
 **现象**
 
 | 生成方式 | sum_P | 命中 | P | R | F1 | 95% CI |

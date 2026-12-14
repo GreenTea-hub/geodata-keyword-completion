@@ -534,19 +534,27 @@ Python 3.13.14（依赖要求 3.10+）
 pandas / scikit-learn / flask / jieba / numpy（见 requirements.txt）
 ```
 
-### 9.2 从零到指标（逐条可执行）
+### 9.2 复现：一条命令 + 一次自检
 
-**一键**：`python run_all.py`（T-C12，2026-12-14 交付；实测在干净 clone + 全新 venv 上 167s 跑通，
-逐步输出与耗时表见 `README.md`「换机测试」）。它等价于下面 10 步，**但当前有 2 处未对齐**，
-对齐前请以本节的逐条命令为准：
+```bash
+python scripts/fetch_data.py     # 只需一次：解压数据包并校验 SHA256
+python run_all.py                # 从建库跑到 metrics_final.json
+```
 
-- `run_all.py` 的 baseline1 用 `--scope main`（7,163 条语料），与 §8.9 采用的
-  `--limit 300`（300 条金标语料）不同口径 → 会生成 0.0331 的那份基线；
-- 它因此**不重跑 `evaluate.py`**，只消费入库的 `metrics_main.json`；主方案 F1 仍被
-  `ablation.py` 重算并三处交叉校验，但 baseline1 的 F1 与配对差值未被一键链覆盖。
+`run_all.py`（T-C12，2026-12-14 修正版）在**干净 clone + 全新 venv** 上实测 **2m51.5s** 跑通
+（完整输出与耗时表见 `README.md`「换机测试」，m2 占 88% 是瓶颈）。它不只"跑通"，还做三件事：
 
-已提交给 C 的修正：baseline 改 `--limit 300`，并在 eval 步补一次
-`evaluate.py --out /tmp/…` 与 `metrics_main.json` 的逐字段比对（不一致即 fail）。
+1. **现场生成缺失输入**：三路候选 `m1/m2/m3_full.jsonl`（铁律 3 不入库）与两个 baseline
+   （`--limit 300`，即 §8.9 的口径）；
+2. **重算并比对**：`evaluate.py` 写到 `output/metrics_main_recomputed.json`（不覆盖冻结终稿），
+   与 `output/metrics_main.json` 逐字段比对 **四项**——`main.micro_f1`、
+   `baseline1.micro_f1`、`delta.delta`、`delta.ci95`；任一不等即 fail 并打印两侧值；
+3. **三处一致性**：`finalize.py` 校验 `metrics_main` / `ablation[full]` / `error_analysis[overall]`。
+
+实测四项均为：`0.225122` / `0.041379` / `0.183743` / `[0.135642, 0.235493]`，全部一致。
+
+<details>
+<summary>分步命令（等价，调试单步时用）</summary>
 
 ```bash
 # 0) 启用钩子（每个 clone 一次）
@@ -593,10 +601,11 @@ python eval/audit.py --no-db-write --out output/audit_stats.csv
 ```
 
 > `results_ab_*.csv` 由 B 用 `run_full.py --inputs` 分别去掉 M1/M2/M3 跑 4 遍产出（`[D23]`），
-> 已入库，复现时不必重跑。`eval/evaluate.py` 默认写 `output/metrics_main.json`，
-> 复现时请显式传 `--out /tmp/…`，否则会覆盖入库的那份（B11 §六 实测踩到）。
-> `run_all.py` 已交付（T-C12），但如上所述它与本节在 baseline 口径与 evaluate 环节上尚未对齐；
-> 待 C 修正后，本节会压缩成「`python run_all.py` + 三处自检」两行。
+> 已入库，复现时不必重跑。
+</details>
+
+> 分步命令与一键链的区别只有一处：分步时 `evaluate.py` 必须显式传 `--out`（默认会覆盖
+> 入库的 `output/metrics_main.json`；B11 §六 实测踩到过）。一键链已把这一点固定下来。
 
 ### 9.3 一致性自检（防止"数字被改过"）
 
