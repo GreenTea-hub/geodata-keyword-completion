@@ -262,7 +262,11 @@
 | 基线 | 定义 | 为什么需要它 |
 |---|---|---|
 | baseline0 | 零词基线（不输出任何词） | 给出 F1 的下界 0；任何方案低于它说明方向错了 |
-| baseline1 | 朴素词频 Top-N（全库词频排序取前 N） | **真正的对手**：不需要理解记录内容，只用"哪些词在语料里常见" |
+| baseline1 | 朴素词频 Top-N（**在 300 条金标语料上估计 TF-IDF**，取前 N；T-C5 §5 原命令 `--limit 300`） | **真正的对手**：不需要理解记录内容，只用"哪些词在语料里常见" |
+
+> **baseline1 的语料口径**：IDF 由 300 条金标记录自身的 title+description 估计，与主系统用的
+> 7,163 条主口径语料**不是同一集**。这使基线比"全库 IDF"更强，我们报的差距因此是**保守值**；
+> 两种口径的实测差与影响见 §8.9。
 
 ### 4.4 评测集收缩的账（`[D22]`）
 
@@ -301,11 +305,15 @@ delta = +0.1837    95% CI [0.1356, 0.2355]    paired = true    significant = tru
 
 **受控词命中率（必须并列基线 8.7%）**
 
-| 口径 | 值 | 相对基线 8.7% |
-|---|---|---|
-| 口径 A（结果级，主） | **0.3629** `[M:controlled_hit_rate_A]` | 4.17 倍 |
-| 口径 B（记录级，附） | **0.6142** `[M:controlled_hit_rate_B]` | 7.06 倍 |
-| 改造前基线 `[M:baseline_hit_rate]` | 0.0870 | — |
+| 口径 | 值 | 分母 | 相对基线 8.7% |
+|---|---|---|---|
+| 口径 A（结果级，主） | **0.3629** `[M:controlled_hit_rate_A]` | **485 词**（127 条全部输出词；176 个 mapped） | 4.17 倍 |
+| 口径 B（记录级，附） | **0.6142** `[M:controlled_hit_rate_B]` | **127 条**（78 条至少命中 1 个） | 7.06 倍 |
+| 改造前基线 `[M:baseline_hit_rate]` | 0.0870 | 114,160 个实例 | — |
+
+> **两个分母不能混用**：口径 A 的 485 词是 127 条的**全部**输出（含 18 条空 gold 记录的 79 个预测词），
+> 而 micro P 的 `sum_P` 是 406（那 18 条被同时排除出 P 与 R）。`[M:main.sum_P]` 与 `[M:controlled_hit_rate_A]`
+> 分母不同是口径定义，不是算错（B11 核对 §二-3 已确认 176/485 = 0.362887 逐位一致）。
 
 ### 5.2 消融（`[AB:…]` `[M:ablation]`）
 
@@ -449,7 +457,7 @@ overall   n=109   P=0.1700  R=0.3333  F1=0.2251   mean_pred_len=3.72  mean_gold_
 
 ## 八、边界与局限
 
-**这一章是报告里最不能省的一章。** 下面 8 条，凡是能量化的都给了数字；答辩时应当主动说，不要等评委问。
+**这一章是报告里最不能省的一章。** 下面 9 条，凡是能量化的都给了数字；答辩时应当主动说，不要等评委问。
 
 ### 8.1 抽样外推边界
 
@@ -500,6 +508,21 @@ gold 均值 1.90，系统输出均值 3.72，P 的结构上限被压在 **0.51**
 （`output/zero_word_audit.csv`）。它们是**真实的空标**，不是数据损坏；评测时照常计入 `n_gold`，
 在 `R_eval` 内 18 条被排除出双分母。让标注者"凭标题猜"只会污染 gold。
 
+### 8.9 词频基线的语料口径
+
+baseline1 的 IDF 在 **300 条金标语料**上估计（`eval/baseline.py --limit 300`，T-C5 §5 原命令），
+与主系统的 7,163 条主口径语料不是同一集。两种口径实测（`docs/number-check.md` §三）：
+
+| IDF 语料 | `sum_P` | 命中 | micro P | micro R | micro F1 | 95% CI |
+|---|---|---|---|---|---|---|
+| **300 条金标（本报告采用）** | 518 | 15 | 0.0290 | 0.0725 | **0.0414** | [0.0218, 0.0630] |
+| 7,163 条主口径 | 518 | 12 | 0.0232 | 0.0580 | 0.0331 | [0.0168, 0.0520] |
+
+本报告采用前者，理由是它是 `T-C5` 规定的命令口径，且**基线更强**——因此 +0.1837 这个提升是保守值。
+若改用全库口径，ΔF1 会变成 +0.1920，**结论方向与显著性都不变**（CI 下界 0.1419 > 0），
+但我们不采用它：换口径让自己的优势变大，恰好是最该避免的做法。
+两种口径的 `baseline1.csv` 都未入库（`output/*` 被忽略），逐字节复现需先按 §9.2 生成。
+
 ---
 
 ## 九、复现说明
@@ -523,33 +546,43 @@ python scripts/fetch_data.py
 # 2) 建派生库（20,000 条快照 + 300 条抽样清单）
 python db/snapshot.py
 
-# 3) 全量补全（7,163 条 → results_full.csv）
+# 3) 三路候选（干净 clone 上没有这三份 jsonl，按铁律 3 不入库）
+python pipeline/m1_vocab.py   --out output/m1_full.jsonl
+python pipeline/m3_stat.py    --out output/m3_full.jsonl
+python pipeline/m2_similar.py --only-missing --out output/m2_full.jsonl
+
+# 4) 合并 + 映射 + 全量补全（7,163 条 → results_full.csv）
 python pipeline/run_full.py \
   --mapping assets/mapping.csv --topn 5 \
   --title-only-policy m1_if_hit --sort priority \
   --out output/results_full.csv
 
-# 4) 主指标（三方案 + 配对 bootstrap）
+# 5) 两个基线（结果不入库，每次现生成；baseline1 的口径见 §8.9）
+python eval/baseline.py --mode b0 --limit 300 --out output/baseline0.csv
+python eval/baseline.py --mode b1 --limit 300 --out output/baseline1.csv
+
+# 6) 主指标（三方案 + 配对 bootstrap）
 python eval/evaluate.py --gold output/gold_300.csv \
   --pred baseline0=output/baseline0.csv \
   --pred baseline1=output/baseline1.csv \
   --pred main=output/results_full.csv --n 5
 
-# 5) 分层错误分析
+# 7) 分层错误分析
 python eval/error_analysis.py
 
-# 6) 消融（依赖 output/results_ab_*.csv，见 D23）
+# 8) 消融（依赖 output/results_ab_*.csv，见 D23）
 python eval/ablation.py
 
-# 7) 指标定稿（汇总成 metrics_final.json，含三处一致性校验）
+# 9) 指标定稿（汇总成 metrics_final.json，含三处一致性校验）
 python eval/finalize.py
 
-# 8) 审计（现状质量）
+# 10) 审计（现状质量）
 python eval/audit.py --no-db-write --out output/audit_stats.csv
 ```
 
-> `baseline0.csv` / `baseline1.csv` 由 `eval/baseline.py` 产出；`results_ab_*.csv` 由 B 用
-> `run_full.py --inputs` 分别去掉 M1/M2/M3 跑 4 遍产出（`[D23]`）。
+> `results_ab_*.csv` 由 B 用 `run_full.py --inputs` 分别去掉 M1/M2/M3 跑 4 遍产出（`[D23]`），
+> 已入库，复现时不必重跑。`eval/evaluate.py` 默认写 `output/metrics_main.json`，
+> 复现时请显式传 `--out /tmp/…`，否则会覆盖入库的那份（B11 §六 实测踩到）。
 > `run_all.py` 的一键化由 T-C12 负责，**本版尚未交付，因此上面给的是逐条命令，不是一条命令。**
 
 ### 9.3 一致性自检（防止"数字被改过"）
