@@ -300,15 +300,28 @@ M2 完成：7163 条目标 → 190398 个候选
   -> output\results_full.csv
   sha256 = e64e740baa1da914062a611e2a69dc95922320d3c2289a4ba9438b51650a2804
 
-[5/6] 评测 baseline 留档 / ablation / error_analysis ...
-    $ python eval/baseline.py --mode b0 --scope main --out output/baseline0.csv
-mode=b0  scope=main  n=5  记录数=7163
-平均每条产出 0.0 个词；空产出 7163 条 （100.0%）
-输出 output\baseline0.csv（7163 行 + 表头）
-    $ python eval/baseline.py --mode b1 --scope main --out output/baseline1.csv
-mode=b1  scope=main  n=5  记录数=7163
-平均每条产出 4.412 个词；空产出 0 条 （0.0%）
-输出 output\baseline1.csv（7163 行 + 表头）
+[5/6] 评测 baseline / evaluate 重算校验 / ablation / error_analysis ...
+    $ python eval/baseline.py --mode b0 --limit 300 --out output/baseline0.csv
+mode=b0  scope=sample  n=5  记录数=300
+平均每条产出 0.0 个词；空产出 300 条 （100.0%）
+输出 output\baseline0.csv（300 行 + 表头）
+    $ python eval/baseline.py --mode b1 --limit 300 --out output/baseline1.csv
+mode=b1  scope=sample  n=5  记录数=300
+平均每条产出 4.84 个词；空产出 0 条 （0.0%）
+输出 output\baseline1.csv（300 行 + 表头）
+    $ python eval/evaluate.py --gold output/gold_300.csv \
+        --pred baseline0=output/baseline0.csv --pred baseline1=output/baseline1.csv \
+        --pred main=output/results_full.csv --n 5 --out output/metrics_main_recomputed.json
+[ok] output\metrics_main_recomputed.json
+  R_eval 127 / gold 300（coverage=0.4233）｜有效 109 / 空 gold 18｜ΣG=207｜N=5
+  main       P=0.1700 R=0.3333 F1=0.2251 macro=0.2504
+  baseline1  P=0.0290 R=0.0725 F1=0.0414 macro=0.0406
+    [verify] 冻结值 vs 重算值（四项）：
+      main.micro_f1            0.225122  /  0.225122  一致
+      baseline1.micro_f1       0.041379  /  0.041379  一致
+      delta_vs_b1.delta        0.183743  /  0.183743  一致
+      delta_vs_b1.ci95         [0.135642, 0.235493]  /  [0.135642, 0.235493]  一致
+    [verify] 四项逐字段一致 ✓
     $ python eval/ablation.py
 R_eval=127  valid=109  full F1=0.225122
 full   n=127 F1=0.225122 delta=+0.000000
@@ -335,17 +348,18 @@ full   n=127 F1=0.225122 delta=+0.000000
   env 校验                                     1.3s
   fetch_data                                 0.3s
   snapshot                                   0.6s
-  m1                                         1.4s
-  m3                                         7.1s
-  m2                                         2m28.6s
+  m1                                         1.3s
+  m3                                         7.0s
+  m2                                         2m34.0s
   merge                                      3.5s
-  baseline0                                  0.3s
-  baseline1                                  2.6s
+  baseline0                                  0.2s
+  baseline1                                  1.6s
+  evaluate                                   0.5s
   ablation                                   0.6s
   error_analysis                             0.3s
   finalize                                   0.2s
 --------------------------------------------------------
-  总计                                         2m46.8s
+  总计                                         2m51.5s
 ========================================================
 
 [done] 全部完成，定稿：...\output\metrics_final.json
@@ -359,16 +373,17 @@ full   n=127 F1=0.225122 delta=+0.000000
 | env 校验 | 1.3s |
 | fetch_data | 0.3s |
 | snapshot | 0.6s |
-| m1 | 1.4s |
-| m3 | 7.1s |
-| m2 | 2m28.6s |
+| m1 | 1.3s |
+| m3 | 7.0s |
+| m2 | 2m34.0s |
 | merge | 3.5s |
-| baseline0 | 0.3s |
-| baseline1 | 2.6s |
+| baseline0 | 0.2s |
+| baseline1 | 1.6s |
+| evaluate | 0.5s |
 | ablation | 0.6s |
 | error_analysis | 0.3s |
 | finalize | 0.2s |
-| **总计** | **2m46.8s** |
+| **总计** | **2m51.5s** |
 
 **一致性核对**（换机产出的 `metrics_final.json` vs main 分支版本）：逐字段比对仅 2 处差异，
 均为允许的动态字段——`generated_at`（生成时间）与 `git_commit`（各自 HEAD）。
@@ -376,10 +391,26 @@ full   n=127 F1=0.225122 delta=+0.000000
 kappa、ablation 五行（含 +M4）、错误分析摘要。同机 `metrics.json` 与
 `metrics_final.json` 由同一次 finalize 产出后复制，内容逐字节相同。
 
-**为什么不重跑 evaluate**：`metrics_main.json` 是 T-C6 冻结的 G4 终稿（已入库），
-evaluate 的 baseline1 依赖 sklearn 停用词表，跨版本会漂移（实测重跑得 0.0331，
-终稿是 0.0414）。run_all 生成 baseline0/1.csv 留档证明输入可复现，
-但直接消费入库的 `metrics_main.json`，保证报告数字逐字段一致。
+**从数据到数字的可复现校验（D24）**：baseline 用 T-C5 §5 原命令口径 `--limit 300`
+（300 条金标语料），不是 `--scope main`。两种口径的 baseline1 分别是 0.0414 / 0.0331
+（B11 已逐位证明，差异是参数不是 sklearn 版本漂移），D24 定稿取 `--limit 300`。
+
+run_all 把 evaluate 重算到独立文件 `output/metrics_main_recomputed.json`，**不覆盖**
+入库的冻结终稿 `output/metrics_main.json`，然后逐字段比对四项，不一致即 fail 并打印两侧值：
+
+| 校验项 | 冻结值 | 重算值 |
+|---|---|---|
+| `main.micro_f1` | 0.225122 | 0.225122 |
+| `baseline1.micro_f1` | 0.041379 | 0.041379 |
+| `delta_vs_b1.delta` | 0.183743 | 0.183743 |
+| `delta_vs_b1.ci95` | [0.135642, 0.235493] | [0.135642, 0.235493] |
+
+换机实测四项全部一致（见上方 `[verify]` 真实输出）。`metrics_main_recomputed.json`
+是运行时产物，不入 git（`output/*` 默认忽略）。这条校验才是"从数据到数字"真的复现——
+不只是脚本能跑，而是重算出的数字与报告引用值逐字段相同。
+
+**遗留建议（C13）**：baseline0/1.csv 目前每次现生成、不在仓库，没有可比对的基准文件；
+B11 当时只能靠"逐位吻合"反推口径。建议给这两份加 gitignore 白名单入库。
 
 ---
 

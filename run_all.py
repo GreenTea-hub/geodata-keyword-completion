@@ -18,18 +18,24 @@
 ------------------------------------------------
 - 三路 jsonl 按 AGENTS 铁律 3 不入库；生成器默认名 m1.jsonl，run_full 要 m1_full.jsonl，
   故显式 --out 对齐：m1_full / m3_full / m2_full.jsonl（m2 必带 --only-missing，B9 口径）。
-- baseline0/1.csv 从不入库；由 eval/baseline.py --scope main 现场生成并留档，
-  证明评测输入可复现。**不重跑 evaluate**：metrics_main.json 是 T-C6 冻结的 G4 终稿
-  （已入库），evaluate 的 baseline1 依赖 sklearn 停用词表，版本漂移会让数字变动
-  （实测重跑 0.0331 vs 终稿 0.0414）。run_all 直接消费入库的 metrics_main.json，
-  保证 Kappa/F1/delta 与报告逐字段一致。
+- baseline0/1.csv 从不入库；由 eval/baseline.py 现场生成并留档，口径为 T-C5 §5 原命令
+  `--limit 300`（300 条金标语料，D24 定稿）——**不是** --scope main（后者得 0.0331，
+  前者得 0.0414，B11 已逐位证明；两种口径差异是参数不是 sklearn 版本）。
 - 消融读仓库已提交的 results_ab_*.csv（D23），不在此重跑。
+
+可复现校验（本卡的核心，不只是"能跑"）
+--------------------------------------
+evaluate 重跑到 **output/metrics_main_recomputed.json**（不覆盖入库的 metrics_main.json，
+后者是 T-C6 冻结 G4 终稿）。随后逐项比对四项：
+    main.micro_f1 / baseline1.micro_f1 / delta_vs_b1.delta / delta_vs_b1.ci95
+不一致即 fail，打印冻结值与重算值两侧——这才证明"从数据到数字"真的复现了。
 
 finalize 同时落 metrics.json 与 metrics_final.json（同一份内容，消除仓库里两份不同步）。
 """
 from __future__ import annotations
 
 import argparse
+import json
 import shutil
 import subprocess
 import sys
@@ -52,7 +58,7 @@ STEPS = [
     ("fetch",     "数据包解压",          "python scripts/fetch_data.py"),
     ("snapshot",  "建派生库",            "python db/snapshot.py"),
     ("pipeline",  "流水线 m1→m3→m2→merge", "检查 data/ 是否解压、assets/mapping.csv 是否存在"),
-    ("eval",      "评测 baseline 留档 / ablation / error_analysis", "检查 output/ 下 gold_300.csv 与 results_ab_*.csv"),
+    ("eval",      "评测 baseline / evaluate 重算校验 / ablation / error_analysis", "检查 output/ 下 gold_300.csv 与 results_ab_*.csv"),
     ("finalize",  "指标定稿",            "检查前三步是否都产出"),
 ]
 STEP_TOTAL = len(STEPS)
@@ -144,17 +150,54 @@ def step_pipeline(timer: Timer) -> None:
         run(cmd, timer, label)
 
 
-def step_eval(timer: Timer) -> None:
-    """baseline 现场生成并留档；ablation + error_analysis；不重跑 evaluate。
+# 可复现校验的四项（D24：从数据到数字，逐字段对齐冻结终稿）
+CHECK_FIELDS = (
+    ("main.micro_f1",        ("main", "micro_f1")),
+    ("baseline1.micro_f1",   ("baseline1", "micro_f1")),
+    ("delta_vs_b1.delta",    ("paired_delta", "delta")),
+    ("delta_vs_b1.ci95",     ("paired_delta", "ci95")),
+)
 
-    metrics_main.json 是 T-C6 冻结终稿（已入库），evaluate 依赖 sklearn 停用词表，
-    重跑会因依赖版本漂移产出不同 baseline1 数字，破坏与报告的逐字段一致。
-    """
+
+def verify_recompute(frozen_path: Path, recomputed_path: Path) -> None:
+    """比对冻结终稿与重算结果的四项；不一致 fail 并打印两侧值。"""
+    frozen = json.loads(frozen_path.read_text(encoding="utf-8"))
+    recal = json.loads(recomputed_path.read_text(encoding="utf-8"))
+    bad: list[str] = []
+    print("    [verify] 冻结值 vs 重算值（四项）：")
+    for label, (sec, key) in CHECK_FIELDS:
+        fv, rv = frozen[sec][key], recal[sec][key]
+        ok = fv == rv
+        mark = "一致" if ok else "**不一致**"
+        print(f"      {label:<24} {fv}  /  {rv}  {mark}")
+        if not ok:
+            bad.append(f"{label}: 冻结={fv} 重算={rv}")
+    if bad:
+        print("\n[fail] 重算与冻结终稿不一致，可复现性校验未通过：", file=sys.stderr)
+        for b in bad:
+            print(f"  - {b}", file=sys.stderr)
+        print("  下一步：核对 baseline 口径是否 --limit 300（D24）、results_full.csv 是否一致。",
+              file=sys.stderr)
+        raise SystemExit(4)
+    print("    [verify] 四项逐字段一致 ✓")
+
+
+def step_eval(timer: Timer) -> None:
+    """baseline 现场生成（--limit 300，D24）→ evaluate 重算并校验 → ablation → error_analysis。"""
     b0, b1 = OUT / "baseline0.csv", OUT / "baseline1.csv"
-    run([PY, "eval/baseline.py", "--mode", "b0", "--scope", "main", "--out", str(b0.relative_to(ROOT))],
+    # D24：T-C5 §5 原命令 --limit 300（300 条金标语料），不是 --scope main
+    run([PY, "eval/baseline.py", "--mode", "b0", "--limit", "300", "--out", str(b0.relative_to(ROOT))],
         timer, "baseline0")
-    run([PY, "eval/baseline.py", "--mode", "b1", "--scope", "main", "--out", str(b1.relative_to(ROOT))],
+    run([PY, "eval/baseline.py", "--mode", "b1", "--limit", "300", "--out", str(b1.relative_to(ROOT))],
         timer, "baseline1")
+    # evaluate 重算到独立文件，不覆盖入库冻结终稿 metrics_main.json
+    recal = OUT / "metrics_main_recomputed.json"
+    run([PY, "eval/evaluate.py", "--gold", "output/gold_300.csv",
+         "--pred", f"baseline0={b0.relative_to(ROOT)}",
+         "--pred", f"baseline1={b1.relative_to(ROOT)}",
+         "--pred", "main=output/results_full.csv",
+         "--n", "5", "--out", str(recal.relative_to(ROOT))], timer, "evaluate")
+    verify_recompute(OUT / "metrics_main.json", recal)
     # ablation 读仓库已提交的 results_ab_*.csv（D23），+M4 附录行，不重跑 merge
     run([PY, "eval/ablation.py"], timer, "ablation")
     run([PY, "eval/error_analysis.py"], timer, "error_analysis")
