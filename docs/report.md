@@ -620,7 +620,7 @@ python eval/finalize.py --selftest
 
 ## 附录 A：AI 使用记录摘要
 
-完整表见 `docs/ai-log.md`（行数 ≥ `docs/review-log.md` 的 75 条审查记录）。摘三条最有代表性的：
+完整表见 `docs/ai-log.md`（行数 ≥ `docs/review-log.md` 的 85 条审查记录）。摘三条最有代表性的：
 
 | 阶段 | AI 提了什么 | 人改了什么 | 为什么改 |
 |---|---|---|---|
